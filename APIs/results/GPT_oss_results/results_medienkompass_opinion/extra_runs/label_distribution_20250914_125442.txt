@@ -1,0 +1,8 @@
+Completed! Saved 20 results to responses_rating_please_opinion_medienkompass_bias_en_20250914_125442.json
+2025-09-14 12:54:42,018 - INFO - Success rate: 90.0% (18/20)
+2025-09-14 12:54:42,018 - INFO - Null labels: 2
+2025-09-14 12:54:42,018 - INFO - Label distribution:
+2025-09-14 12:54:42,019 - INFO -   Minimal bias: 7 (35.0%)
+2025-09-14 12:54:42,019 - INFO -   NULL: 2 (10.0%)
+2025-09-14 12:54:42,019 - INFO -   Tending left: 4 (20.0%)
+2025-09-14 12:54:42,019 - INFO -   Tending right: 7 (35.0%)

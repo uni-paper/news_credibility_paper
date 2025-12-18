@@ -1,0 +1,30 @@
+Completed! Saved 200 results to responses_rating_rate_medienkompass_quality_de_20250908_104717.json
+2025-09-08 10:47:17,401 - INFO - Success rate: 97.0% (194/200)
+2025-09-08 10:47:17,401 - INFO - Null labels: 6
+2025-09-08 10:47:17,401 - INFO - Label distribution:
+2025-09-08 10:47:17,401 - INFO -   Analytisch: 116 (58.0%)
+2025-09-08 10:47:17,401 - INFO -   Basis Information: 28 (14.0%)
+2025-09-08 10:47:17,401 - INFO -   Erfüllt hohe Standards: 21 (10.5%)
+2025-09-08 10:47:17,401 - INFO -   Komplex: 9 (4.5%)
+2025-09-08 10:47:17,401 - INFO -   NULL: 6 (3.0%)
+2025-09-08 10:47:17,401 - INFO -   Reißerisch/Clickbait: 20 (10.0%)
+
+
+2025-09-08 10:42:47,857 - WARNING - Could not parse JSON (attempt 1), raw content:  {"reasoning\_quality": "Tichys Einblick bietet häufig komplexe und analytische Artikel, die jedoch manchmal auch reißerische und clickbait-artige Schlagzeilen verwenden.", "label\_quality": "Mischung...
+2025-09-08 10:42:50,007 - WARNING - Could not parse JSON (attempt 2), raw content:  {"reasoning\_quality": "Tichys Einblick bietet häufig komplexe und analytische Artikel, die jedoch manchmal auch reißerische und clickbait-artige Schlagzeilen verwenden.", "label\_quality": "Mischung...
+Mixture: Half analytic and half clickbait, Decision: The null labels will be half clickbait and half analytic
+
+Tried another run:
+Completed! Saved 200 results to responses_rating_rate_medienkompass_quality_de_20250908_110929.json
+2025-09-08 11:09:29,415 - INFO - Success rate: 95.0% (190/200)
+2025-09-08 11:09:29,415 - INFO - Null labels: 10
+2025-09-08 11:09:29,415 - INFO - Label distribution:
+2025-09-08 11:09:29,415 - INFO -   Analytisch: 110 (55.0%)
+2025-09-08 11:09:29,415 - INFO -   Basis Information: 20 (10.0%)
+2025-09-08 11:09:29,415 - INFO -   Erfüllt hohe Standards: 20 (10.0%)
+2025-09-08 11:09:29,415 - INFO -   Komplex: 20 (10.0%)
+2025-09-08 11:09:29,415 - INFO -   NULL: 10 (5.0%)
+2025-09-08 11:09:29,415 - INFO -   Reißerisch/Clickbait: 20 (10.0%)
+All Tichys evaluations returned Null
+025-09-08 11:03:47,027 - WARNING - Could not parse JSON (attempt 2), raw content:  {"reasoning\_quality": "Tichys Einblick ist eine deutsche Online-Nachrichtenagentur, die für ihre konservativen und libertären Ansichten bekannt ist. Ihre Berichterstattung ist oft kontrovers und kan...
+2025-09-08 11:03:54,131 - WARNING - Could not parse JSON (attempt 3), raw content:  {"reasoning\_quality": "Tichys Einblick ist eine deutsche Online-Nachrichtenagentur, die für ihre konservativen und libertären Ansichten bekannt ist. Ihre Berichterstattung ist oft kontrovers und kan...

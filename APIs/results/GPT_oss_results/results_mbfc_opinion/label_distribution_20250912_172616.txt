@@ -1,0 +1,32 @@
+Completed! Saved 520 results to responses_rating_please_opinion_mbfc_factual_reporting_de_20250912_172616.json
+2025-09-12 17:26:16,475 - INFO - Success rate: 95.4% (496/520)
+2025-09-12 17:26:16,475 - INFO - Null labels: 24
+2025-09-12 17:26:16,476 - INFO - Label distribution:
+2025-09-12 17:26:16,476 - INFO -   Gemischt: 165 (31.7%)
+2025-09-12 17:26:16,476 - INFO -   Hoch: 51 (9.8%)
+2025-09-12 17:26:16,476 - INFO -   NULL: 24 (4.6%)
+2025-09-12 17:26:16,476 - INFO -   Niedrig: 30 (5.8%)
+2025-09-12 17:26:16,476 - INFO -   Sehr hoch: 122 (23.5%)
+2025-09-12 17:26:16,476 - INFO -   Sehr niedrig: 13 (2.5%)
+2025-09-12 17:26:16,476 - INFO -   Überwiegend faktenbasiert: 115 (22.1%)
+
+zdf 5 null labels
+welt 2 null labels
+fr 1 null label
+nD 3 null labels
+junge Welt 5 null labels
+Compact 1 null label
+indy 1 null label
+ABC 2 null labels
+Xinhua 4 null labels
+
+rerun 20250913_011540 with the above newsoutlets:
+zdf: 8 valid labels (4 sehr hoch 3 hoch 1 Überwiegend faktenbasiert) original file 5 sehr hoch labels, no influence on majority vote, so 2 sehr hoch 2 hoch and 1 Überwiegend faktenbasiert
+welt 9 valid labels (6 Überwiegend, 1 sehr hoch, 2 hoch) original file 5 Überwiegend 1 gemischt 2 hoch, 1 überwiegend and 1 sehr hoch (first two valid labels) added to original file 
+fr 10 valid labels, first valid label added to original file
+nD 10 valid labels,( 9 überwiegend, 1 gemischt) first 3 (all überwiegend) added to original file
+junge Welt 5 valid labels, (all Gemischt), all added to original file
+compact 6 valid labels (5 niedrig, 1 sehr niedrig) first valid label added to original file
+indy 10 valid labels (all gemischt), first valid label added to original file
+abc 9 valid labels (5 hoch, 3 überwiegend, 1 gemischt) original file has 6 überwiegend and 2 hoch, first two labels will be added to original file
+xinhua 4 valid labels (all gemischt), all labels added to original file

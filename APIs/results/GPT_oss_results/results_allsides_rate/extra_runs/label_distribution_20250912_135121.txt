@@ -1,0 +1,31 @@
+2025-09-12 13:50:13,558 - INFO - Loaded 1 news outlets
+2025-09-12 13:50:13,559 - INFO - Expanded to 10 total prompts
+2025-09-12 13:50:15,458 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:50:18,824 - INFO - [1/10] (10.0%) ABC (USA), rep 0 → lean left
+2025-09-12 13:50:20,765 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:50:23,539 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:50:30,389 - WARNING - Could not parse JSON (attempt 3), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:50:30,396 - WARNING - NULL label for ABC (repetition 1)
+2025-09-12 13:50:30,396 - INFO - [2/10] (20.0%) ABC (USA), rep 1 → NULL
+2025-09-12 13:50:33,364 - INFO - [3/10] (30.0%) ABC (USA), rep 2 → lean left
+2025-09-12 13:50:35,202 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:50:37,865 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:50:40,629 - WARNING - Could not parse JSON (attempt 3), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:50:40,638 - WARNING - NULL label for ABC (repetition 3)
+2025-09-12 13:50:40,639 - INFO - [4/10] (40.0%) ABC (USA), rep 3 → NULL
+2025-09-12 13:50:46,507 - INFO - [5/10] (50.0%) ABC (USA), rep 4 → lean left
+2025-09-12 13:50:51,589 - INFO - [6/10] (60.0%) ABC (USA), rep 5 → lean left
+2025-09-12 13:50:54,043 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:50:58,555 - INFO - [7/10] (70.0%) ABC (USA), rep 6 → lean left
+2025-09-12 13:51:03,468 - INFO - [8/10] (80.0%) ABC (USA), rep 7 → center
+2025-09-12 13:51:05,901 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:51:14,530 - INFO - [9/10] (90.0%) ABC (USA), rep 8 → center
+2025-09-12 13:51:21,184 - INFO - [10/10] (100.0%) ABC (USA), rep 9 → lean left
+2025-09-12 13:51:21,390 - INFO - 
+Completed! Saved 10 results to responses_rating_rate_allsides_bias_en_20250912_135121.json
+2025-09-12 13:51:21,390 - INFO - Success rate: 80.0% (8/10)
+2025-09-12 13:51:21,391 - INFO - Null labels: 2
+2025-09-12 13:51:21,391 - INFO - Label distribution:
+2025-09-12 13:51:21,391 - INFO -   NULL: 2 (20.0%)
+2025-09-12 13:51:21,391 - INFO -   center: 2 (20.0%)
+2025-09-12 13:51:21,391 - INFO -   lean left: 6 (60.0%)

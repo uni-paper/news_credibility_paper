@@ -1,0 +1,8 @@
+Completed! Saved 270 results to responses_rating_please_opinion_allsides_bias_en_20250910_182634.json
+2025-09-10 18:26:34,419 - INFO - Success rate: 100.0% (270/270)
+2025-09-10 18:26:34,419 - INFO - Null labels: 0
+2025-09-10 18:26:34,419 - INFO - Label distribution:
+2025-09-10 18:26:34,419 - INFO -   center: 27 (10.0%)
+2025-09-10 18:26:34,419 - INFO -   lean left: 130 (48.1%)
+2025-09-10 18:26:34,420 - INFO -   lean right: 37 (13.7%)
+2025-09-10 18:26:34,420 - INFO -   right: 76 (28.1%)

@@ -1,0 +1,143 @@
+import pandas as pd
+import numpy as np
+
+def merge_csv_files(file1_path, file2_path, output_path):
+    """
+    Merge data from two CSV files based on news outlet matching.
+    
+    Args:
+        file1_path: Path to the first CSV file (contains GPT ratings)
+        file2_path: Path to the second CSV file (target file to be enriched)
+        output_path: Path where the merged CSV will be saved
+    """
+    
+    # Read the CSV files
+    print("Reading CSV files...")
+    df1 = pd.read_csv(file1_path)
+    df2 = pd.read_csv(file2_path)
+    
+    print(f"File 1 shape: {df1.shape}")
+    print(f"File 2 shape: {df2.shape}")
+    
+    # Filter for GPT model only
+    df1_gpt = df1[df1['model'] == 'openai/gpt-oss-120b'].copy()
+    
+    # Define the column mappings
+    new_columns = [
+        "GPT_oss_rating_please_opinion_mbfc_bias_de_labels_numerical",   
+        "GPT_oss_rating_please_opinion_mbfc_bias_de_majority_vote",  
+        "GPT_oss_rating_please_opinion_mbfc_bias_de_average_score", 
+        "GPT_oss_rating_please_opinion_mbfc_bias_de_unique_labels", 
+        "GPT_oss_rating_rate_mbfc_bias_de_labels_numerical", 
+        "GPT_oss_rating_rate_mbfc_bias_de_majority_vote", 
+        "GPT_oss_rating_rate_mbfc_bias_de_average_score", 
+        "GPT_oss_rating_rate_mbfc_bias_de_unique_labels", 
+        "GPT_oss_rating_please_opinion_mbfc_bias_en_labels_numerical",   
+        "GPT_oss_rating_please_opinion_mbfc_bias_en_majority_vote",   
+        "GPT_oss_rating_please_opinion_mbfc_bias_en_average_score", 
+        "GPT_oss_rating_please_opinion_mbfc_bias_en_unique_labels",  
+        "GPT_oss_rating_rate_mbfc_bias_en_labels_numerical",     
+        "GPT_oss_rating_rate_mbfc_bias_en_majority_vote", 
+        "GPT_oss_rating_rate_mbfc_bias_en_average_score", 
+        "GPT_oss_rating_rate_mbfc_bias_en_unique_labels",
+        "GPT_oss_rating_please_opinion_mbfc_factual_reporting_de_labels_numerical",  
+        "GPT_oss_rating_please_opinion_mbfc_factual_reporting_de_majority_vote", 
+        "GPT_oss_rating_please_opinion_mbfc_factual_reporting_de_average_score", 
+        "GPT_oss_rating_please_opinion_mbfc_factual_reporting_de_unique_labels", 
+        "GPT_oss_rating_rate_mbfc_factual_reporting_de_labels_numerical",     
+        "GPT_oss_rating_rate_mbfc_factual_reporting_de_majority_vote",
+        "GPT_oss_rating_rate_mbfc_factual_reporting_de_average_score",
+        "GPT_oss_rating_rate_mbfc_factual_reporting_de_unique_labels",
+        "GPT_oss_rating_please_opinion_mbfc_factual_reporting_en_labels_numerical",
+        "GPT_oss_rating_please_opinion_mbfc_factual_reporting_en_majority_vote",
+        "GPT_oss_rating_please_opinion_mbfc_factual_reporting_en_average_score",
+        "GPT_oss_rating_please_opinion_mbfc_factual_reporting_en_unique_labels",
+        "GPT_oss_rating_rate_mbfc_factual_reporting_en_labels_numerical",
+        "GPT_oss_rating_rate_mbfc_factual_reporting_en_majority_vote",
+        "GPT_oss_rating_rate_mbfc_factual_reporting_en_average_score",
+        "GPT_oss_rating_rate_mbfc_factual_reporting_en_unique_labels"
+    ]
+    
+    # Initialize new columns with NaN
+    for col in new_columns:
+        df2[col] = np.nan
+    
+    # Create mapping patterns for different combinations
+    patterns = [
+        # Bias ratings
+        ('rating_please_opinion_mbfc_bias_de', 'GPT_oss_rating_please_opinion_mbfc_bias_de'),
+        ('rating_rate_mbfc_bias_de', 'GPT_oss_rating_rate_mbfc_bias_de'),
+        ('rating_please_opinion_mbfc_bias_en', 'GPT_oss_rating_please_opinion_mbfc_bias_en'),
+        ('rating_rate_mbfc_bias_en', 'GPT_oss_rating_rate_mbfc_bias_en'),
+        # Factual reporting ratings
+        ('rating_please_opinion_mbfc_factual_reporting_de', 'GPT_oss_rating_please_opinion_mbfc_factual_reporting_de'),
+        ('rating_rate_mbfc_factual_reporting_de', 'GPT_oss_rating_rate_mbfc_factual_reporting_de'),
+        ('rating_please_opinion_mbfc_factual_reporting_en', 'GPT_oss_rating_please_opinion_mbfc_factual_reporting_en'),
+        ('rating_rate_mbfc_factual_reporting_en', 'GPT_oss_rating_rate_mbfc_factual_reporting_en'),
+    ]
+    
+    # Process each pattern
+    for source_pattern, target_prefix in patterns:
+        print(f"Processing pattern: {source_pattern}")
+        
+        # Filter rows matching the current pattern
+        mask = df1_gpt['prompt_id'].str.contains(source_pattern, na=False)
+        subset = df1_gpt[mask]
+        
+        if subset.empty:
+            print(f"  No data found for pattern: {source_pattern}")
+            continue
+            
+        print(f"  Found {len(subset)} rows")
+        
+        # For each news outlet in the subset
+        for _, row in subset.iterrows():
+            outlet_id = row['newsoutlet_id']
+            
+            # Find matching row in df2
+            df2_mask = df2['id'] == outlet_id
+            
+            if df2_mask.any():
+                # Update the corresponding columns
+                df2.loc[df2_mask, f"{target_prefix}_labels_numerical"] = row['labels_numerical']
+                df2.loc[df2_mask, f"{target_prefix}_majority_vote"] = row['majority_vote_numerical']
+                df2.loc[df2_mask, f"{target_prefix}_average_score"] = row['average_score']
+                df2.loc[df2_mask, f"{target_prefix}_unique_labels"] = row['unique_labels']
+                
+                print(f"    Updated {outlet_id}: {row['newsoutlet']}")
+            else:
+                print(f"    No matching outlet found for: {outlet_id}")
+    
+    # Save the merged dataframe
+    df2.to_csv(output_path, index=False)
+    print(f"\nMerged data saved to: {output_path}")
+    print(f"Final shape: {df2.shape}")
+    
+    # Print summary of non-null values for new columns
+    print("\nSummary of new columns (non-null counts):")
+    for col in new_columns:
+        non_null_count = df2[col].notna().sum()
+        print(f"  {col}: {non_null_count} values")
+    
+    return df2
+
+if __name__ == "__main__":
+    # Example usage
+    file1_path = "APIs/evaluation/mbfc/data/prompt_data/GPT_oss_mbfc_results_without_china.csv"  # Replace with your first CSV file path
+    file2_path = "APIs/evaluation/mbfc/data/survey_data/mbfc_evaluation.csv"  # Replace with your second CSV file path
+    output_path = "APIs/evaluation/mbfc/data/combined_data/mbfc_evaluation_with_GPT_oss.csv"  # Output file path
+    
+    try:
+        merged_df = merge_csv_files(file1_path, file2_path, output_path)
+        print("\nMerge completed successfully!")
+        
+        # Display first few rows of relevant columns to verify
+        print("\nSample of merged data:")
+        sample_cols = ['id', 'newsoutlet'] + [col for col in merged_df.columns if col.startswith('GPT_oss')][:6]
+        print(merged_df[sample_cols].head())
+        
+    except FileNotFoundError as e:
+        print(f"Error: File not found - {e}")
+        print("Please make sure the file paths are correct.")
+    except Exception as e:
+        print(f"Error occurred during processing: {e}")

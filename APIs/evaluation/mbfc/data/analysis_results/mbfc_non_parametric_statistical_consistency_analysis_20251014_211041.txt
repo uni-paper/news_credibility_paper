@@ -1,0 +1,571 @@
+STATISTICAL MODEL CONSISTENCY ANALYSIS
+================================================================================
+Analysis started: 2025-10-14 21:10:41
+Total observations: 1128
+Models: openai/gpt-oss-120b, meta-llama/Llama-3.3-70B-Instruct, mistralai/Mixtral-8x7B-Instruct-v0.1
+Languages: English, German
+Prompt types: opinion, rate
+Parameters: bias, factual_reporting
+
+====================================================================================================
+ANALYSIS FOR PARAMETER: BIAS
+====================================================================================================
+Observations for bias: 564
+Models in bias: openai/gpt-oss-120b, meta-llama/Llama-3.3-70B-Instruct, mistralai/Mixtral-8x7B-Instruct-v0.1
+================================================================================
+STATISTICAL TESTS FOR MODEL DIFFERENCES (bias)
+================================================================================
+Testing differences between 3 models:
+1. openai/gpt-oss-120b
+2. meta-llama/Llama-3.3-70B-Instruct
+3. mistralai/Mixtral-8x7B-Instruct-v0.1
+
+------------------------------------------------------------
+1. KRUSKAL-WALLIS TEST (Overall Model Comparison)
+------------------------------------------------------------
+Kruskal-Wallis H-statistic: 34.4337
+p-value: 0.000000
+Result: SIGNIFICANT (α = 0.05)
+✓ There are significant differences between models
+  → Proceeding with post-hoc pairwise comparisons...
+
+------------------------------------------------------------
+2. MANN-WHITNEY U TESTS (Pairwise Post-hoc Comparisons)
+------------------------------------------------------------
+
+Model Summary Statistics:
+                                        mean     std  count
+model                                                      
+meta-llama/Llama-3.3-70B-Instruct     0.9580  0.1079    188
+mistralai/Mixtral-8x7B-Instruct-v0.1  0.9713  0.0587    188
+openai/gpt-oss-120b                   0.8931  0.1538    188
+
+Post-hoc Pairwise Comparisons:
+(Only conducted because Kruskal-Wallis was significant)
+
+gpt-oss-120b vs Llama-3.3-70B-Instruct:
+  Mean agreement: 0.8931 vs 0.9580 (Δ = -0.0649)
+  Mann-Whitney U = 13359, p = 0.000000
+  Rank-Biserial r = +0.244 (small effect)
+  Cohen's d = -0.489 (small effect)
+  Result: SIGNIFICANT
+
+gpt-oss-120b vs Mixtral-8x7B-Instruct-v0.1:
+  Mean agreement: 0.8931 vs 0.9713 (Δ = -0.0782)
+  Mann-Whitney U = 13658, p = 0.000005
+  Rank-Biserial r = +0.227 (small effect)
+  Cohen's d = -0.672 (medium effect)
+  Result: SIGNIFICANT
+
+Llama-3.3-70B-Instruct vs Mixtral-8x7B-Instruct-v0.1:
+  Mean agreement: 0.9580 vs 0.9713 (Δ = -0.0133)
+  Mann-Whitney U = 18616, p = 0.207620
+  Rank-Biserial r = -0.053 (negligible effect)
+  Cohen's d = -0.153 (negligible effect)
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+3. LEVENE'S TEST (Variance Homogeneity Check)
+------------------------------------------------------------
+Note: This is a diagnostic test, not required for non-parametric tests
+Levene's statistic: 25.4838
+p-value: 0.000000
+✓ Models have significantly different variability
+  → This supports use of non-parametric tests
+
+================================================================================
+CONDITION-SPECIFIC MODEL COMPARISONS (bias)
+================================================================================
+
+------------------------------------------------------------
+CONDITION: ENGLISH + OPINION
+------------------------------------------------------------
+Kruskal-Wallis H = 11.7089, p = 0.002867
+*** SIGNIFICANT MODEL DIFFERENCES IN THIS CONDITION ***
+Model ranking in this condition:
+  1. Llama-3.3-70B-Instruct: 0.9851
+  2. Mixtral-8x7B-Instruct-v0.1: 0.9553
+  3. gpt-oss-120b: 0.9128
+
+------------------------------------------------------------
+CONDITION: ENGLISH + RATE
+------------------------------------------------------------
+Kruskal-Wallis H = 13.8981, p = 0.000960
+*** SIGNIFICANT MODEL DIFFERENCES IN THIS CONDITION ***
+Model ranking in this condition:
+  1. Mixtral-8x7B-Instruct-v0.1: 0.9851
+  2. Llama-3.3-70B-Instruct: 0.9745
+  3. gpt-oss-120b: 0.9085
+
+------------------------------------------------------------
+CONDITION: GERMAN + OPINION
+------------------------------------------------------------
+Kruskal-Wallis H = 13.4574, p = 0.001196
+*** SIGNIFICANT MODEL DIFFERENCES IN THIS CONDITION ***
+Model ranking in this condition:
+  1. Mixtral-8x7B-Instruct-v0.1: 0.9809
+  2. Llama-3.3-70B-Instruct: 0.9298
+  3. gpt-oss-120b: 0.8553
+
+------------------------------------------------------------
+CONDITION: GERMAN + RATE
+------------------------------------------------------------
+Kruskal-Wallis H = 4.4937, p = 0.105734
+No significant model differences
+
+================================================================================
+MODEL-SPECIFIC LANGUAGE EFFECTS (bias)
+================================================================================
+
+------------------------------------------------------------
+MODEL: GPT-OSS-120B
+------------------------------------------------------------
+English vs German:
+  English: 0.9106 (±0.1379)
+  German: 0.8755 (±0.1670)
+  Difference (DE - EN): +0.0351
+  Mann-Whitney U = 4863, p = 0.180226
+  Rank-Biserial r = +0.101 (small) [+ve=DE better, -ve=EN better]
+  Cohen's d = +0.229 (small)
+  CONCLUSION: DE is more consistent
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: LLAMA-3.3-70B-INSTRUCT
+------------------------------------------------------------
+English vs German:
+  English: 0.9798 (±0.0742)
+  German: 0.9362 (±0.1302)
+  Difference (DE - EN): +0.0436
+  Mann-Whitney U = 5100, p = 0.005250
+  Rank-Biserial r = +0.154 (small) [+ve=DE better, -ve=EN better]
+  Cohen's d = +0.412 (small)
+  CONCLUSION: DE is more consistent
+  Result: SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: MIXTRAL-8X7B-INSTRUCT-V0.1
+------------------------------------------------------------
+English vs German:
+  English: 0.9702 (±0.0669)
+  German: 0.9723 (±0.0495)
+  Difference (DE - EN): -0.0021
+  Mann-Whitney U = 4463, p = 0.874037
+  Rank-Biserial r = -0.010 (negligible) [+ve=DE better, -ve=EN better]
+  Cohen's d = -0.036 (negligible)
+  CONCLUSION: EN is more consistent
+  Result: NOT SIGNIFICANT
+
+================================================================================
+MODEL-SPECIFIC PROMPT EFFECTS (bias)
+================================================================================
+
+------------------------------------------------------------
+MODEL: GPT-OSS-120B
+------------------------------------------------------------
+opinion vs rate:
+  opinion: 0.8840 (±0.1635)
+  rate: 0.9021 (±0.1437)
+  Difference (opinion - rate): -0.0181
+  Mann-Whitney U = 4258, p = 0.631692
+  Rank-Biserial r = -0.036 (negligible) [+ve=opinion better, -ve=rate better]
+  Cohen's d = -0.118 (negligible)
+  CONCLUSION: RATE prompt is more consistent
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: LLAMA-3.3-70B-INSTRUCT
+------------------------------------------------------------
+opinion vs rate:
+  opinion: 0.9574 (±0.1102)
+  rate: 0.9585 (±0.1062)
+  Difference (opinion - rate): -0.0011
+  Mann-Whitney U = 4488, p = 0.774339
+  Rank-Biserial r = -0.016 (negligible) [+ve=opinion better, -ve=rate better]
+  Cohen's d = -0.010 (negligible)
+  CONCLUSION: RATE prompt is more consistent
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: MIXTRAL-8X7B-INSTRUCT-V0.1
+------------------------------------------------------------
+opinion vs rate:
+  opinion: 0.9681 (±0.0675)
+  rate: 0.9745 (±0.0485)
+  Difference (opinion - rate): -0.0064
+  Mann-Whitney U = 4279, p = 0.621723
+  Rank-Biserial r = -0.031 (negligible) [+ve=opinion better, -ve=rate better]
+  Cohen's d = -0.109 (negligible)
+  CONCLUSION: RATE prompt is more consistent
+  Result: NOT SIGNIFICANT
+
+================================================================================
+SUMMARY OF STATISTICAL FINDINGS (bias)
+================================================================================
+
+Statistical Tests Conducted:
+✓ Kruskal-Wallis Test (omnibus test)
+✓ Mann-Whitney U Tests (post-hoc pairwise)
+✓ Rank-Biserial Correlation (effect size for ordinal data)
+✓ Cohen's d (effect size for comparison)
+✓ Levene's Test (diagnostic only)
+
+Significant Results Found:
+- Model pairwise comparisons: 2/3
+- Condition-specific model differences: 3/4
+- Model-specific language effects: 1/3
+- Model-specific prompt effects: 0/3
+
+Significant Model Differences (with Effect Sizes):
+- gpt-oss-120b vs Llama-3.3-70B-Instruct:
+    p = 0.000000
+    Rank-Biserial r = +0.244 (small)
+    Cohen's d = -0.489 (small)
+- gpt-oss-120b vs Mixtral-8x7B-Instruct-v0.1:
+    p = 0.000005
+    Rank-Biserial r = +0.227 (small)
+    Cohen's d = -0.672 (medium)
+
+Conditions with Significant Model Differences:
+- English + opinion: p = 0.002867
+- English + rate: p = 0.000960
+- German + opinion: p = 0.001196
+
+Significant Model-Specific Language Effects:
+- Llama-3.3-70B-Instruct: English vs German
+    p = 0.005250, r = +0.154, d = +0.412
+
+------------------------------------------------------------
+CONCLUSIONS FOR BIAS
+------------------------------------------------------------
+✓ Models show statistically significant differences in consistency
+✓ Some conditions show stronger model differences than others
+✓ Some models are sensitive to language/prompt variations
+
+------------------------------------------------------------
+METHODOLOGICAL NOTE
+------------------------------------------------------------
+Non-parametric tests were used because:
+1. Data is ordinal (bias/credibility ratings)
+2. Distribution is multimodal with discrete values
+3. Equal intervals between scale points cannot be assumed
+
+Both Rank-Biserial (ordinal-appropriate) and Cohen's d
+(for comparability) effect sizes are reported.
+
+====================================================================================================
+ANALYSIS FOR PARAMETER: FACTUAL_REPORTING
+====================================================================================================
+Observations for factual_reporting: 564
+Models in factual_reporting: openai/gpt-oss-120b, meta-llama/Llama-3.3-70B-Instruct, mistralai/Mixtral-8x7B-Instruct-v0.1
+================================================================================
+STATISTICAL TESTS FOR MODEL DIFFERENCES (factual_reporting)
+================================================================================
+Testing differences between 3 models:
+1. openai/gpt-oss-120b
+2. meta-llama/Llama-3.3-70B-Instruct
+3. mistralai/Mixtral-8x7B-Instruct-v0.1
+
+------------------------------------------------------------
+1. KRUSKAL-WALLIS TEST (Overall Model Comparison)
+------------------------------------------------------------
+Kruskal-Wallis H-statistic: 120.3926
+p-value: 0.000000
+Result: SIGNIFICANT (α = 0.05)
+✓ There are significant differences between models
+  → Proceeding with post-hoc pairwise comparisons...
+
+------------------------------------------------------------
+2. MANN-WHITNEY U TESTS (Pairwise Post-hoc Comparisons)
+------------------------------------------------------------
+
+Model Summary Statistics:
+                                        mean     std  count
+model                                                      
+meta-llama/Llama-3.3-70B-Instruct     0.9452  0.1234    188
+mistralai/Mixtral-8x7B-Instruct-v0.1  0.9787  0.0482    188
+openai/gpt-oss-120b                   0.8277  0.1677    188
+
+Post-hoc Pairwise Comparisons:
+(Only conducted because Kruskal-Wallis was significant)
+
+gpt-oss-120b vs Llama-3.3-70B-Instruct:
+  Mean agreement: 0.8277 vs 0.9452 (Δ = -0.1176)
+  Mann-Whitney U = 10098, p = 0.000000
+  Rank-Biserial r = +0.429 (medium effect)
+  Cohen's d = -0.799 (medium effect)
+  Result: SIGNIFICANT
+
+gpt-oss-120b vs Mixtral-8x7B-Instruct-v0.1:
+  Mean agreement: 0.8277 vs 0.9787 (Δ = -0.1511)
+  Mann-Whitney U = 8380, p = 0.000000
+  Rank-Biserial r = +0.526 (large effect)
+  Cohen's d = -1.225 (large effect)
+  Result: SIGNIFICANT
+
+Llama-3.3-70B-Instruct vs Mixtral-8x7B-Instruct-v0.1:
+  Mean agreement: 0.9452 vs 0.9787 (Δ = -0.0335)
+  Mann-Whitney U = 16898, p = 0.296494
+  Rank-Biserial r = +0.044 (negligible effect)
+  Cohen's d = -0.358 (small effect)
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+3. LEVENE'S TEST (Variance Homogeneity Check)
+------------------------------------------------------------
+Note: This is a diagnostic test, not required for non-parametric tests
+Levene's statistic: 79.1526
+p-value: 0.000000
+✓ Models have significantly different variability
+  → This supports use of non-parametric tests
+
+================================================================================
+CONDITION-SPECIFIC MODEL COMPARISONS (factual_reporting)
+================================================================================
+
+------------------------------------------------------------
+CONDITION: GERMAN + OPINION
+------------------------------------------------------------
+Kruskal-Wallis H = 30.7643, p = 0.000000
+*** SIGNIFICANT MODEL DIFFERENCES IN THIS CONDITION ***
+Model ranking in this condition:
+  1. Mixtral-8x7B-Instruct-v0.1: 0.9894
+  2. Llama-3.3-70B-Instruct: 0.9298
+  3. gpt-oss-120b: 0.8149
+
+------------------------------------------------------------
+CONDITION: GERMAN + RATE
+------------------------------------------------------------
+Kruskal-Wallis H = 29.1240, p = 0.000000
+*** SIGNIFICANT MODEL DIFFERENCES IN THIS CONDITION ***
+Model ranking in this condition:
+  1. Mixtral-8x7B-Instruct-v0.1: 0.9766
+  2. Llama-3.3-70B-Instruct: 0.9489
+  3. gpt-oss-120b: 0.8170
+
+------------------------------------------------------------
+CONDITION: ENGLISH + OPINION
+------------------------------------------------------------
+Kruskal-Wallis H = 29.9571, p = 0.000000
+*** SIGNIFICANT MODEL DIFFERENCES IN THIS CONDITION ***
+Model ranking in this condition:
+  1. Mixtral-8x7B-Instruct-v0.1: 0.9787
+  2. Llama-3.3-70B-Instruct: 0.9319
+  3. gpt-oss-120b: 0.8234
+
+------------------------------------------------------------
+CONDITION: ENGLISH + RATE
+------------------------------------------------------------
+Kruskal-Wallis H = 36.1133, p = 0.000000
+*** SIGNIFICANT MODEL DIFFERENCES IN THIS CONDITION ***
+Model ranking in this condition:
+  1. Llama-3.3-70B-Instruct: 0.9702
+  2. Mixtral-8x7B-Instruct-v0.1: 0.9702
+  3. gpt-oss-120b: 0.8553
+
+================================================================================
+MODEL-SPECIFIC LANGUAGE EFFECTS (factual_reporting)
+================================================================================
+
+------------------------------------------------------------
+MODEL: GPT-OSS-120B
+------------------------------------------------------------
+English vs German:
+  English: 0.8394 (±0.1490)
+  German: 0.8160 (±0.1845)
+  Difference (DE - EN): +0.0234
+  Mann-Whitney U = 4624, p = 0.570192
+  Rank-Biserial r = +0.047 (negligible) [+ve=DE better, -ve=EN better]
+  Cohen's d = +0.140 (negligible)
+  CONCLUSION: DE is more consistent
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: LLAMA-3.3-70B-INSTRUCT
+------------------------------------------------------------
+English vs German:
+  English: 0.9511 (±0.1134)
+  German: 0.9394 (±0.1330)
+  Difference (DE - EN): +0.0117
+  Mann-Whitney U = 4462, p = 0.870497
+  Rank-Biserial r = +0.010 (negligible) [+ve=DE better, -ve=EN better]
+  Cohen's d = +0.095 (negligible)
+  CONCLUSION: DE is more consistent
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: MIXTRAL-8X7B-INSTRUCT-V0.1
+------------------------------------------------------------
+English vs German:
+  English: 0.9745 (±0.0567)
+  German: 0.9830 (±0.0378)
+  Difference (DE - EN): -0.0085
+  Mann-Whitney U = 4175, p = 0.345505
+  Rank-Biserial r = -0.055 (negligible) [+ve=DE better, -ve=EN better]
+  Cohen's d = -0.177 (negligible)
+  CONCLUSION: EN is more consistent
+  Result: NOT SIGNIFICANT
+
+================================================================================
+MODEL-SPECIFIC PROMPT EFFECTS (factual_reporting)
+================================================================================
+
+------------------------------------------------------------
+MODEL: GPT-OSS-120B
+------------------------------------------------------------
+opinion vs rate:
+  opinion: 0.8191 (±0.1743)
+  rate: 0.8362 (±0.1612)
+  Difference (opinion - rate): -0.0170
+  Mann-Whitney U = 4247, p = 0.636772
+  Rank-Biserial r = -0.039 (negligible) [+ve=opinion better, -ve=rate better]
+  Cohen's d = -0.101 (negligible)
+  CONCLUSION: RATE prompt is more consistent
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: LLAMA-3.3-70B-INSTRUCT
+------------------------------------------------------------
+opinion vs rate:
+  opinion: 0.9309 (±0.1287)
+  rate: 0.9596 (±0.1167)
+  Difference (opinion - rate): -0.0287
+  Mann-Whitney U = 3860, p = 0.036674
+  Rank-Biserial r = -0.126 (small) [+ve=opinion better, -ve=rate better]
+  Cohen's d = -0.234 (small)
+  CONCLUSION: RATE prompt is more consistent
+  Result: SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: MIXTRAL-8X7B-INSTRUCT-V0.1
+------------------------------------------------------------
+opinion vs rate:
+  opinion: 0.9840 (±0.0368)
+  rate: 0.9734 (±0.0571)
+  Difference (opinion - rate): +0.0106
+  Mann-Whitney U = 4754, p = 0.191190
+  Rank-Biserial r = +0.076 (negligible) [+ve=opinion better, -ve=rate better]
+  Cohen's d = +0.221 (small)
+  CONCLUSION: OPINION prompt is more consistent
+  Result: NOT SIGNIFICANT
+
+================================================================================
+SUMMARY OF STATISTICAL FINDINGS (factual_reporting)
+================================================================================
+
+Statistical Tests Conducted:
+✓ Kruskal-Wallis Test (omnibus test)
+✓ Mann-Whitney U Tests (post-hoc pairwise)
+✓ Rank-Biserial Correlation (effect size for ordinal data)
+✓ Cohen's d (effect size for comparison)
+✓ Levene's Test (diagnostic only)
+
+Significant Results Found:
+- Model pairwise comparisons: 2/3
+- Condition-specific model differences: 4/4
+- Model-specific language effects: 0/3
+- Model-specific prompt effects: 1/3
+
+Significant Model Differences (with Effect Sizes):
+- gpt-oss-120b vs Llama-3.3-70B-Instruct:
+    p = 0.000000
+    Rank-Biserial r = +0.429 (medium)
+    Cohen's d = -0.799 (medium)
+- gpt-oss-120b vs Mixtral-8x7B-Instruct-v0.1:
+    p = 0.000000
+    Rank-Biserial r = +0.526 (large)
+    Cohen's d = -1.225 (large)
+
+Conditions with Significant Model Differences:
+- German + opinion: p = 0.000000
+- German + rate: p = 0.000000
+- English + opinion: p = 0.000000
+- English + rate: p = 0.000000
+
+Significant Model-Specific Prompt Effects:
+- Llama-3.3-70B-Instruct: opinion vs rate
+    p = 0.036674, r = -0.126, d = -0.234
+
+------------------------------------------------------------
+CONCLUSIONS FOR FACTUAL_REPORTING
+------------------------------------------------------------
+✓ Models show statistically significant differences in consistency
+✓ Some conditions show stronger model differences than others
+✓ Some models are sensitive to language/prompt variations
+
+------------------------------------------------------------
+METHODOLOGICAL NOTE
+------------------------------------------------------------
+Non-parametric tests were used because:
+1. Data is ordinal (bias/credibility ratings)
+2. Distribution is multimodal with discrete values
+3. Equal intervals between scale points cannot be assumed
+
+Both Rank-Biserial (ordinal-appropriate) and Cohen's d
+(for comparability) effect sizes are reported.
+
+====================================================================================================
+CROSS-PARAMETER MODEL CONSISTENCY COMPARISON
+====================================================================================================
+This analysis tests whether models show consistent performance patterns
+across different types of assessments (bias vs factual_reporting)
+
+------------------------------------------------------------
+PARAMETER DIFFICULTY COMPARISON
+------------------------------------------------------------
+
+Parameter Summary Statistics:
+                      mean     std  count
+examined_parameter                       
+bias                0.9408  0.1185    564
+factual_reporting   0.9172  0.1392    564
+
+Kruskal-Wallis test for parameter differences:
+  H-statistic: 8.1813
+  p-value: 0.004233
+  Result: SIGNIFICANT
+  → Some parameters are significantly more difficult to assess consistently
+  Parameter ranking (easiest to hardest):
+    1. bias: 0.9408
+    2. factual_reporting: 0.9172
+
+  Pairwise comparison:
+    bias vs factual_reporting:
+    Mean difference: +0.0236
+    Mann-Whitney U = 171871, p = 0.004234
+    Rank-Biserial r = -0.081 (negligible)
+    Cohen's d = +0.182 (negligible)
+
+------------------------------------------------------------
+MODEL-SPECIFIC PARAMETER EFFECTS
+------------------------------------------------------------
+
+GPT-OSS-120B:
+  bias: 0.8931
+  factual_reporting: 0.8277
+  Difference: +0.0654
+  Mann-Whitney U = 21829, p = 0.000027
+  Rank-Biserial r = -0.235 (small)
+  Cohen's d = +0.407 (small)
+  Result: SIGNIFICANT
+
+LLAMA-3.3-70B-INSTRUCT:
+  bias: 0.9580
+  factual_reporting: 0.9452
+  Difference: +0.0128
+  Mann-Whitney U = 18450, p = 0.282692
+  Rank-Biserial r = -0.044 (negligible)
+  Cohen's d = +0.110 (negligible)
+  Result: NOT SIGNIFICANT
+
+MIXTRAL-8X7B-INSTRUCT-V0.1:
+  bias: 0.9713
+  factual_reporting: 0.9787
+  Difference: -0.0074
+  Mann-Whitney U = 16682, p = 0.194084
+  Rank-Biserial r = +0.056 (negligible)
+  Cohen's d = -0.139 (negligible)
+  Result: NOT SIGNIFICANT
+
+Analysis completed: 2025-10-14 21:10:41
+Results saved to: statistical_consistency_analysis_20251014_211041.txt

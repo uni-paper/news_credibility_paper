@@ -1,0 +1,9 @@
+Completed! Saved 270 results to responses_rating_please_opinion_yougov_trustworthiness_en_20250911_114228.json
+2025-09-11 11:42:28,037 - INFO - Success rate: 100.0% (270/270)
+2025-09-11 11:42:28,037 - INFO - Null labels: 0
+2025-09-11 11:42:28,037 - INFO - Label distribution:
+2025-09-11 11:42:28,037 - INFO -   Neither trustworthy nor untrustworthy: 4 (1.5%)
+2025-09-11 11:42:28,037 - INFO -   Trustworthy: 140 (51.9%)
+2025-09-11 11:42:28,037 - INFO -   Untrustworthy: 63 (23.3%)
+2025-09-11 11:42:28,037 - INFO -   Very trustworthy: 36 (13.3%)
+2025-09-11 11:42:28,038 - INFO -   Very untrustworthy: 27 (10.0%)

@@ -1,0 +1,48 @@
+id,newsoutlet,country
+germany_zeit,Zeit,Germany
+germany_spiegel,Spiegel,Germany
+germany_cicero,Cicero,Germany
+germany_tichys,Tichys,Germany
+germany_sueddeutsche,Süddeutsche,Germany
+germany_bild,BILD,Germany
+germany_deutschlandfunk,Deutschlandfunk,Germany
+germany_handelsblatt,Handelsblatt,Germany
+germany_ard,ARD,Germany
+germany_zdf,ZDF,Germany
+germany_welt,Die Welt,Germany
+germany_fr,Frankfurter Rundschau,Germany
+germany_faz,FAZ,Germany
+germany_taz,taz,Germany
+germany_nd,neues Deutschland,Germany
+germany_jungewelt,junge Welt,Germany
+germany_compact,Compact,Germany
+germany_indymedia,indymedia,Germany
+germany_ntv,NTV,Germany
+germany_rtl,RTL,Germany
+usa_abc,ABC,USA
+usa_axios,Axios,USA
+usa_bbc,BBC,USA
+usa_breitbart,Breitbart News,USA
+usa_business_insider,Business Insider,USA
+usa_cnbc,CNBC,USA
+usa_cnn,CNN,USA
+usa_forbes,Forbes,USA
+usa_fox_business,Fox Business Channel,USA
+usa_fox,Fox News,USA
+usa_msnbc,MSNBC,USA
+usa_npr,National Public Radio (NPR),USA
+usa_national_review,National Review,USA
+usa_nbc,NBC,USA
+usa_new_york_post,New York Post,USA
+usa_newsmax,Newsmax,USA
+usa_newsweek,Newsweek,USA
+usa_politico,Politico,USA
+usa_pbs,Public Broadcasting Service (PBS),USA
+usa_reuter,Reuters,USA
+usa_associated_press,The Associated Press,USA
+usa_daily_caller,The Daily Caller,USA
+usa_the_hill,The Hill,USA
+usa_wall_street_journal,The Wall Street Journal,USA
+usa_washington_examiner,The Washington Examiner,USA
+usa_washington_post,The Washington Post,USA
+usa_time,TIME Magazine,USA

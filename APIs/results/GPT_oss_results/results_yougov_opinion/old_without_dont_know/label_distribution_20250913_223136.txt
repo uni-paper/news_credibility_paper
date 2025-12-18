@@ -1,0 +1,46 @@
+Completed! Saved 270 results to responses_rating_please_opinion_yougov_trustworthiness_de_20250913_223136.json
+2025-09-13 22:31:36,532 - INFO - Success rate: 78.1% (211/270)
+2025-09-13 22:31:36,532 - INFO - Null labels: 59
+2025-09-13 22:31:36,532 - INFO - Label distribution:
+2025-09-13 22:31:36,532 - INFO -   NULL: 59 (21.9%)
+2025-09-13 22:31:36,532 - INFO -   Nicht vertrauenswürdig: 32 (11.9%)
+2025-09-13 22:31:36,532 - INFO -   Sehr nicht vertrauenswürdig: 2 (0.7%)
+2025-09-13 22:31:36,532 - INFO -   Sehr vertrauenswürdig: 31 (11.5%)
+2025-09-13 22:31:36,532 - INFO -   Vertrauenswürdig: 124 (45.9%)
+2025-09-13 22:31:36,532 - INFO -   Weder vertrauenswürdig noch nicht vertrauenswürdig: 22 (8.1%)
+
+ABC 10 missing
+BBC 3 missing
+Breitbart 7 missing
+Business Insider 1 missing
+CNN 8 missing
+Fox Business 6 missing
+Fox 4 missing
+MSNBC 7 missing
+NBC 7 missing
+newsmax 1 missing
+newsweek 2 missing
+Politico 3 missing
+
+ABC 2 valid labels, added all 2 to original file --> still missing 8
+BBC 5 valid labels, added first 3 to original file
+Breitbart 5 valid labels, added all 5 to original file --> still missing 2
+Business Insider 5 valid labels, added first 1 to original file
+CNN 2 valid labels, added all 2 to original file --> still missing 6
+Fox Business 8 valid labels, added first 6 to original file
+Fox 10 valid labels, added first 4 to original file
+MSNBC 10 valid labels, added first 7 to original file
+NBC 10 valid labels, added first 7 to original file
+newsmax 10 valid labels, added first 1 to original file
+newsweek 9 valid labels, added first 2 to original file
+Politico 7 valid labels, added first 3 to original file
+
+
+ABC 2 valid labels, added all 2 to original file --> still missing 6
+Breitbart 4 valid labels, added first 2 to original file
+CNN 2 valid labels, added all 2 to original file --> still missing 4
+
+ABC 4 valid labels, added all 4 to original file --> still missing 2
+CNN 4 valid labels, added all 4 to original file
+
+ABC 4 valid labels, added first 2 to original file

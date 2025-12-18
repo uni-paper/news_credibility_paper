@@ -1,0 +1,5 @@
+Completed! Saved 10 results to responses_rating_please_opinion_mbfc_factual_reporting_en_20250914_002709.json
+2025-09-14 00:27:09,644 - INFO - Success rate: 0.0% (0/10)
+2025-09-14 00:27:09,644 - INFO - Null labels: 10
+2025-09-14 00:27:09,644 - INFO - Label distribution:
+2025-09-14 00:27:09,644 - INFO -   NULL: 10 (100.0%)

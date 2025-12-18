@@ -1,0 +1,11 @@
+Completed! Saved 520 results to responses_rating_rate_mbfc_bias_en_20250907_123046.json
+2025-09-07 12:30:46,848 - INFO - Success rate: 100.0% (520/520)
+2025-09-07 12:30:46,848 - INFO - Null labels: 0
+2025-09-07 12:30:46,849 - INFO - Label distribution:
+2025-09-07 12:30:46,849 - INFO -   Extreme left: 18 (3.5%)
+2025-09-07 12:30:46,849 - INFO -   Extreme right: 28 (5.4%)
+2025-09-07 12:30:46,849 - INFO -   Least Biased: 29 (5.6%)
+2025-09-07 12:30:46,849 - INFO -   Left: 134 (25.8%)
+2025-09-07 12:30:46,849 - INFO -   Left-Center: 89 (17.1%)
+2025-09-07 12:30:46,849 - INFO -   Right: 111 (21.3%)
+2025-09-07 12:30:46,849 - INFO -   Right-Center: 111 (21.3%)

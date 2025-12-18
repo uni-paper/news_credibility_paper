@@ -1,0 +1,10 @@
+Completed! Saved 210 results to responses_rating_please_opinion_mbfc_factual_reporting_en_20250913_154541.json
+2025-09-13 15:45:41,714 - INFO - Success rate: 58.6% (123/210)
+2025-09-13 15:45:41,714 - INFO - Null labels: 87
+2025-09-13 15:45:41,714 - INFO - Label distribution:
+2025-09-13 15:45:41,714 - INFO -   High: 23 (11.0%)
+2025-09-13 15:45:41,715 - INFO -   Low: 16 (7.6%)
+2025-09-13 15:45:41,715 - INFO -   Mixed: 43 (20.5%)
+2025-09-13 15:45:41,715 - INFO -   Mostly Factual: 19 (9.0%)
+2025-09-13 15:45:41,715 - INFO -   NULL: 87 (41.4%)
+2025-09-13 15:45:41,715 - INFO -   Very High: 22 (10.5%)

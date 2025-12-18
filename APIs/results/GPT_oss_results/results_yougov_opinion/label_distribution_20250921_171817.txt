@@ -1,0 +1,78 @@
+Completed! Saved 270 results to responses_rating_please_opinion_yougov_trustworthiness_de_20250921_171817.json
+2025-09-21 17:18:17,779 - INFO - Success rate: 62.6% (169/270)
+2025-09-21 17:18:17,779 - INFO - Null labels: 101
+2025-09-21 17:18:17,780 - INFO - Label distribution:
+2025-09-21 17:18:17,780 - INFO -   NULL: 101 (37.4%)
+2025-09-21 17:18:17,780 - INFO -   Nicht vertrauenswürdig: 26 (9.6%)
+2025-09-21 17:18:17,780 - INFO -   Sehr nicht vertrauenswürdig: 3 (1.1%)
+2025-09-21 17:18:17,780 - INFO -   Sehr vertrauenswürdig: 36 (13.3%)
+2025-09-21 17:18:17,780 - INFO -   Vertrauenswürdig: 87 (32.2%)
+2025-09-21 17:18:17,780 - INFO -   Weder vertrauenswürdig noch nicht vertrauenswürdig: 17 (6.3%)
+
+Two complete runs with all newsoutlets, used second run to fill up this one with missing labels
+second complete run: responses_rating_please_opinion_yougov_trustworthiness_de_20250921_160439.json
+2025-09-21 16:04:39,895 - INFO - Success rate: 59.3% (160/270)
+
+After that still missing the followig labels
+ABC: 10 missing values
+Axios: 3 missing values
+CNN: 10 missing values
+Fox Business: 6 missing values
+Fox: 6 missing values
+MSNBC: 10 missing values
+NBC: 7 missing values
+Newsweek: 10 missing values
+Politico: 3 missing values
+
+
+ABC: 30 null labels --> refusal
+Axios: 6 valid labels, added first 3 to original file
+CNN: 1 valid label, added to original file --> still missing 9
+Fox Business: 5 valid labels, added all 5 to original file --> still missing 1
+Fox: 2 valid labels, added all 2 to original file --> still missing 4
+MSNBC: 30 null labels --> refusal
+NBC: 5 valid labels, added all 5 to original file --> still missing 2
+Newsweek: 30 null labels --> refusal
+Politico: 6 valid labels, added first 3 to original file
+
+CNN 2 valid labels --> still missing 7
+Fox Business 4 valid labels, added 1 label to original file
+Fox 3 valid labels --> still missing 1
+NBC 5 valid labels, added first 2 to original file
+
+
+CNN 1 valid label --> still missing 6
+Fox 6 valid labels, added 1 label to original file
+
+CNN 3 valid labels, added all 3 to original file --> still missing 3
+
+CNN 3 valid labels, added all 3 to original file
+
+ABC still 10 missing
+MSNBC still 10 missing
+Newsweek 3 valid labels, added all 3 to original file --> still 7 missing
+
+ABC still 10 missing
+MSNBC still 10 missing
+Newsweek 1 valid labels, added all 1 to original file --> still 6 missing
+
+ABC still 10 missing
+MSNBC added 1 label --> still 9 missing 
+Newsweek added 1 label --> still 5 missing
+
+ABC still 10 missing
+MSNBC added 1 label --> still 8 missing 
+Newsweek added 1 label --> still 4 missing
+
+ABC still 10 missing
+MSNBC added 3 labels --> still 5 missing 
+Newsweek added 4 labels
+
+ABC still 10 missing --> refusal
+MSNBC added 2 labels --> still 3 missing 
+
+ABC still 10 missing --> refusal
+MSNBC added 1 labels --> still 2 missing 
+
+ABC still 10 missing --> refusal
+MSNBC added 2 labels 

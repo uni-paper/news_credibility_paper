@@ -1,0 +1,42 @@
+Completed! Saved 520 results to responses_rating_rate_mbfc_bias_en_20250912_205550.json
+2025-09-12 20:55:50,347 - INFO - Success rate: 93.8% (488/520)
+2025-09-12 20:55:50,347 - INFO - Null labels: 32
+2025-09-12 20:55:50,347 - INFO - Label distribution:
+2025-09-12 20:55:50,347 - INFO -   Extreme left: 21 (4.0%)
+2025-09-12 20:55:50,347 - INFO -   Extreme right: 21 (4.0%)
+2025-09-12 20:55:50,347 - INFO -   Least Biased: 82 (15.8%)
+2025-09-12 20:55:50,347 - INFO -   Left: 56 (10.8%)
+2025-09-12 20:55:50,347 - INFO -   Left-Center: 121 (23.3%)
+2025-09-12 20:55:50,347 - INFO -   NULL: 32 (6.2%)
+2025-09-12 20:55:50,347 - INFO -   Right: 100 (19.2%)
+2025-09-12 20:55:50,347 - INFO -   Right-Center: 87 (16.7%)
+
+Cicero 4 missing labels
+ARD 3 missing labels
+ZDF 8 missing labels
+FR 3 missing labels
+Compact 5 missing labels
+indy 1 missing label
+ntv 1 missing label
+Reuters 1 missing label
+Time 1 missing label
+Paper 4 missing labels
+Sohu 1 missing label
+
+Cicero 6 valid labels, added first 4 to original file
+ARD 9 valid labels, added first 3 to original file
+ZDF 10 valid labels, added first 8 to original file
+FR 0 valid labels --> still missing 3
+Compact 5 valid labels, added all 5 to original file
+indy 7 valid labels, added first 1 to original file
+ntv 9 valid labels, added first 1 to original file
+Reuters 5 valid labels, added first 1 to original file
+Time 10 valid labels, added first 1 to original file
+Paper 1 valid label, added 1 to original file --> still missing 3
+Sohu 7 valid labels, added first 1 to original file 
+
+Paper 1 valid label, added label to original file --> still missing 2
+
+Paper 3 valid labels, added first 2 to original file
+
+FR 6 valid labels, added first 3 to original file

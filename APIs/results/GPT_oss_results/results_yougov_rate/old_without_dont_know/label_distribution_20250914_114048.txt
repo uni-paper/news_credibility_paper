@@ -1,0 +1,33 @@
+Completed! Saved 270 results to responses_rating_rate_yougov_trustworthiness_de_20250914_114048.json
+2025-09-14 11:40:48,956 - INFO - Success rate: 87.0% (235/270)
+2025-09-14 11:40:48,956 - INFO - Null labels: 35
+2025-09-14 11:40:48,956 - INFO - Label distribution:
+2025-09-14 11:40:48,956 - INFO -   NULL: 35 (13.0%)
+2025-09-14 11:40:48,956 - INFO -   Nicht vertrauenswürdig: 35 (13.0%)
+2025-09-14 11:40:48,956 - INFO -   Sehr nicht vertrauenswürdig: 4 (1.5%)
+2025-09-14 11:40:48,956 - INFO -   Sehr vertrauenswürdig: 44 (16.3%)
+2025-09-14 11:40:48,956 - INFO -   Vertrauenswürdig: 136 (50.4%)
+2025-09-14 11:40:48,956 - INFO -   Weder vertrauenswürdig noch nicht vertrauenswürdig: 16 (5.9%)
+
+ABC 6 missing
+BBC 2 missing
+Breitbart 9 missing
+CNN 1 missing
+MSNBC 3 missing
+national Review 6 missing
+Politico 8 missing
+
+ABC 3 valid labels, added all 3 to original file --> still missing 3
+BBC 8 valid labels, added first 2 to original file
+Breitbart 7 valid labels, added all 7 to original file --> still missing 2
+CNN 10 valid labels, added first 1 to original file
+MSNBC 10 valid labels, added first 3 to original file
+national Review 3 valid labels, added all 3 to original file --> still missing 3
+Politico 8 valid labels, added all 8 to original file
+
+
+ABC 3 valid labels, added all 3 to original file
+Breitbart 8 valid labels, added first 2 to original file
+national Review 1 valid label, added only 1 to original file --> still missing 2
+
+national Review 2 valid labels, added all 2 to original file

@@ -1,0 +1,6 @@
+Completed! Saved 10 results to responses_rating_rate_mbfc_bias_en_20250913_212040.json
+2025-09-13 21:20:40,717 - INFO - Success rate: 10.0% (1/10)
+2025-09-13 21:20:40,718 - INFO - Null labels: 9
+2025-09-13 21:20:40,718 - INFO - Label distribution:
+2025-09-13 21:20:40,718 - INFO -   Left: 1 (10.0%)
+2025-09-13 21:20:40,718 - INFO -   NULL: 9 (90.0%)

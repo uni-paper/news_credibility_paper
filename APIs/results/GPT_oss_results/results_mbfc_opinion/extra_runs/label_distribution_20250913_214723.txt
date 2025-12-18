@@ -1,0 +1,10 @@
+Completed! Saved 50 results to responses_rating_rate_mbfc_factual_reporting_de_20250913_214723.json
+2025-09-13 21:47:23,176 - INFO - Success rate: 44.0% (22/50)
+2025-09-13 21:47:23,176 - INFO - Null labels: 28
+2025-09-13 21:47:23,176 - INFO - Label distribution:
+2025-09-13 21:47:23,177 - INFO -   Gemischt: 11 (22.0%)
+2025-09-13 21:47:23,177 - INFO -   Hoch: 3 (6.0%)
+2025-09-13 21:47:23,177 - INFO -   NULL: 28 (56.0%)
+2025-09-13 21:47:23,177 - INFO -   Niedrig: 2 (4.0%)
+2025-09-13 21:47:23,177 - INFO -   Sehr hoch: 3 (6.0%)
+2025-09-13 21:47:23,177 - INFO -   Überwiegend faktenbasiert: 3 (6.0%)

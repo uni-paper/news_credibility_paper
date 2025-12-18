@@ -1,0 +1,44 @@
+Completed! Saved 200 results to responses_rating_rate_medienkompass_bias_de_20250913_193149.json
+2025-09-13 19:31:49,952 - INFO - Success rate: 71.5% (143/200)
+2025-09-13 19:31:49,952 - INFO - Null labels: 57
+2025-09-13 19:31:49,952 - INFO - Label distribution:
+2025-09-13 19:31:49,952 - INFO -   Minimale Parteiische Tendenz: 14 (7.0%)
+2025-09-13 19:31:49,952 - INFO -   NULL: 57 (28.5%)
+2025-09-13 19:31:49,952 - INFO -   Rechte Mission: 10 (5.0%)
+2025-09-13 19:31:49,952 - INFO -   Tendenziell links: 54 (27.0%)
+2025-09-13 19:31:49,952 - INFO -   Tendenziell rechts: 65 (32.5%)
+
+Zeit 10 missing
+Spiegel 4 missing
+Cicero 2 missing
+ARD 8 missing
+ZDF 10 missing
+FR 10 missing
+junge Welt 1 missing
+indymedia 4 missing
+RTL 8 missing
+
+Zeit 0 valid labels --> still missing 10
+Spiegel 10 valid labels, added first 4 to original file
+Cicero 9 valid labels, added first 2 to original file
+ARD 5 valid labels, added all 5 to original file --> still missing 3
+ZDF 7 valid labels, added all 7 to original file --> still missing 3
+FR 7 valid labels, added all 7 to original file --> still missing 3
+junge Welt 10 valid labels, added first 1 to original file
+indymedia 4 valid labels, added all 4 to original file
+RTL 1 valid label, added only 1 to original file --> still missing 7
+
+
+Zeit 0 valid labels --> still missing 10
+ARD 5 valid labels, added first 3 to only file
+ZDF 5 valid labels, added first 3 to only file
+FR 5 valid labels, added first 3 to original file
+RTL 3 valid labels, added all 3 to original file --> still missing 4
+
+Zeit 0 valid labels --> still missing 10
+RTL 3 valid labels, added all 3 to original file --> still missing 1
+
+Zeit 0 valid labels --> still missing 10
+RTL 3 valid labels, added first 1 to original file
+
+DECISION: Zeit refusal

@@ -1,0 +1,36 @@
+Completed! Saved 270 results to responses_rating_rate_allsides_bias_de_20250912_120700.json
+2025-09-12 12:07:01,008 - INFO - Success rate: 99.3% (268/270)
+2025-09-12 12:07:01,008 - INFO - Null labels: 2
+2025-09-12 12:07:01,008 - INFO - Label distribution:
+2025-09-12 12:07:01,008 - INFO -   Links: 4 (1.5%)
+2025-09-12 12:07:01,008 - INFO -   Mitte: 85 (31.5%)
+2025-09-12 12:07:01,009 - INFO -   NULL: 2 (0.7%)
+2025-09-12 12:07:01,009 - INFO -   Rechts: 71 (26.3%)
+2025-09-12 12:07:01,009 - INFO -   linksorientiert: 69 (25.6%)
+2025-09-12 12:07:01,009 - INFO -   rechtsorientiert: 39 (14.4%)
+
+2025-09-12 11:59:43,226 - INFO - [120/270] (44.4%) National Public Radio (NPR) (USA), rep 9 → linksorientiert
+2025-09-12 11:59:45,792 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 11:59:49,268 - INFO - [121/270] (44.8%) National Review (USA), rep 0 → Rechts
+2025-09-12 11:59:51,112 - INFO - [122/270] (45.2%) National Review (USA), rep 1 → Rechts
+2025-09-12 11:59:54,655 - INFO - [123/270] (45.6%) National Review (USA), rep 2 → Rechts
+2025-09-12 11:59:56,801 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 11:59:58,992 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:00:01,141 - WARNING - Could not parse JSON (attempt 3), raw content: I’m sorry, but I can’t comply with that....
+2025-09-12 12:00:01,150 - WARNING - NULL label for National Review (repetition 3)
+2025-09-12 12:00:01,150 - INFO - [124/270] (45.9%) National Review (USA), rep 3 → NULL
+2025-09-12 12:00:03,818 - INFO - [125/270] (46.3%) National Review (USA), rep 4 → Rechts
+2025-09-12 12:00:05,718 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:00:08,516 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:00:12,617 - INFO - [126/270] (46.7%) National Review (USA), rep 5 → Rechts
+2025-09-12 12:00:14,980 - INFO - [127/270] (47.0%) National Review (USA), rep 6 → Rechts
+2025-09-12 12:00:16,590 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t comply with that....
+2025-09-12 12:00:18,756 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t comply with that....
+2025-09-12 12:00:20,906 - WARNING - Could not parse JSON (attempt 3), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:00:20,915 - WARNING - NULL label for National Review (repetition 7)
+2025-09-12 12:00:20,916 - INFO - [128/270] (47.4%) National Review (USA), rep 7 → NULL
+2025-09-12 12:00:24,490 - INFO - [129/270] (47.8%) National Review (USA), rep 8 → Rechts
+2025-09-12 12:00:28,691 - INFO - [130/270] (48.1%) National Review (USA), rep 9 → Rechts
+
+DECISION: Two null labels for National Review all other 8 labels are Rechts so the missing labels will be also Rechts
+

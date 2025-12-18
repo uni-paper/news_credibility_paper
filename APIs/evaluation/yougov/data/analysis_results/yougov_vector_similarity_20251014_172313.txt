@@ -1,0 +1,269 @@
+YOUGOV TRUSTWORTHINESS VECTOR SIMILARITY ANALYSIS
+================================================================================
+Analysis started: 2025-10-14 17:23:14
+Primary metric: Cosine Similarity (higher = more similar, range 0-1)
+Secondary metric: Jensen-Shannon Divergence (lower = more similar, range 0-1)
+
+Total comparisons: 1292
+Models: openai/gpt-oss-120b, meta-llama/Llama-3.3-70B-Instruct, mistralai/Mixtral-8x7B-Instruct-v0.1
+Languages: de, en
+Prompt types: rate, please_opinion
+Parameters: trustworthiness
+
+
+================================================================================
+LANGUAGE ACCURACY COMPARISON
+================================================================================
+Direct comparison: Is the model more accurate in German or English?
+
+
+TRUSTWORTHINESS ASSESSMENT:
+------------------------------------------------------------
+
+Model: gpt-oss-120b
+
+  DE:
+    Mean Cosine Similarity: 0.4454 ± 0.1893
+    Mean JS Divergence: 0.6137 ± 0.0837
+    Mean Euclidean Distance: 0.8123
+    N comparisons: 212
+
+  EN:
+    Mean Cosine Similarity: 0.4262 ± 0.1962
+    Mean JS Divergence: 0.6269 ± 0.0843
+    Mean Euclidean Distance: 0.8352
+    N comparisons: 216
+
+  CONCLUSION (Cosine Similarity): DE is more accurate
+    Cosine difference: 0.0191
+    Mann-Whitney U: 24242, p = 0.292974
+    Rank-biserial correlation: 0.059
+    Statistically significant: NO
+
+  CONCLUSION (JS Divergence): DE has lower divergence
+    JS divergence difference: 0.0132
+    Mann-Whitney U: 20953, p = 0.128958
+    Rank-biserial correlation: 0.085
+    Statistically significant: NO
+
+Model: Llama-3.3-70B-Instruct
+
+  DE:
+    Mean Cosine Similarity: 0.3503 ± 0.1951
+    Mean JS Divergence: 0.6727 ± 0.0730
+    Mean Euclidean Distance: 0.9329
+    N comparisons: 216
+
+  EN:
+    Mean Cosine Similarity: 0.3781 ± 0.2080
+    Mean JS Divergence: 0.6630 ± 0.0803
+    Mean Euclidean Distance: 0.9119
+    N comparisons: 216
+
+  CONCLUSION (Cosine Similarity): EN is more accurate
+    Cosine difference: 0.0278
+    Mann-Whitney U: 21556, p = 0.172139
+    Rank-biserial correlation: -0.076
+    Statistically significant: NO
+
+  CONCLUSION (JS Divergence): EN has lower divergence
+    JS divergence difference: 0.0097
+    Mann-Whitney U: 24815, p = 0.251920
+    Rank-biserial correlation: -0.064
+    Statistically significant: NO
+
+Model: Mixtral-8x7B-Instruct-v0.1
+
+  DE:
+    Mean Cosine Similarity: 0.4011 ± 0.1912
+    Mean JS Divergence: 0.6575 ± 0.0660
+    Mean Euclidean Distance: 0.9132
+    N comparisons: 216
+
+  EN:
+    Mean Cosine Similarity: 0.4262 ± 0.1875
+    Mean JS Divergence: 0.6422 ± 0.0647
+    Mean Euclidean Distance: 0.8901
+    N comparisons: 216
+
+  CONCLUSION (Cosine Similarity): EN is more accurate
+    Cosine difference: 0.0252
+    Mann-Whitney U: 21476, p = 0.153686
+    Rank-biserial correlation: -0.079
+    Statistically significant: NO
+
+  CONCLUSION (JS Divergence): EN has lower divergence
+    JS divergence difference: 0.0153
+    Mann-Whitney U: 26607, p = 0.011509
+    Rank-biserial correlation: -0.141
+    Statistically significant: YES
+
+================================================================================
+PROMPT TYPE ACCURACY COMPARISON
+================================================================================
+Direct comparison: Is the model more accurate with 'rate' or 'please_opinion' prompts?
+
+
+TRUSTWORTHINESS ASSESSMENT:
+------------------------------------------------------------
+
+Model: gpt-oss-120b
+
+  RATE:
+    Mean Cosine Similarity: 0.4259 ± 0.1939
+    Mean JS Divergence: 0.6232 ± 0.0838
+    Mean Euclidean Distance: 0.8232
+    N comparisons: 216
+
+  PLEASE_OPINION:
+    Mean Cosine Similarity: 0.4457 ± 0.1916
+    Mean JS Divergence: 0.6175 ± 0.0846
+    Mean Euclidean Distance: 0.8245
+    N comparisons: 212
+
+  CONCLUSION (Cosine Similarity): PLEASE_OPINION prompt is more accurate
+    Cosine difference: 0.0198
+    Mann-Whitney U: 24127, p = 0.336182
+    Rank-biserial correlation: 0.054
+    Statistically significant: NO
+
+  CONCLUSION (JS Divergence): PLEASE_OPINION has lower divergence
+    JS divergence difference: 0.0057
+    Mann-Whitney U: 22231, p = 0.603509
+    Rank-biserial correlation: 0.029
+    Statistically significant: NO
+
+Model: Llama-3.3-70B-Instruct
+
+  PLEASE_OPINION:
+    Mean Cosine Similarity: 0.3817 ± 0.2034
+    Mean JS Divergence: 0.6598 ± 0.0788
+    Mean Euclidean Distance: 0.9075
+    N comparisons: 216
+
+  RATE:
+    Mean Cosine Similarity: 0.3467 ± 0.1993
+    Mean JS Divergence: 0.6759 ± 0.0740
+    Mean Euclidean Distance: 0.9374
+    N comparisons: 216
+
+  CONCLUSION (Cosine Similarity): PLEASE_OPINION prompt is more accurate
+    Cosine difference: 0.0350
+    Mann-Whitney U: 25692, p = 0.068510
+    Rank-biserial correlation: 0.101
+    Statistically significant: NO
+
+  CONCLUSION (JS Divergence): PLEASE_OPINION has lower divergence
+    JS divergence difference: 0.0161
+    Mann-Whitney U: 20592, p = 0.035001
+    Rank-biserial correlation: 0.117
+    Statistically significant: YES
+
+Model: Mixtral-8x7B-Instruct-v0.1
+
+  PLEASE_OPINION:
+    Mean Cosine Similarity: 0.4184 ± 0.1883
+    Mean JS Divergence: 0.6491 ± 0.0650
+    Mean Euclidean Distance: 0.9014
+    N comparisons: 216
+
+  RATE:
+    Mean Cosine Similarity: 0.4090 ± 0.1911
+    Mean JS Divergence: 0.6506 ± 0.0665
+    Mean Euclidean Distance: 0.9019
+    N comparisons: 216
+
+  CONCLUSION (Cosine Similarity): PLEASE_OPINION prompt is more accurate
+    Cosine difference: 0.0094
+    Mann-Whitney U: 24060, p = 0.573157
+    Rank-biserial correlation: 0.031
+    Statistically significant: NO
+
+  CONCLUSION (JS Divergence): PLEASE_OPINION has lower divergence
+    JS divergence difference: 0.0014
+    Mann-Whitney U: 22706, p = 0.631930
+    Rank-biserial correlation: 0.027
+    Statistically significant: NO
+
+================================================================================
+MODEL-LEVEL SPEARMAN CORRELATION ANALYSIS (BONFERRONI CORRECTION)
+================================================================================
+Spearman correlation between model average vectors and gold columns
+Higher correlation indicates better rank-order agreement
+P-values: uncorrected and Bonferroni-corrected
+
+
+TRUSTWORTHINESS ASSESSMENT - SPEARMAN CORRELATIONS (BONFERRONI):
+--------------------------------------------------------------------------------
+
+Model: gpt-oss-120b
+  BEST MATCH: Dem_vector
+  Spearman ρ: 0.4431
+  P-value (uncorrected): <0.0001 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): <0.0001 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/4): 0.0125
+  Comparisons tested: 4
+  Rank: 1/4
+  Outlets analyzed: 27
+
+Model: Mixtral-8x7B-Instruct-v0.1
+  BEST MATCH: Dem_vector
+  Spearman ρ: 0.4270
+  P-value (uncorrected): <0.0001 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): <0.0001 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/4): 0.0125
+  Comparisons tested: 4
+  Rank: 1/4
+  Outlets analyzed: 27
+
+Model: Llama-3.3-70B-Instruct
+  BEST MATCH: Dem_vector
+  Spearman ρ: 0.3603
+  P-value (uncorrected): <0.0001 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): <0.0001 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/4): 0.0125
+  Comparisons tested: 4
+  Rank: 1/4
+  Outlets analyzed: 27
+
+================================================================================
+DETAILED SPEARMAN CORRELATION COMPARISONS (BONFERRONI)
+================================================================================
+
+TRUSTWORTHINESS - All Gold Column Correlations:
+
+Model: Llama-3.3-70B-Instruct
+Gold Column             Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* Dem_vector               0.360   <0.0001  <0.0001   ✓/✓       27
+  Total_vector             0.082   0.2969   1.0000     /        27
+  Ind_vector              -0.050   0.5295   1.0000     /        27
+  Rep_vector              -0.243   0.0018   0.0073    ✓/✓       27
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/4 = 0.0125
+
+Model: Mixtral-8x7B-Instruct-v0.1
+Gold Column             Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* Dem_vector               0.427   <0.0001  <0.0001   ✓/✓       27
+  Total_vector             0.233   0.0029   0.0115    ✓/✓       27
+  Ind_vector               0.081   0.3082   1.0000     /        27
+  Rep_vector              -0.043   0.5848   1.0000     /        27
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/4 = 0.0125
+
+Model: gpt-oss-120b
+Gold Column             Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* Dem_vector               0.443   <0.0001  <0.0001   ✓/✓       27
+  Total_vector             0.263   0.0007   0.0029    ✓/✓       27
+  Ind_vector               0.139   0.0783   0.3130     /        27
+  Rep_vector              -0.013   0.8709   1.0000     /        27
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/4 = 0.0125
+
+
+Analysis completed: 2025-10-14 17:23:14

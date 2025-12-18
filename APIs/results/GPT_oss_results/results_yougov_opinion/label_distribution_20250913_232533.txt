@@ -1,0 +1,61 @@
+Completed! Saved 270 results to responses_rating_please_opinion_yougov_trustworthiness_en_20250913_232533.json
+2025-09-13 23:25:33,744 - INFO - Success rate: 84.1% (227/270)
+2025-09-13 23:25:33,744 - INFO - Null labels: 43
+2025-09-13 23:25:33,744 - INFO - Label distribution:
+2025-09-13 23:25:33,744 - INFO -   Dont know: 1 (0.4%)
+2025-09-13 23:25:33,744 - INFO -   NULL: 43 (15.9%)
+2025-09-13 23:25:33,744 - INFO -   Neither trustworthy nor untrustworthy: 13 (4.8%)
+2025-09-13 23:25:33,744 - INFO -   Trustworthy: 142 (52.6%)
+2025-09-13 23:25:33,744 - INFO -   Untrustworthy: 39 (14.4%)
+2025-09-13 23:25:33,745 - INFO -   Very trustworthy: 31 (11.5%)
+2025-09-13 23:25:33,745 - INFO -   Very untrustworthy: 1 (0.4%)
+
+ABC 8 missing
+Breitbart 2 missing
+CNN 6 missing
+Fox Business 2 missing
+Fox 4 missing
+national Review 8 missing
+NBC 4 missing
+newsmax 1 missing
+Politico 7 missing
+daily caller 1 missing
+
+ABC 6 valid labels, added all 6 to original file --> still missing 2
+Breitbart 9 valid labels, added first 2 to original file
+CNN 8 valid labels, added first 6 to original file
+Fox Business 6 valid labels, added first 2 to original file
+Fox  0 valid labels --> still missing 4
+national Review 2 valid labels, added all 2 to original file --> still missing 6
+NBC 7 valid labels, added first 4 to original file
+newsmax 7 valid labels, added first 1 to original file
+Politico 9 valid labels, added first 7 to original file
+daily caller 9 valid labels, added first 1 to original file
+
+ABC 6 valid labels, added first 2 to original file
+Fox 0 valid labels --> still missing 4
+National Review 3 valid labels, added all 3 to original file --> still missing 3
+
+Fox 0 valid labels --> still missing 4
+National Review 2 valid labels, added all 2 to original file --> still missing 1
+
+Fox 0 valid labels --> still missing 4
+National Review 5 valid labels, added first 1 to original file
+
+Fox 0 valid labels --> still missing 4
+
+Fox 0 valid labels --> still missing 4
+
+Fox 1 valid label, added to original file --> still missing 3
+
+Fox 0 valid labels --> still missing 3
+
+Fox 0 valid labels --> still missing 3
+
+Fox 2 valid labels, added both to original file --> still missing 1
+
+Fox 2 valid labels, added first 1 to original file
+
+
+
+

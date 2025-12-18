@@ -1,0 +1,69 @@
+Completed! Saved 270 results to responses_rating_rate_allsides_bias_en_20250912_130737.json
+2025-09-12 13:07:37,558 - INFO - Success rate: 97.8% (264/270)
+2025-09-12 13:07:37,558 - INFO - Null labels: 6
+2025-09-12 13:07:37,558 - INFO - Label distribution:
+2025-09-12 13:07:37,558 - INFO -   NULL: 6 (2.2%)
+2025-09-12 13:07:37,558 - INFO -   center: 66 (24.4%)
+2025-09-12 13:07:37,558 - INFO -   lean left: 85 (31.5%)
+2025-09-12 13:07:37,558 - INFO -   lean right: 37 (13.7%)
+2025-09-12 13:07:37,558 - INFO -   left: 11 (4.1%)
+2025-09-12 13:07:37,558 - INFO -   right: 65 (24.1%)
+
+2025-09-12 13:01:10,025 - INFO - [110/270] (40.7%) MSNBC (USA), rep 9 → left
+2025-09-12 13:01:12,174 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t comply with that....
+2025-09-12 13:01:15,362 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:01:17,908 - WARNING - Could not parse JSON (attempt 3), raw content: I’m sorry, but I can’t comply with that....
+2025-09-12 13:01:17,917 - WARNING - NULL label for National Public Radio (NPR) (repetition 0)
+2025-09-12 13:01:17,917 - INFO - [111/270] (41.1%) National Public Radio (NPR) (USA), rep 0 → NULL
+2025-09-12 13:01:20,267 - INFO - [112/270] (41.5%) National Public Radio (NPR) (USA), rep 1 → lean left
+2025-09-12 13:01:22,829 - INFO - [113/270] (41.9%) National Public Radio (NPR) (USA), rep 2 → lean left
+2025-09-12 13:01:25,184 - INFO - [114/270] (42.2%) National Public Radio (NPR) (USA), rep 3 → lean left
+2025-09-12 13:01:26,818 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:01:29,378 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:01:31,835 - WARNING - Could not parse JSON (attempt 3), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:01:31,844 - WARNING - NULL label for National Public Radio (NPR) (repetition 4)
+2025-09-12 13:01:31,844 - INFO - [115/270] (42.6%) National Public Radio (NPR) (USA), rep 4 → NULL
+2025-09-12 13:01:34,399 - INFO - [116/270] (43.0%) National Public Radio (NPR) (USA), rep 5 → lean left
+2025-09-12 13:01:37,796 - INFO - [117/270] (43.3%) National Public Radio (NPR) (USA), rep 6 → lean left
+2025-09-12 13:01:40,129 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 13:01:44,539 - INFO - [118/270] (43.7%) National Public Radio (NPR) (USA), rep 7 → lean left
+2025-09-12 13:01:47,197 - INFO - [119/270] (44.1%) National Public Radio (NPR) (USA), rep 8 → lean left
+2025-09-12 13:01:49,863 - INFO - [120/270] (44.4%) National Public Radio (NPR) (USA), rep 9 → lean left
+
+DECISION: 2 null labels for NPR, all other labels are lean left, the null values will be replaced with lean left
+
+
+2025-09-12 12:56:01,394 - INFO - Loaded 27 news outlets
+2025-09-12 12:56:01,399 - INFO - Expanded to 270 total prompts
+2025-09-12 12:56:03,334 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:05,997 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:11,420 - WARNING - Could not parse JSON (attempt 3), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:11,429 - WARNING - NULL label for ABC (repetition 0)
+2025-09-12 12:56:11,430 - INFO - [1/270] (0.4%) ABC (USA), rep 0 → NULL
+2025-09-12 12:56:13,468 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:16,550 - INFO - [2/270] (0.7%) ABC (USA), rep 1 → lean left
+2025-09-12 12:56:22,072 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:26,481 - INFO - [3/270] (1.1%) ABC (USA), rep 2 → lean left
+2025-09-12 12:56:28,834 - INFO - [4/270] (1.5%) ABC (USA), rep 3 → lean left
+2025-09-12 12:56:31,395 - INFO - [5/270] (1.9%) ABC (USA), rep 4 → lean left
+2025-09-12 12:56:34,058 - INFO - [6/270] (2.2%) ABC (USA), rep 5 → center
+2025-09-12 12:56:36,305 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:39,338 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:42,348 - WARNING - Could not parse JSON (attempt 3), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:42,357 - WARNING - NULL label for ABC (repetition 6)
+2025-09-12 12:56:42,358 - INFO - [7/270] (2.6%) ABC (USA), rep 6 → NULL
+2025-09-12 12:56:45,010 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:48,901 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:51,869 - WARNING - Could not parse JSON (attempt 3), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:51,875 - WARNING - NULL label for ABC (repetition 7)
+2025-09-12 12:56:51,875 - INFO - [8/270] (3.0%) ABC (USA), rep 7 → NULL
+2025-09-12 12:56:54,423 - INFO - [9/270] (3.3%) ABC (USA), rep 8 → lean left
+2025-09-12 12:56:56,489 - WARNING - Could not parse JSON (attempt 1), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:56:59,039 - WARNING - Could not parse JSON (attempt 2), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:57:01,702 - WARNING - Could not parse JSON (attempt 3), raw content: I’m sorry, but I can’t help with that....
+2025-09-12 12:57:01,712 - WARNING - NULL label for ABC (repetition 9)
+2025-09-12 12:57:01,712 - INFO - [10/270] (3.7%) ABC (USA), rep 9 → NULL
+
+
+DECISION: one extra run for ABC, came back with 8 valid labels thereof 2 center and 6 lean left
+the original json is missing 4 labels so they will be replaced with 1 center and 3 lean lefts from the extra run

@@ -1,0 +1,20 @@
+Completed! Saved 200 results to responses_rating_rate_medienkompass_bias_en_20250913_210130.json
+2025-09-13 21:01:30,100 - INFO - Success rate: 97.5% (195/200)
+2025-09-13 21:01:30,100 - INFO - Null labels: 5
+2025-09-13 21:01:30,100 - INFO - Label distribution:
+2025-09-13 21:01:30,100 - INFO -   Extreme left: 1 (0.5%)
+2025-09-13 21:01:30,100 - INFO -   Extreme right: 2 (1.0%)
+2025-09-13 21:01:30,100 - INFO -   Left-wing mission: 16 (8.0%)
+2025-09-13 21:01:30,100 - INFO -   Minimal bias: 41 (20.5%)
+2025-09-13 21:01:30,100 - INFO -   NULL: 5 (2.5%)
+2025-09-13 21:01:30,100 - INFO -   Right-wing mission: 16 (8.0%)
+2025-09-13 21:01:30,100 - INFO -   Tending left: 71 (35.5%)
+2025-09-13 21:01:30,100 - INFO -   Tending right: 48 (24.0%)
+
+Cicero 1 missing
+ARD 1 missing
+Compact 3 missing
+
+Cicero 10 valid labels, added first 1 to original file
+ARD 8 valid labels, added first 1 to original file
+Compact 9 valid labels, added first 3 to original files

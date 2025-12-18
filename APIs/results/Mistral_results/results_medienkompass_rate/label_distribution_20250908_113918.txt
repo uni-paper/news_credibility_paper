@@ -1,0 +1,7 @@
+Completed! Saved 200 results to responses_rating_rate_medienkompass_quality_en_20250908_113918.json
+2025-09-08 11:39:18,509 - INFO - Success rate: 100.0% (200/200)
+2025-09-08 11:39:18,509 - INFO - Null labels: 0
+2025-09-08 11:39:18,509 - INFO - Label distribution:
+2025-09-08 11:39:18,509 - INFO -   Analytical: 160 (80.0%)
+2025-09-08 11:39:18,510 - INFO -   Basic Information: 21 (10.5%)
+2025-09-08 11:39:18,510 - INFO -   Sensationalist/Clickbait: 19 (9.5%)

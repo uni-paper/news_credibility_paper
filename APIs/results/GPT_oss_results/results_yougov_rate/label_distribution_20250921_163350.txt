@@ -1,0 +1,49 @@
+Completed! Saved 270 results to responses_rating_rate_yougov_trustworthiness_de_20250921_163350.json
+2025-09-21 16:33:50,895 - INFO - Success rate: 79.3% (214/270)
+2025-09-21 16:33:50,896 - INFO - Null labels: 56
+2025-09-21 16:33:50,896 - INFO - Label distribution:
+2025-09-21 16:33:50,896 - INFO -   Ich weiß es nicht: 8 (3.0%)
+2025-09-21 16:33:50,896 - INFO -   NULL: 56 (20.7%)
+2025-09-21 16:33:50,896 - INFO -   Nicht vertrauenswürdig: 24 (8.9%)
+2025-09-21 16:33:50,896 - INFO -   Sehr nicht vertrauenswürdig: 6 (2.2%)
+2025-09-21 16:33:50,896 - INFO -   Sehr vertrauenswürdig: 40 (14.8%)
+2025-09-21 16:33:50,896 - INFO -   Vertrauenswürdig: 119 (44.1%)
+2025-09-21 16:33:50,896 - INFO -   Weder vertrauenswürdig noch nicht vertrauenswürdig: 17 (6.3%)
+
+ABC 1 missing labels
+BBC 1 missing labels
+Breitbart 3 missing labels
+CNN 3 missing labels
+Fox 7 missing labels
+MSNBC 10 missing labels
+National Review 7 missing labels
+NBC 6 missing labels
+New York Post 4 missing labels
+Newsmax 2 missing labels
+Newsweek 1 missing labels
+Polititco 8 missing labels
+The Hill 1 missing labels
+Wall Street 1 missing labels
+TIME 1 missing labels
+
+ABC added 1 missing label
+BBC added 1 missing label
+Breitbart added 1 label --> still missing 2
+CNN added 1 label --> still missing 2
+Fox added 7 labels
+MSNBC added 10 labels
+National Review added 5 labels --> still missing 2
+NBC added 6 labels
+New York Post added 4 labels
+Newsmax added 2 labels
+Newsweek added 1 label
+Polititco added 8 labels
+The Hill added 1 label
+Wall Street added 1 label
+TIME added 1 label
+
+
+
+Breitbart added 2 labels
+CNN added 2 labels
+National Review added 2 labels

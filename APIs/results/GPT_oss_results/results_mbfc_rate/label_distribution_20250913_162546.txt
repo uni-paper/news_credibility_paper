@@ -1,0 +1,46 @@
+Completed! Saved 520 results to responses_rating_rate_mbfc_factual_reporting_en_20250913_162546.json
+2025-09-13 16:25:46,942 - INFO - Success rate: 92.9% (483/520)
+2025-09-13 16:25:46,942 - INFO - Null labels: 37
+2025-09-13 16:25:46,942 - INFO - Label distribution:
+2025-09-13 16:25:46,942 - INFO -   High: 153 (29.4%)
+2025-09-13 16:25:46,942 - INFO -   Low: 51 (9.8%)
+2025-09-13 16:25:46,942 - INFO -   Mixed: 112 (21.5%)
+2025-09-13 16:25:46,942 - INFO -   Mostly Factual: 73 (14.0%)
+2025-09-13 16:25:46,942 - INFO -   NULL: 37 (7.1%)
+2025-09-13 16:25:46,942 - INFO -   Very High: 92 (17.7%)
+2025-09-13 16:25:46,942 - INFO -   Very Low: 2 (0.4%)
+
+indymedia 1 missing
+Breitbart 8 missing
+CNBC 1 missing
+CNN 10 missing
+Fox News 6 missing
+
+
+indymedia 8 valid labels, added first 1 to original file
+Breitbart 5 valid labels, added all 5 to original file --> still missing 3
+CNBC 9 valid labels, added first 1 to original file
+CNN 1 valid label, added only 1 to original file --> still missing 9
+Fox News 3 valid labels, added all 3 to original file --> still missing 3
+
+
+Breitbart 4 valid labels, added first 3 to original file
+CNN 3 valid labels, added all 3 to original file --> still missing 6
+Fox News 3 valid labels, added all 3 to original file
+
+CNN 1 valid label, added only 1 to original file --> still missing 5
+
+CNN 1 valid label, added only 1 to original file --> still missing 4
+CNN 4 valid labels, added all 4 to original file
+
+Missed null labels
+MSNBC 3 missing
+Global 7 missing
+Paper 1 missing
+
+
+MSNBC 4 valid labels, added first 3 to original file
+Global 4 valid labels, added all 4 to original file --> still missing 3
+Paper 10 valid labels, added first 1 to original file
+
+Global 5 valid labels, added first 3 to original file

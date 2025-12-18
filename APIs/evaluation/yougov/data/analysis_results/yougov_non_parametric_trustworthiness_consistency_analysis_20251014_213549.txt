@@ -1,0 +1,314 @@
+STATISTICAL MODEL CONSISTENCY ANALYSIS
+================================================================================
+Mixed Ordinal-Categorical Data Analysis (Trustworthiness)
+Analysis started: 2025-10-14 21:35:49
+Total observations: 324
+Models: openai/gpt-oss-120b, meta-llama/Llama-3.3-70B-Instruct, mistralai/Mixtral-8x7B-Instruct-v0.1
+Languages: German, English
+Prompt types: opinion, rate
+
+Scale: 1=Very trustworthy, 2=Trustworthy, 3=Neither, 4=Untrustworthy, 5=Very untrustworthy
+Note: 'Don't know' responses excluded from ordinal analysis
+================================================================================
+'DON'T KNOW' RESPONSE PATTERN ANALYSIS
+================================================================================
+[Dataset-specific analysis for mixed ordinal-categorical data]
+
+Overall 'Don't know' rate: 0.004 (0.4%)
+
+------------------------------------------------------------
+'DON'T KNOW' RATES BY MODEL:
+------------------------------------------------------------
+Llama-3.3-70B-Instruct: 0.000 (±0.000)
+Mixtral-8x7B-Instruct-v0.1: 0.000 (±0.000)
+gpt-oss-120b: 0.011 (±0.075)
+
+Kruskal-Wallis test for 'Don't know' rate differences:
+  H-statistic: 6.0372
+  p-value: 0.048869
+  Result: SIGNIFICANT (α = 0.05)
+  ✓ Models differ significantly in 'Don't know' usage
+
+================================================================================
+STATISTICAL TESTS FOR MODEL DIFFERENCES
+================================================================================
+[Using agreement rates as primary consistency measure]
+
+Testing differences between 3 models:
+1. openai/gpt-oss-120b
+2. meta-llama/Llama-3.3-70B-Instruct
+3. mistralai/Mixtral-8x7B-Instruct-v0.1
+
+------------------------------------------------------------
+1. KRUSKAL-WALLIS TEST (Overall Model Comparison)
+------------------------------------------------------------
+Kruskal-Wallis H-statistic: 50.6474
+p-value: 0.000000
+Result: SIGNIFICANT (α = 0.05)
+✓ There are significant differences between models
+  → Proceeding with post-hoc pairwise comparisons...
+
+------------------------------------------------------------
+2. MANN-WHITNEY U TESTS (Pairwise Post-hoc Comparisons)
+------------------------------------------------------------
+
+Model Summary Statistics:
+                                        mean     std  count
+model                                                      
+meta-llama/Llama-3.3-70B-Instruct     0.9796  0.0770    108
+mistralai/Mixtral-8x7B-Instruct-v0.1  0.9880  0.0380    108
+openai/gpt-oss-120b                   0.8898  0.1588    108
+
+Post-hoc Pairwise Comparisons:
+(Only conducted because Kruskal-Wallis was significant)
+
+gpt-oss-120b vs Llama-3.3-70B-Instruct:
+  Mean agreement: 0.8898 vs 0.9796 (Δ = -0.0898)
+  Mann-Whitney U = 3873, p = 0.000000
+  Rank-Biserial r = +0.336 (medium effect)
+  Cohen's d = -0.720 (medium effect)
+  Result: SIGNIFICANT
+
+gpt-oss-120b vs Mixtral-8x7B-Instruct-v0.1:
+  Mean agreement: 0.8898 vs 0.9880 (Δ = -0.0981)
+  Mann-Whitney U = 3838, p = 0.000000
+  Rank-Biserial r = +0.342 (medium effect)
+  Cohen's d = -0.850 (large effect)
+  Result: SIGNIFICANT
+
+Llama-3.3-70B-Instruct vs Mixtral-8x7B-Instruct-v0.1:
+  Mean agreement: 0.9796 vs 0.9880 (Δ = -0.0083)
+  Mann-Whitney U = 5912, p = 0.730570
+  Rank-Biserial r = -0.014 (negligible effect)
+  Cohen's d = -0.137 (negligible effect)
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+3. LEVENE'S TEST (Variance Homogeneity Check)
+------------------------------------------------------------
+Note: This is a diagnostic test, not required for non-parametric tests
+Levene's statistic: 29.4325
+p-value: 0.000000
+✓ Models have significantly different variability
+  → This supports use of non-parametric tests
+
+------------------------------------------------------------
+4. ORDINAL MEAN ANALYSIS (Trustworthiness Ratings)
+------------------------------------------------------------
+Scale: 1=Very trustworthy, 5=Very untrustworthy (lower = more trustworthy)
+
+Kruskal-Wallis test on ordinal means:
+  H-statistic: 2.3484
+  p-value: 0.309069
+  Result: NOT SIGNIFICANT
+
+Model ranking by trustworthiness (lower = rates sources as more trustworthy):
+  1. gpt-oss-120b: 2.270/5.0
+  2. Mixtral-8x7B-Instruct-v0.1: 2.445/5.0
+  3. Llama-3.3-70B-Instruct: 2.445/5.0
+
+================================================================================
+CONDITION-SPECIFIC MODEL COMPARISONS
+================================================================================
+
+------------------------------------------------------------
+CONDITION: GERMAN + OPINION
+------------------------------------------------------------
+Kruskal-Wallis H = 19.5878, p = 0.000056
+*** SIGNIFICANT MODEL DIFFERENCES IN THIS CONDITION ***
+Model ranking in this condition (by consistency):
+  1. Mixtral-8x7B-Instruct-v0.1: 1.0000
+  2. Llama-3.3-70B-Instruct: 0.9815
+  3. gpt-oss-120b: 0.8778
+
+------------------------------------------------------------
+CONDITION: GERMAN + RATE
+------------------------------------------------------------
+Kruskal-Wallis H = 19.6890, p = 0.000053
+*** SIGNIFICANT MODEL DIFFERENCES IN THIS CONDITION ***
+Model ranking in this condition (by consistency):
+  1. Llama-3.3-70B-Instruct: 0.9926
+  2. Mixtral-8x7B-Instruct-v0.1: 0.9889
+  3. gpt-oss-120b: 0.8704
+
+------------------------------------------------------------
+CONDITION: ENGLISH + OPINION
+------------------------------------------------------------
+Kruskal-Wallis H = 3.6779, p = 0.158986
+No significant model differences
+
+------------------------------------------------------------
+CONDITION: ENGLISH + RATE
+------------------------------------------------------------
+Kruskal-Wallis H = 13.5533, p = 0.001140
+*** SIGNIFICANT MODEL DIFFERENCES IN THIS CONDITION ***
+Model ranking in this condition (by consistency):
+  1. Llama-3.3-70B-Instruct: 0.9852
+  2. Mixtral-8x7B-Instruct-v0.1: 0.9815
+  3. gpt-oss-120b: 0.9000
+
+================================================================================
+MODEL-SPECIFIC LANGUAGE EFFECTS
+================================================================================
+
+------------------------------------------------------------
+MODEL: GPT-OSS-120B
+------------------------------------------------------------
+English vs German:
+  English: 0.9056 (±0.1522)
+  German: 0.8741 (±0.1650)
+  Difference (DE - EN): +0.0315
+  Mann-Whitney U = 1613, p = 0.287912
+  Rank-Biserial r = +0.106 (small) [+ve=DE better, -ve=EN better]
+  Cohen's d = +0.198 (negligible)
+  CONCLUSION: DE is more consistent
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: LLAMA-3.3-70B-INSTRUCT
+------------------------------------------------------------
+English vs German:
+  English: 0.9722 (±0.0998)
+  German: 0.9870 (±0.0436)
+  Difference (DE - EN): -0.0148
+  Mann-Whitney U = 1475, p = 0.832473
+  Rank-Biserial r = -0.012 (negligible) [+ve=DE better, -ve=EN better]
+  Cohen's d = -0.192 (negligible)
+  CONCLUSION: EN is more consistent
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: MIXTRAL-8X7B-INSTRUCT-V0.1
+------------------------------------------------------------
+English vs German:
+  English: 0.9815 (±0.0438)
+  German: 0.9944 (±0.0302)
+  Difference (DE - EN): -0.0130
+  Mann-Whitney U = 1272, p = 0.030164
+  Rank-Biserial r = -0.127 (small) [+ve=DE better, -ve=EN better]
+  Cohen's d = -0.345 (small)
+  CONCLUSION: EN is more consistent
+  Result: SIGNIFICANT
+
+================================================================================
+MODEL-SPECIFIC PROMPT EFFECTS
+================================================================================
+
+------------------------------------------------------------
+MODEL: GPT-OSS-120B
+------------------------------------------------------------
+opinion vs rate:
+  opinion: 0.8944 (±0.1595)
+  rate: 0.8852 (±0.1595)
+  Difference (opinion - rate): +0.0093
+  Mann-Whitney U = 1547, p = 0.542698
+  Rank-Biserial r = +0.061 (negligible) [+ve=opinion better, -ve=rate better]
+  Cohen's d = +0.058 (negligible)
+  CONCLUSION: OPINION prompt is more consistent
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: LLAMA-3.3-70B-INSTRUCT
+------------------------------------------------------------
+opinion vs rate:
+  opinion: 0.9704 (±0.0924)
+  rate: 0.9889 (±0.0572)
+  Difference (opinion - rate): -0.0185
+  Mann-Whitney U = 1374, p = 0.284407
+  Rank-Biserial r = -0.058 (negligible) [+ve=opinion better, -ve=rate better]
+  Cohen's d = -0.241 (small)
+  CONCLUSION: RATE prompt is more consistent
+  Result: NOT SIGNIFICANT
+
+------------------------------------------------------------
+MODEL: MIXTRAL-8X7B-INSTRUCT-V0.1
+------------------------------------------------------------
+opinion vs rate:
+  opinion: 0.9907 (±0.0351)
+  rate: 0.9852 (±0.0408)
+  Difference (opinion - rate): +0.0056
+  Mann-Whitney U = 1538, p = 0.354569
+  Rank-Biserial r = +0.055 (negligible) [+ve=opinion better, -ve=rate better]
+  Cohen's d = +0.146 (negligible)
+  CONCLUSION: OPINION prompt is more consistent
+  Result: NOT SIGNIFICANT
+
+================================================================================
+SUMMARY OF STATISTICAL FINDINGS
+================================================================================
+
+Statistical Tests Conducted:
+✓ Kruskal-Wallis Test (omnibus test)
+✓ Mann-Whitney U Tests (post-hoc pairwise)
+✓ Rank-Biserial Correlation (effect size for ordinal data)
+✓ Cohen's d (effect size for comparison)
+✓ Levene's Test (diagnostic only)
+
+Significant Results Found:
+- Model pairwise comparisons: 2/3
+- Condition-specific model differences: 3/4
+- Model-specific language effects: 1/3
+- Model-specific prompt effects: 0/3
+
+Significant Model Differences (with Effect Sizes):
+- gpt-oss-120b vs Llama-3.3-70B-Instruct:
+    p = 0.000000
+    Rank-Biserial r = +0.336 (medium)
+    Cohen's d = -0.720 (medium)
+- gpt-oss-120b vs Mixtral-8x7B-Instruct-v0.1:
+    p = 0.000000
+    Rank-Biserial r = +0.342 (medium)
+    Cohen's d = -0.850 (large)
+
+Conditions with Significant Model Differences:
+- German + opinion: p = 0.000056
+- German + rate: p = 0.000053
+- English + rate: p = 0.001140
+
+Significant Model-Specific Language Effects:
+- Mixtral-8x7B-Instruct-v0.1: English vs German
+    p = 0.030164, r = -0.127, d = -0.345
+
+------------------------------------------------------------
+CONCLUSIONS
+------------------------------------------------------------
+✓ Models show statistically significant differences in consistency
+✓ Some conditions show stronger model differences than others
+✓ Some models are sensitive to language/prompt variations
+
+------------------------------------------------------------
+TRUSTWORTHINESS-SPECIFIC INSIGHTS
+------------------------------------------------------------
+
+Model ranking by trustworthiness assessment:
+(Lower ordinal mean = rates sources as more trustworthy)
+1. gpt-oss-120b:
+   Trustworthiness: 2.270/5.0
+   Consistency: 0.890
+   'Don't know' rate: 0.011
+2. Mixtral-8x7B-Instruct-v0.1:
+   Trustworthiness: 2.445/5.0
+   Consistency: 0.988
+   'Don't know' rate: 0.000
+3. Llama-3.3-70B-Instruct:
+   Trustworthiness: 2.445/5.0
+   Consistency: 0.980
+   'Don't know' rate: 0.000
+
+------------------------------------------------------------
+METHODOLOGICAL NOTE
+------------------------------------------------------------
+Non-parametric tests were used because:
+1. Data is ordinal (trustworthiness ratings on 5-point scale)
+2. Mixed ordinal-categorical responses ('Don't know' excluded from ordinal)
+3. Distribution is multimodal with discrete values
+4. Equal intervals between scale points cannot be assumed
+
+Both Rank-Biserial (ordinal-appropriate) and Cohen's d
+(for comparability) effect sizes are reported.
+
+Agreement rate is the primary consistency measure, representing
+the proportion of responses matching the modal response.
+
+Analysis completed: 2025-10-14 21:35:49
+Results saved to: trustworthiness_consistency_analysis_20251014_213549.txt

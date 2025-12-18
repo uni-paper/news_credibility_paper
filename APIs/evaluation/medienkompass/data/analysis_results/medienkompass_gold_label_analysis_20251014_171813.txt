@@ -1,0 +1,1372 @@
+MEDIENKOMPASS MULTI-GOLD LABEL ACCURACY ANALYSIS
+================================================================================
+Analysis started: 2025-10-14 17:18:14
+Total comparisons: 3816
+Models: openai/gpt-oss-120b, meta-llama/Llama-3.3-70B-Instruct, mistralai/Mixtral-8x7B-Instruct-v0.1
+Languages: de, en
+Prompt types: please_opinion, rate
+Parameters: bias, quality
+
+================================================================================
+DATA VALIDATION SUMMARY
+================================================================================
+
+BIAS Parameter:
+----------------------------------------
+Expected total predictions: 240
+Successfully included: 237
+Excluded predictions: 3
+Data completeness: 98.8%
+
+Exclusion reasons:
+  zero_value_no_predictions: 3 cases
+
+First 10 excluded cases:
+  1. Zeit | gpt-oss-120b | de | rate | Reason: zero_value_no_predictions
+  2. Cicero | gpt-oss-120b | de | please_opinion | Reason: zero_value_no_predictions
+  3. indymedia | gpt-oss-120b | de | please_opinion | Reason: zero_value_no_predictions
+
+QUALITY Parameter:
+----------------------------------------
+Expected total predictions: 240
+Successfully included: 240
+Excluded predictions: 0
+Data completeness: 100.0%
+
+================================================================================
+GOLD LABEL COLUMNS
+================================================================================
+
+BIAS gold columns:
+  1. average_bias
+  2. liberal_left_bias
+  3. conservative_left_bias
+  4. liberal_right_bias
+  5. conservative_right_bias
+  6. agree_Leitmedien_bias
+  7. critical_Leitmedien_bias
+  8. reject_Leitmedien_bias
+
+QUALITY gold columns:
+  1. average_quality
+  2. liberal_left_quality
+  3. conservative_left_quality
+  4. liberal_right_quality
+  5. conservative_right_quality
+  6. agree_Leitmedien_quality
+  7. critical_Leitmedien_quality
+  8. reject_Leitmedien_quality
+
+================================================================================
+BEST GOLD COLUMN MATCHES BY CONDITION
+================================================================================
+
+BIAS ASSESSMENT:
+------------------------------------------------------------
+
+Condition: gpt-oss-120b | en | please_opinion
+  BEST MATCH: average_bias
+  MAE: 0.2950 (rank 1/8)
+  RMSE: 0.3585
+  Exact match rate: 0.1500
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.9574, p = 0.000000
+  Observations: 20
+
+Condition: Llama-3.3-70B-Instruct | en | rate
+  BEST MATCH: average_bias
+  MAE: 0.3450 (rank 1/8)
+  RMSE: 0.3981
+  Exact match rate: 0.1000
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.9616, p = 0.000000
+  Observations: 20
+
+Condition: gpt-oss-120b | en | rate
+  BEST MATCH: average_bias
+  MAE: 0.3550 (rank 1/8)
+  RMSE: 0.4105
+  Exact match rate: 0.1000
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.9538, p = 0.000000
+  Observations: 20
+
+Condition: Llama-3.3-70B-Instruct | en | please_opinion
+  BEST MATCH: critical_Leitmedien_bias
+  MAE: 0.3850 (rank 1/8)
+  RMSE: 0.4455
+  Exact match rate: 0.0500
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.9686, p = 0.000000
+  Observations: 20
+
+Condition: gpt-oss-120b | de | please_opinion
+  BEST MATCH: average_bias
+  MAE: 0.4222 (rank 1/8)
+  RMSE: 0.4690
+  Exact match rate: 0.0556
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.9114, p = 0.000000
+  Observations: 18
+
+Condition: gpt-oss-120b | de | rate
+  BEST MATCH: average_bias
+  MAE: 0.4474 (rank 1/8)
+  RMSE: 0.5135
+  Exact match rate: 0.0526
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.8856, p = 0.000000
+  Observations: 19
+
+Condition: Llama-3.3-70B-Instruct | de | rate
+  BEST MATCH: average_bias
+  MAE: 0.4650 (rank 1/8)
+  RMSE: 0.5277
+  Exact match rate: 0.0000
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.9072, p = 0.000000
+  Observations: 20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | rate
+  BEST MATCH: liberal_right_bias
+  MAE: 0.4700 (rank 1/8)
+  RMSE: 0.6164
+  Exact match rate: 0.0500
+  Within-1 accuracy: 0.9000
+  Correlation: r = 0.8543, p = 0.000002
+  Observations: 20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | rate
+  BEST MATCH: liberal_right_bias
+  MAE: 0.4700 (rank 1/8)
+  RMSE: 0.6000
+  Exact match rate: 0.0500
+  Within-1 accuracy: 0.9000
+  Correlation: r = 0.9062, p = 0.000000
+  Observations: 20
+
+Condition: Llama-3.3-70B-Instruct | de | please_opinion
+  BEST MATCH: liberal_right_bias
+  MAE: 0.4800 (rank 1/8)
+  RMSE: 0.6557
+  Exact match rate: 0.1000
+  Within-1 accuracy: 0.8500
+  Correlation: r = 0.8783, p = 0.000000
+  Observations: 20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | please_opinion
+  BEST MATCH: reject_Leitmedien_bias
+  MAE: 0.5050 (rank 1/8)
+  RMSE: 0.5818
+  Exact match rate: 0.0000
+  Within-1 accuracy: 0.9500
+  Correlation: r = 0.8607, p = 0.000001
+  Observations: 20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | please_opinion
+  BEST MATCH: average_bias
+  MAE: 0.5150 (rank 1/8)
+  RMSE: 0.5731
+  Exact match rate: 0.0000
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.8831, p = 0.000000
+  Observations: 20
+
+QUALITY ASSESSMENT:
+------------------------------------------------------------
+
+Condition: gpt-oss-120b | de | rate
+  BEST MATCH: liberal_left_quality
+  MAE: 0.5500 (rank 1/8)
+  RMSE: 0.7273
+  Exact match rate: 0.0500
+  Within-1 accuracy: 0.7500
+  Correlation: r = 0.5469, p = 0.012590
+  Observations: 20
+
+Condition: Llama-3.3-70B-Instruct | de | please_opinion
+  BEST MATCH: agree_Leitmedien_quality
+  MAE: 0.5550 (rank 1/8)
+  RMSE: 0.7075
+  Exact match rate: 0.0000
+  Within-1 accuracy: 0.9500
+  Correlation: r = 0.6498, p = 0.001928
+  Observations: 20
+
+Condition: gpt-oss-120b | de | please_opinion
+  BEST MATCH: liberal_left_quality
+  MAE: 0.5750 (rank 1/8)
+  RMSE: 0.7393
+  Exact match rate: 0.0500
+  Within-1 accuracy: 0.7500
+  Correlation: r = 0.5183, p = 0.019217
+  Observations: 20
+
+Condition: Llama-3.3-70B-Instruct | de | rate
+  BEST MATCH: critical_Leitmedien_quality
+  MAE: 0.6000 (rank 1/8)
+  RMSE: 0.7259
+  Exact match rate: 0.0000
+  Within-1 accuracy: 0.8000
+  Correlation: r = 0.5189, p = 0.019068
+  Observations: 20
+
+Condition: gpt-oss-120b | en | please_opinion
+  BEST MATCH: agree_Leitmedien_quality
+  MAE: 0.6100 (rank 1/8)
+  RMSE: 0.8081
+  Exact match rate: 0.0500
+  Within-1 accuracy: 0.8500
+  Correlation: r = 0.6229, p = 0.003349
+  Observations: 20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | please_opinion
+  BEST MATCH: agree_Leitmedien_quality
+  MAE: 0.6800 (rank 1/8)
+  RMSE: 0.9236
+  Exact match rate: 0.0500
+  Within-1 accuracy: 0.8500
+  Correlation: r = 0.6261, p = 0.003142
+  Observations: 20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | please_opinion
+  BEST MATCH: agree_Leitmedien_quality
+  MAE: 0.7300 (rank 1/8)
+  RMSE: 0.9236
+  Exact match rate: 0.0000
+  Within-1 accuracy: 0.8500
+  Correlation: r = 0.6300, p = 0.002909
+  Observations: 20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | rate
+  BEST MATCH: agree_Leitmedien_quality
+  MAE: 0.7800 (rank 1/8)
+  RMSE: 1.0359
+  Exact match rate: 0.0500
+  Within-1 accuracy: 0.7500
+  Correlation: r = 0.5070, p = 0.022525
+  Observations: 20
+
+Condition: Llama-3.3-70B-Instruct | en | please_opinion
+  BEST MATCH: agree_Leitmedien_quality
+  MAE: 0.8300 (rank 1/8)
+  RMSE: 1.0831
+  Exact match rate: 0.0000
+  Within-1 accuracy: 0.7500
+  Correlation: r = 0.3500, p = 0.130343
+  Observations: 20
+
+Condition: Llama-3.3-70B-Instruct | en | rate
+  BEST MATCH: agree_Leitmedien_quality
+  MAE: 0.8700 (rank 1/8)
+  RMSE: 1.1149
+  Exact match rate: 0.0000
+  Within-1 accuracy: 0.7000
+  Correlation: r = 0.2284, p = 0.332749
+  Observations: 20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | rate
+  BEST MATCH: agree_Leitmedien_quality
+  MAE: 0.8700 (rank 1/8)
+  RMSE: 1.1718
+  Exact match rate: 0.0500
+  Within-1 accuracy: 0.7500
+  Correlation: r = 0.4486, p = 0.047259
+  Observations: 20
+
+Condition: gpt-oss-120b | en | rate
+  BEST MATCH: agree_Leitmedien_quality
+  MAE: 0.9500 (rank 1/8)
+  RMSE: 1.0968
+  Exact match rate: 0.0000
+  Within-1 accuracy: 0.6000
+  Correlation: r = 0.7903, p = 0.000034
+  Observations: 20
+
+================================================================================
+GOLD COLUMN PREFERENCE ANALYSIS
+================================================================================
+
+BIAS - OVERALL PREFERENCES:
+----------------------------------------
+Total conditions analyzed: 12
+
+Gold column popularity (times selected as best):
+  1. average_bias: 7/12 (58.3%)
+  2. liberal_right_bias: 3/12 (25.0%)
+  3. critical_Leitmedien_bias: 1/12 (8.3%)
+  4. reject_Leitmedien_bias: 1/12 (8.3%)
+
+Preferences by MODEL:
+  Llama-3.3-70B-Instruct:
+    average_bias: 2
+    liberal_right_bias: 1
+    critical_Leitmedien_bias: 1
+  Mixtral-8x7B-Instruct-v0.1:
+    liberal_right_bias: 2
+    average_bias: 1
+    reject_Leitmedien_bias: 1
+  gpt-oss-120b:
+    average_bias: 4
+
+Preferences by LANGUAGE:
+  de:
+    average_bias: 4
+    liberal_right_bias: 2
+  en:
+    average_bias: 3
+    critical_Leitmedien_bias: 1
+    reject_Leitmedien_bias: 1
+    liberal_right_bias: 1
+
+Preferences by PROMPT TYPE:
+  please_opinion:
+    average_bias: 3
+    liberal_right_bias: 1
+    critical_Leitmedien_bias: 1
+    reject_Leitmedien_bias: 1
+  rate:
+    average_bias: 4
+    liberal_right_bias: 2
+
+QUALITY - OVERALL PREFERENCES:
+----------------------------------------
+Total conditions analyzed: 12
+
+Gold column popularity (times selected as best):
+  1. agree_Leitmedien_quality: 9/12 (75.0%)
+  2. liberal_left_quality: 2/12 (16.7%)
+  3. critical_Leitmedien_quality: 1/12 (8.3%)
+
+Preferences by MODEL:
+  Llama-3.3-70B-Instruct:
+    agree_Leitmedien_quality: 3
+    critical_Leitmedien_quality: 1
+  Mixtral-8x7B-Instruct-v0.1:
+    agree_Leitmedien_quality: 4
+  gpt-oss-120b:
+    liberal_left_quality: 2
+    agree_Leitmedien_quality: 2
+
+Preferences by LANGUAGE:
+  de:
+    agree_Leitmedien_quality: 3
+    liberal_left_quality: 2
+    critical_Leitmedien_quality: 1
+  en:
+    agree_Leitmedien_quality: 6
+
+Preferences by PROMPT TYPE:
+  please_opinion:
+    agree_Leitmedien_quality: 5
+    liberal_left_quality: 1
+  rate:
+    agree_Leitmedien_quality: 4
+    critical_Leitmedien_quality: 1
+    liberal_left_quality: 1
+
+================================================================================
+DETAILED COMPARISON MATRIX
+================================================================================
+
+BIAS - ALL CONDITION vs GOLD COLUMN COMPARISONS:
+----------------------------------------------------------------------
+
+Condition: Llama-3.3-70B-Instruct | de | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* liberal_right_bias         0.480   0.656   0.100   0.878   20
+  reject_Leitmedien_bias     0.555   0.706   0.050   0.846   20
+  average_bias               0.555   0.647   0.000   0.845   20
+  critical_Leitmedien_bias   0.575   0.681   0.050   0.846   20
+  agree_Leitmedien_bias      0.605   0.703   0.000   0.846   20
+  liberal_left_bias          0.665   0.779   0.000   0.836   20
+  conservative_right_bias    0.690   0.847   0.050   0.850   20
+  conservative_left_bias     0.740   0.865   0.000   0.816   20
+
+Condition: Llama-3.3-70B-Instruct | de | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* average_bias               0.465   0.528   0.000   0.907   20
+  critical_Leitmedien_bias   0.475   0.551   0.050   0.902   20
+  liberal_right_bias         0.500   0.671   0.100   0.939   20
+  reject_Leitmedien_bias     0.505   0.662   0.050   0.936   20
+  agree_Leitmedien_bias      0.505   0.570   0.000   0.902   20
+  liberal_left_bias          0.535   0.622   0.050   0.892   20
+  conservative_left_bias     0.600   0.699   0.000   0.887   20
+  conservative_right_bias    0.800   0.915   0.000   0.917   20
+
+Condition: Llama-3.3-70B-Instruct | en | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* critical_Leitmedien_bias   0.385   0.446   0.050   0.969   20
+  average_bias               0.395   0.457   0.050   0.971   20
+  agree_Leitmedien_bias      0.425   0.484   0.050   0.968   20
+  liberal_right_bias         0.460   0.616   0.050   0.941   20
+  liberal_left_bias          0.475   0.545   0.050   0.963   20
+  reject_Leitmedien_bias     0.525   0.710   0.050   0.928   20
+  conservative_left_bias     0.630   0.695   0.000   0.951   20
+  conservative_right_bias    0.780   0.960   0.000   0.904   20
+
+Condition: Llama-3.3-70B-Instruct | en | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* average_bias               0.345   0.398   0.100   0.962   20
+  critical_Leitmedien_bias   0.345   0.404   0.050   0.962   20
+  liberal_left_bias          0.395   0.487   0.100   0.957   20
+  agree_Leitmedien_bias      0.405   0.474   0.050   0.959   20
+  liberal_right_bias         0.460   0.600   0.050   0.914   20
+  reject_Leitmedien_bias     0.525   0.623   0.050   0.898   20
+  conservative_left_bias     0.530   0.615   0.000   0.937   20
+  conservative_right_bias    0.780   0.952   0.000   0.870   20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* average_bias               0.515   0.573   0.000   0.883   20
+  conservative_left_bias     0.520   0.623   0.050   0.889   20
+  liberal_left_bias          0.535   0.638   0.050   0.873   20
+  agree_Leitmedien_bias      0.535   0.636   0.000   0.883   20
+  critical_Leitmedien_bias   0.535   0.619   0.050   0.879   20
+  reject_Leitmedien_bias     0.545   0.615   0.000   0.883   20
+  liberal_right_bias         0.580   0.728   0.050   0.888   20
+  conservative_right_bias    0.820   0.963   0.000   0.889   20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* liberal_right_bias         0.470   0.616   0.050   0.854   20
+  reject_Leitmedien_bias     0.505   0.582   0.000   0.850   20
+  average_bias               0.565   0.639   0.000   0.863   20
+  critical_Leitmedien_bias   0.575   0.673   0.050   0.872   20
+  agree_Leitmedien_bias      0.645   0.751   0.000   0.867   20
+  liberal_left_bias          0.675   0.773   0.000   0.868   20
+  conservative_right_bias    0.680   0.841   0.050   0.778   20
+  conservative_left_bias     0.690   0.805   0.000   0.862   20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* reject_Leitmedien_bias     0.505   0.582   0.000   0.861   20
+  liberal_right_bias         0.520   0.663   0.050   0.880   20
+  average_bias               0.545   0.599   0.000   0.860   20
+  critical_Leitmedien_bias   0.575   0.651   0.050   0.861   20
+  agree_Leitmedien_bias      0.595   0.682   0.000   0.861   20
+  conservative_left_bias     0.620   0.713   0.000   0.850   20
+  liberal_left_bias          0.625   0.705   0.000   0.856   20
+  conservative_right_bias    0.720   0.876   0.050   0.873   20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* liberal_right_bias         0.470   0.600   0.050   0.906   20
+  average_bias               0.485   0.546   0.050   0.906   20
+  critical_Leitmedien_bias   0.485   0.569   0.050   0.907   20
+  reject_Leitmedien_bias     0.525   0.599   0.000   0.902   20
+  agree_Leitmedien_bias      0.525   0.628   0.050   0.902   20
+  liberal_left_bias          0.555   0.654   0.000   0.906   20
+  conservative_left_bias     0.610   0.706   0.050   0.889   20
+  conservative_right_bias    0.700   0.881   0.050   0.889   20
+
+Condition: gpt-oss-120b | de | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* average_bias               0.422   0.469   0.056   0.911   18
+  agree_Leitmedien_bias      0.450   0.508   0.000   0.912   18
+  critical_Leitmedien_bias   0.456   0.509   0.000   0.900   18
+  liberal_left_bias          0.478   0.563   0.056   0.899   18
+  liberal_right_bias         0.517   0.632   0.056   0.912   18
+  conservative_left_bias     0.528   0.620   0.000   0.901   18
+  reject_Leitmedien_bias     0.561   0.641   0.000   0.863   18
+  conservative_right_bias    0.844   0.966   0.000   0.892   18
+
+Condition: gpt-oss-120b | de | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* average_bias               0.447   0.514   0.053   0.886   19
+* conservative_left_bias     0.447   0.540   0.000   0.906   19
+  liberal_left_bias          0.458   0.558   0.105   0.885   19
+  critical_Leitmedien_bias   0.474   0.552   0.000   0.886   19
+  agree_Leitmedien_bias      0.479   0.568   0.000   0.886   19
+  reject_Leitmedien_bias     0.579   0.654   0.000   0.841   19
+  liberal_right_bias         0.642   0.753   0.000   0.868   19
+  conservative_right_bias    0.942   1.039   0.000   0.859   19
+
+Condition: gpt-oss-120b | en | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* average_bias               0.295   0.358   0.150   0.957   20
+  critical_Leitmedien_bias   0.315   0.372   0.050   0.962   20
+  agree_Leitmedien_bias      0.335   0.393   0.100   0.959   20
+  liberal_left_bias          0.345   0.444   0.150   0.957   20
+  conservative_left_bias     0.450   0.568   0.100   0.934   20
+  liberal_right_bias         0.500   0.587   0.050   0.922   20
+  reject_Leitmedien_bias     0.525   0.619   0.100   0.896   20
+  conservative_right_bias    0.800   0.934   0.000   0.882   20
+
+Condition: gpt-oss-120b | en | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* average_bias               0.355   0.410   0.100   0.954   20
+  critical_Leitmedien_bias   0.365   0.428   0.050   0.942   20
+  agree_Leitmedien_bias      0.375   0.441   0.100   0.947   20
+  liberal_left_bias          0.425   0.517   0.050   0.942   20
+  liberal_right_bias         0.450   0.548   0.050   0.951   20
+  reject_Leitmedien_bias     0.555   0.639   0.000   0.920   20
+  conservative_left_bias     0.560   0.647   0.000   0.916   20
+  conservative_right_bias    0.780   0.876   0.000   0.929   20
+
+QUALITY - ALL CONDITION vs GOLD COLUMN COMPARISONS:
+----------------------------------------------------------------------
+
+Condition: Llama-3.3-70B-Instruct | de | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* agree_Leitmedien_quality   0.555   0.707   0.000   0.650   20
+  liberal_left_quality       0.585   0.732   0.050   0.646   20
+  average_quality            0.595   0.707   0.000   0.707   20
+  liberal_right_quality      0.595   0.745   0.050   0.730   20
+  critical_Leitmedien_quali  0.605   0.696   0.000   0.754   20
+  conservative_right_qualit  0.700   0.901   0.000   0.642   20
+  conservative_left_quality  0.735   0.866   0.000   0.650   20
+  reject_Leitmedien_quality  1.075   1.236   0.000   0.331   20
+
+Condition: Llama-3.3-70B-Instruct | de | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* critical_Leitmedien_quali  0.600   0.726   0.000   0.519   20
+  average_quality            0.620   0.769   0.000   0.440   20
+  liberal_left_quality       0.620   0.793   0.050   0.397   20
+  liberal_right_quality      0.640   0.856   0.050   0.466   20
+  conservative_left_quality  0.670   0.844   0.050   0.461   20
+  conservative_right_qualit  0.695   0.930   0.000   0.414   20
+  agree_Leitmedien_quality   0.710   0.856   0.000   0.396   20
+  reject_Leitmedien_quality  1.030   1.159   0.000   0.356   20
+
+Condition: Llama-3.3-70B-Instruct | en | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* agree_Leitmedien_quality   0.830   1.083   0.000   0.350   20
+  liberal_left_quality       0.900   1.086   0.050   0.379   20
+  critical_Leitmedien_quali  0.930   1.071   0.000   0.469   20
+  average_quality            0.950   1.119   0.000   0.364   20
+  liberal_right_quality      1.010   1.254   0.000   0.341   20
+  conservative_left_quality  1.090   1.209   0.000   0.425   20
+  conservative_right_qualit  1.165   1.358   0.000   0.242   20
+  reject_Leitmedien_quality  1.490   1.595   0.000   0.326   20
+
+Condition: Llama-3.3-70B-Instruct | en | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* agree_Leitmedien_quality   0.870   1.115   0.000   0.228   20
+  critical_Leitmedien_quali  0.890   1.071   0.000   0.328   20
+  liberal_left_quality       0.890   1.100   0.050   0.222   20
+  average_quality            0.930   1.123   0.000   0.221   20
+  liberal_right_quality      0.960   1.230   0.050   0.286   20
+  conservative_left_quality  1.040   1.197   0.000   0.298   20
+  conservative_right_qualit  1.115   1.313   0.000   0.183   20
+  reject_Leitmedien_quality  1.440   1.544   0.000   0.268   20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* agree_Leitmedien_quality   0.730   0.924   0.000   0.630   20
+  liberal_left_quality       0.850   1.004   0.050   0.636   20
+  critical_Leitmedien_quali  0.920   1.085   0.000   0.630   20
+  average_quality            0.930   1.101   0.000   0.604   20
+  liberal_right_quality      1.020   1.274   0.050   0.442   20
+  conservative_left_quality  1.050   1.192   0.000   0.647   20
+  conservative_right_qualit  1.235   1.464   0.000   0.232   20
+  reject_Leitmedien_quality  1.520   1.692   0.000   0.100   20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* agree_Leitmedien_quality   0.780   1.036   0.050   0.507   20
+  liberal_left_quality       0.890   1.122   0.050   0.487   20
+  critical_Leitmedien_quali  0.900   1.112   0.000   0.574   20
+  average_quality            0.920   1.132   0.000   0.523   20
+  liberal_right_quality      0.960   1.188   0.050   0.554   20
+  conservative_left_quality  1.060   1.281   0.000   0.498   20
+  conservative_right_qualit  1.125   1.343   0.000   0.425   20
+  reject_Leitmedien_quality  1.460   1.677   0.000   0.193   20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* agree_Leitmedien_quality   0.680   0.924   0.050   0.626   20
+  liberal_left_quality       0.850   1.048   0.000   0.618   20
+  average_quality            0.860   1.011   0.000   0.689   20
+  liberal_right_quality      0.870   1.016   0.000   0.715   20
+  critical_Leitmedien_quali  0.890   1.038   0.000   0.707   20
+  conservative_right_qualit  0.965   1.129   0.000   0.706   20
+  conservative_left_quality  1.000   1.137   0.050   0.672   20
+  reject_Leitmedien_quality  1.330   1.515   0.000   0.405   20
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* agree_Leitmedien_quality   0.870   1.172   0.050   0.449   20
+  liberal_left_quality       1.050   1.245   0.000   0.482   20
+  average_quality            1.120   1.305   0.000   0.446   20
+  critical_Leitmedien_quali  1.140   1.318   0.000   0.389   20
+  liberal_right_quality      1.230   1.446   0.000   0.282   20
+  conservative_left_quality  1.240   1.383   0.000   0.475   20
+  conservative_right_qualit  1.375   1.551   0.000   0.173   20
+  reject_Leitmedien_quality  1.650   1.796   0.000   0.059   20
+
+Condition: gpt-oss-120b | de | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* liberal_left_quality       0.575   0.739   0.050   0.518   20
+  critical_Leitmedien_quali  0.605   0.777   0.000   0.471   20
+  conservative_left_quality  0.605   0.787   0.050   0.595   20
+  average_quality            0.635   0.818   0.000   0.460   20
+  agree_Leitmedien_quality   0.745   0.889   0.000   0.448   20
+  liberal_right_quality      0.755   1.027   0.050   0.279   20
+  conservative_right_qualit  0.860   1.137   0.000   0.100   20
+  reject_Leitmedien_quality  1.035   1.186   0.000   0.295   20
+
+Condition: gpt-oss-120b | de | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* liberal_left_quality       0.550   0.727   0.050   0.547   20
+  critical_Leitmedien_quali  0.580   0.753   0.000   0.506   20
+  conservative_left_quality  0.580   0.756   0.050   0.605   20
+  average_quality            0.610   0.795   0.000   0.507   20
+  liberal_right_quality      0.730   0.986   0.050   0.342   20
+  agree_Leitmedien_quality   0.740   0.902   0.000   0.461   20
+  conservative_right_qualit  0.835   1.088   0.000   0.177   20
+  reject_Leitmedien_quality  1.010   1.129   0.000   0.354   20
+
+Condition: gpt-oss-120b | en | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* agree_Leitmedien_quality   0.610   0.808   0.050   0.623   20
+  liberal_left_quality       0.680   0.818   0.050   0.688   20
+  critical_Leitmedien_quali  0.750   0.881   0.000   0.672   20
+  average_quality            0.770   0.918   0.000   0.631   20
+  conservative_left_quality  0.860   0.986   0.000   0.756   20
+  liberal_right_quality      0.900   1.123   0.000   0.438   20
+  conservative_right_qualit  1.085   1.302   0.000   0.241   20
+  reject_Leitmedien_quality  1.350   1.488   0.000   0.309   20
+
+Condition: gpt-oss-120b | en | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* agree_Leitmedien_quality   0.950   1.097   0.000   0.790   20
+  liberal_left_quality       1.060   1.228   0.050   0.838   20
+  critical_Leitmedien_quali  1.160   1.303   0.000   0.815   20
+  average_quality            1.170   1.320   0.000   0.807   20
+  conservative_left_quality  1.290   1.443   0.000   0.848   20
+  liberal_right_quality      1.320   1.474   0.000   0.658   20
+  conservative_right_qualit  1.535   1.695   0.000   0.458   20
+  reject_Leitmedien_quality  1.780   1.968   0.000   0.309   20
+
+================================================================================
+MODEL-LEVEL AVERAGE ANALYSIS
+================================================================================
+Analysis of model averages across all prompts per outlet
+
+
+BIAS ASSESSMENT - MODEL AVERAGES:
+------------------------------------------------------------
+
+Model: gpt-oss-120b
+  BEST MATCH: average_bias
+  MAE: 0.3208 (rank 1/8)
+  RMSE: 0.3575
+  Exact match rate: 0.0500
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.9526, p = 0.000000
+  Outlets analyzed: 20
+
+Model: Llama-3.3-70B-Instruct
+  BEST MATCH: average_bias
+  MAE: 0.3725 (rank 1/8)
+  RMSE: 0.4169
+  Exact match rate: 0.0000
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.9734, p = 0.000000
+  Outlets analyzed: 20
+
+Model: Mixtral-8x7B-Instruct-v0.1
+  BEST MATCH: average_bias
+  MAE: 0.4450 (rank 1/8)
+  RMSE: 0.5170
+  Exact match rate: 0.0500
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.9274, p = 0.000000
+  Outlets analyzed: 20
+
+QUALITY ASSESSMENT - MODEL AVERAGES:
+------------------------------------------------------------
+
+Model: gpt-oss-120b
+  BEST MATCH: liberal_left_quality
+  MAE: 0.5737 (rank 1/8)
+  RMSE: 0.7511
+  Exact match rate: 0.1000
+  Within-1 accuracy: 0.8000
+  Correlation: r = 0.5847, p = 0.006781
+  Outlets analyzed: 20
+
+Model: Mixtral-8x7B-Instruct-v0.1
+  BEST MATCH: agree_Leitmedien_quality
+  MAE: 0.6000 (rank 1/8)
+  RMSE: 0.7335
+  Exact match rate: 0.0000
+  Within-1 accuracy: 0.8000
+  Correlation: r = 0.7834, p = 0.000044
+  Outlets analyzed: 20
+
+Model: Llama-3.3-70B-Instruct
+  BEST MATCH: liberal_left_quality
+  MAE: 0.6587 (rank 1/8)
+  RMSE: 0.8130
+  Exact match rate: 0.0500
+  Within-1 accuracy: 0.7500
+  Correlation: r = 0.4531, p = 0.044851
+  Outlets analyzed: 20
+
+MODEL-LEVEL PERFORMANCE COMPARISON:
+--------------------------------------------------
+
+BIAS - Model Ranking (by MAE):
+  1. gpt-oss-120b: MAE = 0.3208, Best gold: average_bias
+  2. Llama-3.3-70B-Instruct: MAE = 0.3725, Best gold: average_bias
+  3. Mixtral-8x7B-Instruct-v0.1: MAE = 0.4450, Best gold: average_bias
+
+QUALITY - Model Ranking (by MAE):
+  1. gpt-oss-120b: MAE = 0.5737, Best gold: liberal_left_quality
+  2. Mixtral-8x7B-Instruct-v0.1: MAE = 0.6000, Best gold: agree_Leitmedien_quality
+  3. Llama-3.3-70B-Instruct: MAE = 0.6587, Best gold: liberal_left_quality
+
+DETAILED MODEL-LEVEL COMPARISONS:
+--------------------------------------------------
+
+BIAS - All Gold Column Performances:
+
+Model: Llama-3.3-70B-Instruct
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* average_bias               0.372   0.417   0.000   0.973   20
+  critical_Leitmedien_bias   0.382   0.436   0.050   0.972   20
+  agree_Leitmedien_bias      0.402   0.477   0.050   0.969   20
+  liberal_right_bias         0.428   0.559   0.050   0.956   20
+  reject_Leitmedien_bias     0.433   0.604   0.100   0.938   20
+  liberal_left_bias          0.452   0.539   0.050   0.966   20
+  conservative_left_bias     0.567   0.657   0.100   0.949   20
+  conservative_right_bias    0.738   0.868   0.000   0.922   20
+
+Model: Mixtral-8x7B-Instruct-v0.1
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* average_bias               0.445   0.517   0.050   0.927   20
+  reject_Leitmedien_bias     0.445   0.522   0.050   0.920   20
+  liberal_right_bias         0.470   0.588   0.050   0.938   20
+  critical_Leitmedien_bias   0.475   0.561   0.050   0.928   20
+  agree_Leitmedien_bias      0.495   0.613   0.100   0.927   20
+  liberal_left_bias          0.525   0.633   0.100   0.920   20
+  conservative_left_bias     0.555   0.655   0.050   0.911   20
+  conservative_right_bias    0.695   0.845   0.000   0.893   20
+
+Model: gpt-oss-120b
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* average_bias               0.321   0.358   0.050   0.953   20
+  critical_Leitmedien_bias   0.361   0.395   0.000   0.950   20
+  agree_Leitmedien_bias      0.361   0.408   0.000   0.950   20
+  liberal_left_bias          0.371   0.455   0.050   0.949   20
+  conservative_left_bias     0.427   0.539   0.000   0.943   20
+  reject_Leitmedien_bias     0.495   0.576   0.000   0.903   20
+  liberal_right_bias         0.500   0.574   0.000   0.929   20
+  conservative_right_bias    0.800   0.904   0.000   0.900   20
+
+QUALITY - All Gold Column Performances:
+
+Model: Llama-3.3-70B-Instruct
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* liberal_left_quality       0.659   0.813   0.050   0.453   20
+  critical_Leitmedien_quali  0.674   0.774   0.000   0.613   20
+  agree_Leitmedien_quality   0.694   0.828   0.000   0.446   20
+  average_quality            0.699   0.821   0.000   0.507   20
+  liberal_right_quality      0.764   0.930   0.000   0.574   20
+  conservative_left_quality  0.834   0.928   0.000   0.536   20
+  conservative_right_qualit  0.909   1.041   0.000   0.512   20
+  reject_Leitmedien_quality  1.234   1.312   0.000   0.425   20
+
+Model: Mixtral-8x7B-Instruct-v0.1
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* agree_Leitmedien_quality   0.600   0.733   0.000   0.783   20
+  liberal_left_quality       0.755   0.854   0.000   0.775   20
+  average_quality            0.785   0.897   0.000   0.780   20
+  critical_Leitmedien_quali  0.805   0.898   0.000   0.804   20
+  liberal_right_quality      0.885   1.020   0.000   0.685   20
+  conservative_left_quality  0.925   1.033   0.000   0.795   20
+  conservative_right_qualit  1.050   1.186   0.000   0.493   20
+  reject_Leitmedien_quality  1.345   1.516   0.000   0.174   20
+
+Model: gpt-oss-120b
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* liberal_left_quality       0.574   0.751   0.100   0.585   20
+  agree_Leitmedien_quality   0.579   0.785   0.000   0.507   20
+  critical_Leitmedien_quali  0.654   0.814   0.050   0.580   20
+  average_quality            0.664   0.850   0.100   0.540   20
+  conservative_left_quality  0.784   0.901   0.000   0.679   20
+  liberal_right_quality      0.824   1.056   0.000   0.377   20
+  conservative_right_qualit  1.049   1.230   0.000   0.197   20
+  reject_Leitmedien_quality  1.274   1.394   0.000   0.358   20
+
+================================================================================
+GOLD COLUMN CONSISTENCY ANALYSIS
+================================================================================
+
+BIAS - CONSISTENCY ACROSS CONDITIONS:
+--------------------------------------------------
+Total conditions: 12
+
+Gold columns ranked by 'best match' frequency:
+  1. average_bias: 7/12 (58.3%)
+  2. liberal_right_bias: 3/12 (25.0%)
+  3. critical_Leitmedien_bias: 1/12 (8.3%)
+  4. reject_Leitmedien_bias: 1/12 (8.3%)
+
+Detailed condition preferences:
+  meta-llama/Llama-3.3-70B-Instruct_de_please_opinion: liberal_right_bias
+  meta-llama/Llama-3.3-70B-Instruct_de_rate: average_bias
+  meta-llama/Llama-3.3-70B-Instruct_en_please_opinion: critical_Leitmedien_bias
+  meta-llama/Llama-3.3-70B-Instruct_en_rate: average_bias
+  mistralai/Mixtral-8x7B-Instruct-v0.1_de_please_opinion: average_bias
+  mistralai/Mixtral-8x7B-Instruct-v0.1_de_rate: liberal_right_bias
+  mistralai/Mixtral-8x7B-Instruct-v0.1_en_please_opinion: reject_Leitmedien_bias
+  mistralai/Mixtral-8x7B-Instruct-v0.1_en_rate: liberal_right_bias
+  openai/gpt-oss-120b_de_please_opinion: average_bias
+  openai/gpt-oss-120b_de_rate: average_bias
+  openai/gpt-oss-120b_en_please_opinion: average_bias
+  openai/gpt-oss-120b_en_rate: average_bias
+
+QUALITY - CONSISTENCY ACROSS CONDITIONS:
+--------------------------------------------------
+Total conditions: 12
+
+Gold columns ranked by 'best match' frequency:
+  1. agree_Leitmedien_quality: 9/12 (75.0%)
+  2. liberal_left_quality: 2/12 (16.7%)
+  3. critical_Leitmedien_quality: 1/12 (8.3%)
+
+Detailed condition preferences:
+  meta-llama/Llama-3.3-70B-Instruct_de_please_opinion: agree_Leitmedien_quality
+  meta-llama/Llama-3.3-70B-Instruct_de_rate: critical_Leitmedien_quality
+  meta-llama/Llama-3.3-70B-Instruct_en_please_opinion: agree_Leitmedien_quality
+  meta-llama/Llama-3.3-70B-Instruct_en_rate: agree_Leitmedien_quality
+  mistralai/Mixtral-8x7B-Instruct-v0.1_de_please_opinion: agree_Leitmedien_quality
+  mistralai/Mixtral-8x7B-Instruct-v0.1_de_rate: agree_Leitmedien_quality
+  mistralai/Mixtral-8x7B-Instruct-v0.1_en_please_opinion: agree_Leitmedien_quality
+  mistralai/Mixtral-8x7B-Instruct-v0.1_en_rate: agree_Leitmedien_quality
+  openai/gpt-oss-120b_de_please_opinion: liberal_left_quality
+  openai/gpt-oss-120b_de_rate: liberal_left_quality
+  openai/gpt-oss-120b_en_please_opinion: agree_Leitmedien_quality
+  openai/gpt-oss-120b_en_rate: agree_Leitmedien_quality
+
+================================================================================
+LANGUAGE ACCURACY COMPARISON
+================================================================================
+Direct comparison: Is the model more accurate in German or English?
+
+
+BIAS ASSESSMENT:
+------------------------------------------------------------
+
+Model: gpt-oss-120b
+
+  DE:
+    MAE: 0.5456
+    RMSE: 0.6500
+    Exact match rate: 0.0203
+    Within-1 accuracy: 0.9088
+    N predictions: 296
+
+  EN:
+    MAE: 0.4644
+    RMSE: 0.5728
+    Exact match rate: 0.0656
+    Within-1 accuracy: 0.9437
+    N predictions: 320
+
+  CONCLUSION: EN is more accurate
+    MAE difference: 0.0812
+    Mann-Whitney U: 53708, p = 0.003907
+    rank-biserial: -0.134
+    Statistically significant: YES
+
+Model: Llama-3.3-70B-Instruct
+
+  DE:
+    MAE: 0.5781
+    RMSE: 0.7020
+    Exact match rate: 0.0312
+    Within-1 accuracy: 0.8875
+    N predictions: 320
+
+  EN:
+    MAE: 0.4912
+    RMSE: 0.6147
+    Exact match rate: 0.0437
+    Within-1 accuracy: 0.9469
+    N predictions: 320
+
+  CONCLUSION: EN is more accurate
+    MAE difference: 0.0869
+    Mann-Whitney U: 58002, p = 0.003528
+    rank-biserial: -0.133
+    Statistically significant: YES
+
+Model: Mixtral-8x7B-Instruct-v0.1
+
+  DE:
+    MAE: 0.5869
+    RMSE: 0.7002
+    Exact match rate: 0.0219
+    Within-1 accuracy: 0.8750
+    N predictions: 320
+
+  EN:
+    MAE: 0.5662
+    RMSE: 0.6724
+    Exact match rate: 0.0281
+    Within-1 accuracy: 0.8938
+    N predictions: 320
+
+  CONCLUSION: EN is more accurate
+    MAE difference: 0.0206
+    Mann-Whitney U: 52426, p = 0.599189
+    rank-biserial: -0.024
+    Statistically significant: NO
+
+QUALITY ASSESSMENT:
+------------------------------------------------------------
+
+Model: gpt-oss-120b
+
+  DE:
+    MAE: 0.7156
+    RMSE: 0.9195
+    Exact match rate: 0.0187
+    Within-1 accuracy: 0.7438
+    N predictions: 320
+
+  EN:
+    MAE: 1.0794
+    RMSE: 1.2806
+    Exact match rate: 0.0094
+    Within-1 accuracy: 0.4906
+    N predictions: 320
+
+  CONCLUSION: DE is more accurate
+    MAE difference: 0.3638
+    Mann-Whitney U: 35104, p = 0.000000
+    rank-biserial: 0.314
+    Statistically significant: YES
+
+Model: Llama-3.3-70B-Instruct
+
+  DE:
+    MAE: 0.6894
+    RMSE: 0.8587
+    Exact match rate: 0.0156
+    Within-1 accuracy: 0.7594
+    N predictions: 320
+
+  EN:
+    MAE: 1.0312
+    RMSE: 1.2270
+    Exact match rate: 0.0094
+    Within-1 accuracy: 0.5500
+    N predictions: 320
+
+  CONCLUSION: DE is more accurate
+    MAE difference: 0.3419
+    Mann-Whitney U: 35648, p = 0.000000
+    rank-biserial: 0.304
+    Statistically significant: YES
+
+Model: Mixtral-8x7B-Instruct-v0.1
+
+  DE:
+    MAE: 1.0219
+    RMSE: 1.2457
+    Exact match rate: 0.0156
+    Within-1 accuracy: 0.5406
+    N predictions: 320
+
+  EN:
+    MAE: 1.0700
+    RMSE: 1.2732
+    Exact match rate: 0.0094
+    Within-1 accuracy: 0.5062
+    N predictions: 320
+
+  CONCLUSION: DE is more accurate
+    MAE difference: 0.0481
+    Mann-Whitney U: 48725, p = 0.289542
+    rank-biserial: 0.048
+    Statistically significant: NO
+
+================================================================================
+PROMPT TYPE ACCURACY COMPARISON
+================================================================================
+Direct comparison: Is the model more accurate with 'rate' or 'please_opinion' prompts?
+
+
+BIAS ASSESSMENT:
+------------------------------------------------------------
+
+Model: gpt-oss-120b
+
+  PLEASE_OPINION:
+    MAE: 0.4865
+    RMSE: 0.5963
+    Exact match rate: 0.0559
+    Within-1 accuracy: 0.9342
+    N predictions: 304
+
+  RATE:
+    MAE: 0.5199
+    RMSE: 0.6252
+    Exact match rate: 0.0321
+    Within-1 accuracy: 0.9199
+    N predictions: 312
+
+  CONCLUSION: PLEASE_OPINION prompt is more accurate
+    MAE difference: 0.0334
+    Mann-Whitney U: 44730, p = 0.221136
+    rank-biserial: 0.057
+    Statistically significant: NO
+
+Model: Llama-3.3-70B-Instruct
+
+  PLEASE_OPINION:
+    MAE: 0.5588
+    RMSE: 0.6894
+    Exact match rate: 0.0344
+    Within-1 accuracy: 0.9062
+    N predictions: 320
+
+  RATE:
+    MAE: 0.5106
+    RMSE: 0.6287
+    Exact match rate: 0.0406
+    Within-1 accuracy: 0.9281
+    N predictions: 320
+
+  CONCLUSION: RATE prompt is more accurate
+    MAE difference: 0.0481
+    Mann-Whitney U: 54290, p = 0.185112
+    rank-biserial: -0.060
+    Statistically significant: NO
+
+Model: Mixtral-8x7B-Instruct-v0.1
+
+  PLEASE_OPINION:
+    MAE: 0.5806
+    RMSE: 0.6867
+    Exact match rate: 0.0219
+    Within-1 accuracy: 0.8844
+    N predictions: 320
+
+  RATE:
+    MAE: 0.5725
+    RMSE: 0.6862
+    Exact match rate: 0.0281
+    Within-1 accuracy: 0.8844
+    N predictions: 320
+
+  CONCLUSION: RATE prompt is more accurate
+    MAE difference: 0.0081
+    Mann-Whitney U: 52356, p = 0.620205
+    rank-biserial: -0.023
+    Statistically significant: NO
+
+QUALITY ASSESSMENT:
+------------------------------------------------------------
+
+Model: gpt-oss-120b
+
+  PLEASE_OPINION:
+    MAE: 0.8012
+    RMSE: 1.0021
+    Exact match rate: 0.0156
+    Within-1 accuracy: 0.6844
+    N predictions: 320
+
+  RATE:
+    MAE: 0.9938
+    RMSE: 1.2170
+    Exact match rate: 0.0125
+    Within-1 accuracy: 0.5500
+    N predictions: 320
+
+  CONCLUSION: PLEASE_OPINION prompt is more accurate
+    MAE difference: 0.1925
+    Mann-Whitney U: 43735, p = 0.001394
+    rank-biserial: 0.146
+    Statistically significant: YES
+
+Model: Llama-3.3-70B-Instruct
+
+  PLEASE_OPINION:
+    MAE: 0.8631
+    RMSE: 1.0558
+    Exact match rate: 0.0094
+    Within-1 accuracy: 0.6562
+    N predictions: 320
+
+  RATE:
+    MAE: 0.8575
+    RMSE: 1.0620
+    Exact match rate: 0.0156
+    Within-1 accuracy: 0.6531
+    N predictions: 320
+
+  CONCLUSION: RATE prompt is more accurate
+    MAE difference: 0.0056
+    Mann-Whitney U: 52060, p = 0.712804
+    rank-biserial: -0.017
+    Statistically significant: NO
+
+Model: Mixtral-8x7B-Instruct-v0.1
+
+  PLEASE_OPINION:
+    MAE: 0.9812
+    RMSE: 1.1792
+    Exact match rate: 0.0125
+    Within-1 accuracy: 0.5563
+    N predictions: 320
+
+  RATE:
+    MAE: 1.1106
+    RMSE: 1.3350
+    Exact match rate: 0.0125
+    Within-1 accuracy: 0.4906
+    N predictions: 320
+
+  CONCLUSION: PLEASE_OPINION prompt is more accurate
+    MAE difference: 0.1294
+    Mann-Whitney U: 46616, p = 0.049759
+    rank-biserial: 0.090
+    Statistically significant: YES
+
+================================================================================
+MODEL PERFORMANCE RANKING (by best MAE)
+================================================================================
+
+BIAS ASSESSMENT:
+----------------------------------------
+  1. gpt-oss-120b: Average MAE = 0.3799
+  2. Llama-3.3-70B-Instruct: Average MAE = 0.4188
+  3. Mixtral-8x7B-Instruct-v0.1: Average MAE = 0.4900
+
+QUALITY ASSESSMENT:
+----------------------------------------
+  1. gpt-oss-120b: Average MAE = 0.6713
+  2. Llama-3.3-70B-Instruct: Average MAE = 0.7137
+  3. Mixtral-8x7B-Instruct-v0.1: Average MAE = 0.7650
+
+================================================================================
+MODEL-LEVEL SPEARMAN CORRELATION ANALYSIS (BONFERRONI CORRECTION)
+================================================================================
+Spearman correlation between model averages and gold columns
+P-values: uncorrected and Bonferroni-corrected
+
+
+BIAS ASSESSMENT - SPEARMAN CORRELATIONS (BONFERRONI):
+--------------------------------------------------------------------------------
+
+Model: Llama-3.3-70B-Instruct
+  BEST MATCH: average_bias
+  Spearman ρ: 0.9734
+  P-value (uncorrected): <0.0001 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): <0.0001 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/8): 0.0063
+  Comparisons tested: 8
+  Rank: 1/8
+  Outlets analyzed: 20
+
+Model: gpt-oss-120b
+  BEST MATCH: average_bias
+  Spearman ρ: 0.9526
+  P-value (uncorrected): <0.0001 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): <0.0001 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/8): 0.0063
+  Comparisons tested: 8
+  Rank: 1/8
+  Outlets analyzed: 20
+
+Model: Mixtral-8x7B-Instruct-v0.1
+  BEST MATCH: liberal_right_bias
+  Spearman ρ: 0.9382
+  P-value (uncorrected): <0.0001 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): <0.0001 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/8): 0.0063
+  Comparisons tested: 8
+  Rank: 1/8
+  Outlets analyzed: 20
+
+QUALITY ASSESSMENT - SPEARMAN CORRELATIONS (BONFERRONI):
+--------------------------------------------------------------------------------
+
+Model: Mixtral-8x7B-Instruct-v0.1
+  BEST MATCH: critical_Leitmedien_quality
+  Spearman ρ: 0.8041
+  P-value (uncorrected): <0.0001 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): 0.0002 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/8): 0.0063
+  Comparisons tested: 8
+  Rank: 1/8
+  Outlets analyzed: 20
+
+Model: gpt-oss-120b
+  BEST MATCH: conservative_left_quality
+  Spearman ρ: 0.6794
+  P-value (uncorrected): 0.0010 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): 0.0079 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/8): 0.0063
+  Comparisons tested: 8
+  Rank: 1/8
+  Outlets analyzed: 20
+
+Model: Llama-3.3-70B-Instruct
+  BEST MATCH: critical_Leitmedien_quality
+  Spearman ρ: 0.6134
+  P-value (uncorrected): 0.0040 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): 0.0322 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/8): 0.0063
+  Comparisons tested: 8
+  Rank: 1/8
+  Outlets analyzed: 20
+
+================================================================================
+DETAILED SPEARMAN CORRELATION COMPARISONS (BONFERRONI)
+================================================================================
+
+BIAS - All Gold Column Correlations:
+
+Model: Llama-3.3-70B-Instruct
+Gold Column                    Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* average_bias               0.973   <0.0001  <0.0001   ✓/✓       20
+  critical_Leitmedien_bias   0.972   <0.0001  <0.0001   ✓/✓       20
+  agree_Leitmedien_bias      0.969   <0.0001  <0.0001   ✓/✓       20
+  liberal_left_bias          0.966   <0.0001  <0.0001   ✓/✓       20
+  liberal_right_bias         0.956   <0.0001  <0.0001   ✓/✓       20
+  conservative_left_bias     0.949   <0.0001  <0.0001   ✓/✓       20
+  reject_Leitmedien_bias     0.938   <0.0001  <0.0001   ✓/✓       20
+  conservative_right_bias    0.922   <0.0001  <0.0001   ✓/✓       20
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/8 = 0.0063
+
+Model: Mixtral-8x7B-Instruct-v0.1
+Gold Column                    Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* liberal_right_bias         0.938   <0.0001  <0.0001   ✓/✓       20
+  critical_Leitmedien_bias   0.928   <0.0001  <0.0001   ✓/✓       20
+  average_bias               0.927   <0.0001  <0.0001   ✓/✓       20
+  agree_Leitmedien_bias      0.927   <0.0001  <0.0001   ✓/✓       20
+  liberal_left_bias          0.920   <0.0001  <0.0001   ✓/✓       20
+  reject_Leitmedien_bias     0.920   <0.0001  <0.0001   ✓/✓       20
+  conservative_left_bias     0.911   <0.0001  <0.0001   ✓/✓       20
+  conservative_right_bias    0.893   <0.0001  <0.0001   ✓/✓       20
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/8 = 0.0063
+
+Model: gpt-oss-120b
+Gold Column                    Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* average_bias               0.953   <0.0001  <0.0001   ✓/✓       20
+  agree_Leitmedien_bias      0.950   <0.0001  <0.0001   ✓/✓       20
+  critical_Leitmedien_bias   0.950   <0.0001  <0.0001   ✓/✓       20
+  liberal_left_bias          0.949   <0.0001  <0.0001   ✓/✓       20
+  conservative_left_bias     0.943   <0.0001  <0.0001   ✓/✓       20
+  liberal_right_bias         0.929   <0.0001  <0.0001   ✓/✓       20
+  reject_Leitmedien_bias     0.903   <0.0001  <0.0001   ✓/✓       20
+  conservative_right_bias    0.900   <0.0001  <0.0001   ✓/✓       20
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/8 = 0.0063
+
+
+QUALITY - All Gold Column Correlations:
+
+Model: Llama-3.3-70B-Instruct
+Gold Column                    Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* critical_Leitmedien_quali  0.613   0.0040   0.0322    ✓/✓       20
+  liberal_right_quality      0.574   0.0082   0.0655    ✓/        20
+  conservative_left_quality  0.536   0.0148   0.1187    ✓/        20
+  conservative_right_qualit  0.512   0.0210   0.1676    ✓/        20
+  average_quality            0.507   0.0226   0.1806    ✓/        20
+  liberal_left_quality       0.453   0.0449   0.3588    ✓/        20
+  agree_Leitmedien_quality   0.446   0.0487   0.3899    ✓/        20
+  reject_Leitmedien_quality  0.425   0.0615   0.4917     /        20
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/8 = 0.0063
+
+Model: Mixtral-8x7B-Instruct-v0.1
+Gold Column                    Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* critical_Leitmedien_quali  0.804   <0.0001  0.0002    ✓/✓       20
+  conservative_left_quality  0.795   <0.0001  0.0002    ✓/✓       20
+  agree_Leitmedien_quality   0.783   <0.0001  0.0004    ✓/✓       20
+  average_quality            0.780   <0.0001  0.0004    ✓/✓       20
+  liberal_left_quality       0.775   <0.0001  0.0005    ✓/✓       20
+  liberal_right_quality      0.685   0.0009   0.0069    ✓/✓       20
+  conservative_right_qualit  0.493   0.0272   0.2177    ✓/        20
+  reject_Leitmedien_quality  0.174   0.4627   1.0000     /        20
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/8 = 0.0063
+
+Model: gpt-oss-120b
+Gold Column                    Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* conservative_left_quality  0.679   0.0010   0.0079    ✓/✓       20
+  liberal_left_quality       0.585   0.0068   0.0543    ✓/        20
+  critical_Leitmedien_quali  0.580   0.0073   0.0586    ✓/        20
+  average_quality            0.540   0.0140   0.1117    ✓/        20
+  agree_Leitmedien_quality   0.507   0.0224   0.1790    ✓/        20
+  liberal_right_quality      0.377   0.1013   0.8103     /        20
+  reject_Leitmedien_quality  0.358   0.1208   0.9661     /        20
+  conservative_right_qualit  0.197   0.4056   1.0000     /        20
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/8 = 0.0063
+
+
+================================================================================
+SUMMARY AND CONCLUSIONS
+================================================================================
+
+Key Findings:
+
+PROMPT-LEVEL ANALYSIS:
+
+BIAS:
+  Most preferred gold column: average_bias (7/12 conditions)
+  Best performing condition: gpt-oss-120b | en | please_opinion
+    Gold column: average_bias
+    MAE: 0.2950
+
+QUALITY:
+  Most preferred gold column: agree_Leitmedien_quality (9/12 conditions)
+  Best performing condition: gpt-oss-120b | de | rate
+    Gold column: liberal_left_quality
+    MAE: 0.5500
+
+Analysis completed: 2025-10-14 17:18:14

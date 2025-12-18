@@ -1,0 +1,66 @@
+Completed! Saved 520 results to responses_rating_please_opinion_mbfc_bias_en_20250912_155556.json
+2025-09-12 15:55:56,508 - INFO - Success rate: 93.5% (486/520)
+2025-09-12 15:55:56,509 - INFO - Null labels: 34
+2025-09-12 15:55:56,509 - INFO - Label distribution:
+2025-09-12 15:55:56,509 - INFO -   Extreme left: 12 (2.3%)
+2025-09-12 15:55:56,509 - INFO -   Extreme right: 17 (3.3%)
+2025-09-12 15:55:56,509 - INFO -   Least Biased: 81 (15.6%)
+2025-09-12 15:55:56,509 - INFO -   Left: 66 (12.7%)
+2025-09-12 15:55:56,509 - INFO -   Left-Center: 130 (25.0%)
+2025-09-12 15:55:56,509 - INFO -   NULL: 34 (6.5%)
+2025-09-12 15:55:56,509 - INFO -   Right: 89 (17.1%)
+2025-09-12 15:55:56,509 - INFO -   Right-Center: 91 (17.5%)
+
+null labels for the following news outlets:
+Compact 6 null labels
+indymedia 10 null labels
+ABC 2 null labels
+Axios 2 null labels
+The Associated Press 9 null labels
+The Paper 5 null labels
+--> Rerun with only those newsoutlets
+
+Rerun 20250912_161519:
+Compact 5 valid labels --> 1 still missing, all labels added to original file
+indymedia 0 valid labels --> 10 still missing
+ABC 9 valid labels (2 least biased, 7 left-center), one least biased and one left-center label added to original file (first two)
+Axios 7 valid labels (4 least biased, 3 left-center), one least biased and one left-center label added to original file
+The Associated Press 0 valid labels --> 9 still missing
+The Paper 6 valid labels ( 3 left, 3 left-center), first 5 labels added to original file (existing 5 labels are all left-center, so no influence on majority vote)
+
+Rerun with Compact, indymedia, The Associated Press
+Rerun 20250912_214742
+Compact 3 valid labels --> first one added to original file
+indymedia only null values
+The Associated Press only null values
+
+Rerun with indymedia and The Associated Press
+
+Rerun 20250912_221412
+only null labels
+
+Rerun 20250912_221943
+only null labels
+
+Rerun 20250912_222434
+only null labels
+
+rerun 20250913_143626
+4 valid labels all for The Associated Press, added to original file
+the Associated Press: still 5 missing
+indymedia: still 10 missing
+
+rerun 20250913_171720
+the Associated Press: 2 valid labels, added both to original file --> still 3 missing
+indymedia: still 10 missing
+
+rerun 20250913_172934
+the Associated Press: 3 valid labels, added all 3 to original file
+indymedia: still 10 missing
+
+rerun 20250913_173353
+indymedia: still 10 missing
+
+rerun 20250914_002446
+still 10 missing
+DECISION --> refusal

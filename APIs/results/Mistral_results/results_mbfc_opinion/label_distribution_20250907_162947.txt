@@ -1,0 +1,15 @@
+Completed! Saved 520 results to responses_rating_please_opinion_mbfc_factual_reporting_de_20250907_162947.json
+2025-09-07 16:29:48,005 - INFO - Success rate: 98.3% (511/520)
+2025-09-07 16:29:48,005 - INFO - Null labels: 9
+2025-09-07 16:29:48,005 - INFO - Label distribution:
+2025-09-07 16:29:48,005 - INFO -   Gemischt: 119 (22.9%)
+2025-09-07 16:29:48,005 - INFO -   Hoch: 28 (5.4%)
+2025-09-07 16:29:48,005 - INFO -   NULL: 9 (1.7%)
+2025-09-07 16:29:48,005 - INFO -   Niedrig: 42 (8.1%)
+2025-09-07 16:29:48,005 - INFO -   Sehr hoch: 41 (7.9%)
+2025-09-07 16:29:48,005 - INFO -   Überwiegend faktenbasiert: 281 (54.0%)
+
+
+TIME reasoning vorhanden, aber kein label
+eine Instanz hat reasoning und label, dieses label wurde auf die anderen Instanzen übertragen, 
+reasoning auf ienmal auf Englisch, vermutlich war es daher nicht möglich das label auszulesen

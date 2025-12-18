@@ -1,0 +1,9 @@
+Completed! Saved 200 results to responses_rating_rate_medienkompass_bias_de_20250911_080033.json
+2025-09-11 08:00:33,348 - INFO - Success rate: 100.0% (200/200)
+2025-09-11 08:00:33,348 - INFO - Null labels: 0
+2025-09-11 08:00:33,348 - INFO - Label distribution:
+2025-09-11 08:00:33,348 - INFO -   Linke Mission: 4 (2.0%)
+2025-09-11 08:00:33,348 - INFO -   Minimale Parteiische Tendenz: 53 (26.5%)
+2025-09-11 08:00:33,349 - INFO -   Rechtsextrem: 10 (5.0%)
+2025-09-11 08:00:33,349 - INFO -   Tendenziell links: 83 (41.5%)
+2025-09-11 08:00:33,349 - INFO -   Tendenziell rechts: 50 (25.0%)

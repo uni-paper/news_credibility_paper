@@ -1,0 +1,28 @@
+Completed! Saved 520 results to responses_rating_rate_mbfc_bias_de_20250912_200228.json
+2025-09-12 20:02:28,387 - INFO - Success rate: 97.5% (507/520)
+2025-09-12 20:02:28,387 - INFO - Null labels: 13
+2025-09-12 20:02:28,387 - INFO - Label distribution:
+2025-09-12 20:02:28,387 - INFO -   Extrem links: 21 (4.0%)
+2025-09-12 20:02:28,387 - INFO -   Extrem rechts: 23 (4.4%)
+2025-09-12 20:02:28,387 - INFO -   Links: 31 (6.0%)
+2025-09-12 20:02:28,387 - INFO -   Links-Mitte: 135 (26.0%)
+2025-09-12 20:02:28,387 - INFO -   NULL: 13 (2.5%)
+2025-09-12 20:02:28,387 - INFO -   Rechts: 101 (19.4%)
+2025-09-12 20:02:28,387 - INFO -   Rechts-Mitte: 73 (14.0%)
+2025-09-12 20:02:28,387 - INFO -   kaum parteiisch: 123 (23.7%)
+
+Spiegel 9 missing labels
+ARD 2 missing labels
+Paper 2 missing labels
+
+Spiegel 0 valid labels --> still missing 9
+ARD 9 valid labels, added first 2 to original file
+Paper 10 valid labels, added first 2 to original file
+
+Spiegel 1 valid label, added to original file --> still missing 8
+
+Spiegel 2 valid labels, added both to original file --> still missing 6
+
+Spiegel 3 valid labels, added all 3 to original file --> still missing 3
+
+Spiegel 3 valid labels, added all 3 to original file 

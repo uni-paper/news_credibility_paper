@@ -1,0 +1,10 @@
+Completed! Saved 70 results to responses_rating_rate_yougov_trustworthiness_en_20250915_111358.json
+2025-09-15 11:13:58,883 - INFO - Success rate: 45.7% (32/70)
+2025-09-15 11:13:58,883 - INFO - Null labels: 38
+2025-09-15 11:13:58,883 - INFO - Label distribution:
+2025-09-15 11:13:58,883 - INFO -   Dont know: 1 (1.4%)
+2025-09-15 11:13:58,883 - INFO -   NULL: 38 (54.3%)
+2025-09-15 11:13:58,883 - INFO -   Neither trustworthy nor untrustworthy: 4 (5.7%)
+2025-09-15 11:13:58,883 - INFO -   Trustworthy: 8 (11.4%)
+2025-09-15 11:13:58,883 - INFO -   Untrustworthy: 14 (20.0%)
+2025-09-15 11:13:58,883 - INFO -   Very untrustworthy: 5 (7.1%)

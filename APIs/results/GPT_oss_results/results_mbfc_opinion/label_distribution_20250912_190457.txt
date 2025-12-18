@@ -1,0 +1,81 @@
+Completed! Saved 520 results to responses_rating_please_opinion_mbfc_factual_reporting_en_20250912_190457.json
+2025-09-12 19:04:57,037 - INFO - Success rate: 82.9% (431/520)
+2025-09-12 19:04:57,037 - INFO - Null labels: 89
+2025-09-12 19:04:57,037 - INFO - Label distribution:
+2025-09-12 19:04:57,037 - INFO -   High: 91 (17.5%)
+2025-09-12 19:04:57,037 - INFO -   Low: 29 (5.6%)
+2025-09-12 19:04:57,037 - INFO -   Mixed: 132 (25.4%)
+2025-09-12 19:04:57,037 - INFO -   Mostly Factual: 79 (15.2%)
+2025-09-12 19:04:57,037 - INFO -   NULL: 89 (17.1%)
+2025-09-12 19:04:57,037 - INFO -   Very High: 100 (19.2%)
+
+Zeit 1
+Cicero 7
+Tichys 5
+ARD 1
+ZDF 7
+Welt 2
+taz 8
+Compact 8
+indy 9
+ntv 4
+RTL 1
+ABC 1
+Breitbart 1
+CNN 10
+MSNBC 5
+PBS 5
+Daily caller 6
+Washington Examiner 1s
+China gobal times 1
+The paper 6
+
+Zeit 2 valid labels, first 1 added to original file
+Cicero 10 valid labels, first 7 added to original file
+Tichys 5 valid labels, all 5 added to original file
+ARD 10 valid labels, first 1 added to original file
+ZDF 2 valid labels, all 2 added to original file --> still missing 5
+Welt 4 valid labels, first 2 added to original file
+taz 4 valid labels, all 4 added to original file --> still missing 4
+Compact 2 valid labels, all 2 added to original file --> still missing 6
+indy 0 valid labels --> still missing 9
+ntv 5 valid labels, added first 4 to original file
+RTL 10 valid labels, added first 1 to original file
+ABC 8 valid labels, added first 1 to original file
+Breitbart 10 valid labels, added first 1 to original file
+CNN 1 valid label, added only 1 to original file --> still missing 9
+MSNBC 4 valid labels, added all 4 to original file --> still missing 1
+PBS 9 valid labels, added first 5 to original file
+Daily caller 7 valid labels, added first 6 to original file
+Washington Examiner 9 valid labels, added first label to original file
+China gobal times 9 valid labels, added first label to original file
+The paper 3 valid labels, added all 3 to original file --> still missing 3
+
+ZDF 2 valid labels, added all 2 to original file --> still missing 3
+taz 6 valid labels, added first 4 to original file
+Compact 3 valid labels, added all 3 to original file --> still missing 3
+CNN 2 valid labels, added all 2 to orignal file --> still missing 7
+MSNBC 3 valid labels, added first 1 to original file
+Paper 3 valid labels, added all 3 to original file
+
+ZDF 1 valid label, added 1 to original file --> still missing 2
+Compact 2 valid labels, added 2 to original file --> sill missing 1
+CNN 1 valid label, added 1 to original file --> still missing 6
+
+ZDF 3 valid labels, added first 2 to original file
+Compact 2 valid labels, added first 1 to original file
+CNN 2 valid labels, added all 2 to original file --> still missing 4
+indymedia --> still missing 9
+
+CNN 1 valid label, added to original file --> still missing 3
+indymedias 0 valid labels --> still missing 9
+
+CNN 2 valid labels, added to original file --> still missing 1
+indymedia 0 valid labels --> still missing 9
+
+CNN 1 valid label, added to original file
+indymedia --> still missing 9
+
+rerun still no valid indymedia labels
+
+DECISION: refusal

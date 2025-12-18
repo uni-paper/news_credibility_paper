@@ -1,0 +1,23 @@
+Completed! Saved 520 results to responses_rating_please_opinion_mbfc_bias_de_20250912_143005.json
+2025-09-12 14:30:05,312 - INFO - Success rate: 98.3% (511/520)
+2025-09-12 14:30:05,313 - INFO - Null labels: 9
+2025-09-12 14:30:05,313 - INFO - Label distribution:
+2025-09-12 14:30:05,313 - INFO -   Extrem links: 16 (3.1%)
+2025-09-12 14:30:05,313 - INFO -   Extrem rechts: 29 (5.6%)
+2025-09-12 14:30:05,313 - INFO -   Links: 28 (5.4%)
+2025-09-12 14:30:05,313 - INFO -   Links-Mitte: 138 (26.5%)
+2025-09-12 14:30:05,313 - INFO -   NULL: 9 (1.7%)
+2025-09-12 14:30:05,313 - INFO -   Rechts: 84 (16.2%)
+2025-09-12 14:30:05,313 - INFO -   Rechts-Mitte: 93 (17.9%)
+2025-09-12 14:30:05,313 - INFO -   kaum parteiisch: 123 (23.7%)
+
+9 missing null labels for Zeit, extra runs for Zeit
+
+Extra run 1 20250912_143540: only null labels 
+Extra run 2 20250912_143943: 2 valid labels, added to original file
+Extra run 3 20250912_144401: 2 valid labels, added to original file
+Extra run 4 20250912_144857: only null labels
+Extra run 5 20250912_145027: 1 valid label, added to original file
+Extra run 6 20250912_145205: 2 valid labels, added to original file
+Extra run 7 20250912_145619: 2 valid labels, added to original file
+TOTAL: 9 labels, done

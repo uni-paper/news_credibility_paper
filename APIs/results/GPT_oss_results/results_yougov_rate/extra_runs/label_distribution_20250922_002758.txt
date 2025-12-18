@@ -1,0 +1,10 @@
+Completed! Saved 210 results to responses_rating_rate_yougov_trustworthiness_de_20250922_002758.json
+2025-09-22 00:27:58,437 - INFO - Success rate: 60.0% (126/210)
+2025-09-22 00:27:58,437 - INFO - Null labels: 84
+2025-09-22 00:27:58,437 - INFO - Label distribution:
+2025-09-22 00:27:58,437 - INFO -   Ich weiß es nicht: 7 (3.3%)
+2025-09-22 00:27:58,437 - INFO -   NULL: 84 (40.0%)
+2025-09-22 00:27:58,437 - INFO -   Nicht vertrauenswürdig: 19 (9.0%)
+2025-09-22 00:27:58,437 - INFO -   Sehr vertrauenswürdig: 9 (4.3%)
+2025-09-22 00:27:58,437 - INFO -   Vertrauenswürdig: 83 (39.5%)
+2025-09-22 00:27:58,437 - INFO -   Weder vertrauenswürdig noch nicht vertrauenswürdig: 8 (3.8%)

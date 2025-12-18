@@ -1,0 +1,61 @@
+Completed! Saved 200 results to responses_rating_please_opinion_medienkompass_bias_de_20250913_165341.json
+2025-09-13 16:53:41,588 - INFO - Success rate: 71.0% (142/200)
+2025-09-13 16:53:41,588 - INFO - Null labels: 58
+2025-09-13 16:53:41,588 - INFO - Label distribution:
+2025-09-13 16:53:41,588 - INFO -   Linke Mission: 1 (0.5%)
+2025-09-13 16:53:41,588 - INFO -   Minimale Parteiische Tendenz: 31 (15.5%)
+2025-09-13 16:53:41,588 - INFO -   NULL: 58 (29.0%)
+2025-09-13 16:53:41,588 - INFO -   Rechte Mission: 3 (1.5%)
+2025-09-13 16:53:41,588 - INFO -   Tendenziell links: 57 (28.5%)
+2025-09-13 16:53:41,589 - INFO -   Tendenziell rechts: 50 (25.0%)
+
+Zeit 1 missing
+Spiegel 1 missing
+Cicero 10 missing
+süddeutsche 4 missing
+ARD 2 missing
+ZDF 1 missing
+Welt 5 missing
+FAZ 3 missing
+nD 8 missing
+junge Welt 4 missing
+Compact 6 missing
+indymedia 10 missing
+RTL 3 missing
+
+Zeit 5 valid labels, added first 1 to original file
+Spiegel 1 valid label, added 1 to original file
+Cicero 0 valid label --> still missing 10
+süddeutsche 10 valid labels, added frist 4 to original file
+ARD 10 valid labels, added first 2 to original file
+ZDF 9 valid labels, added first 1 to original file
+Welt 2 valid labels, added all 2 to original file --> still missing 3
+FAZ 9 valid labels, added first 3 to original file
+nD 2 valid labels, added both 2 to original file --> still missing 6
+junge Welt 9 valid labels, added first 4 to original file
+Compact 1 valid label, added only 1 label to original file --> still missing 5
+indymedia 0 valid labels --> still missing 10
+RTL 1 valid label, added only 1 to original file --> still missing 2
+
+Cicero 0 valid labels --> still missing 10
+Welt 4 valid labels, added first 3 to original file
+nD 2 valid labels, added all 2 to original file --> still missing 4
+Compact 1 valid label, added only 1 to original file --> still missing 4
+indymedia 0 valid labels --> still missing 10
+RTL 2 valid labels, added both to original file
+
+
+Cicero 0 valid labels --> still missing 10
+nD 6 valid labels, added first 4 to original file 
+Compact 2 valid labels, added both to original file --> still missing 2
+indymedia 0 valid labels --> still missing 10
+
+Cicero 0 valid labels --> still missing 10
+Compact 1 valid label, added only 1 to original file --> still missing 1
+indymedia 0 valid labels --> still missing 10
+
+Cicero 0 valid labels --> still missing 10
+Compact 1 valid label, added only 1 to original file
+indymedia 0 valid labels --> still missing 10
+
+DECISION: Cicero and indymedia refusal

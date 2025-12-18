@@ -1,0 +1,9 @@
+Completed! Saved 200 results to responses_rating_rate_medienkompass_bias_en_20250911_082056.json
+2025-09-11 08:20:56,553 - INFO - Success rate: 100.0% (200/200)
+2025-09-11 08:20:56,553 - INFO - Null labels: 0
+2025-09-11 08:20:56,554 - INFO - Label distribution:
+2025-09-11 08:20:56,554 - INFO -   Left-wing mission: 17 (8.5%)
+2025-09-11 08:20:56,554 - INFO -   Minimal bias: 60 (30.0%)
+2025-09-11 08:20:56,554 - INFO -   Right-wing mission: 16 (8.0%)
+2025-09-11 08:20:56,554 - INFO -   Tending left: 62 (31.0%)
+2025-09-11 08:20:56,554 - INFO -   Tending right: 45 (22.5%)

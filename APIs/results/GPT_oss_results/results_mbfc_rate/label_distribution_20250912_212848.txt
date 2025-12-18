@@ -1,0 +1,32 @@
+Completed! Saved 520 results to responses_rating_rate_mbfc_factual_reporting_de_20250912_212848.json
+2025-09-12 21:28:48,665 - INFO - Success rate: 95.6% (497/520)
+2025-09-12 21:28:48,665 - INFO - Null labels: 23
+2025-09-12 21:28:48,665 - INFO - Label distribution:
+2025-09-12 21:28:48,665 - INFO -   Gemischt: 131 (25.2%)
+2025-09-12 21:28:48,665 - INFO -   Hoch: 69 (13.3%)
+2025-09-12 21:28:48,665 - INFO -   NULL: 23 (4.4%)
+2025-09-12 21:28:48,665 - INFO -   Niedrig: 48 (9.2%)
+2025-09-12 21:28:48,665 - INFO -   Sehr hoch: 143 (27.5%)
+2025-09-12 21:28:48,665 - INFO -   Sehr niedrig: 12 (2.3%)
+2025-09-12 21:28:48,666 - INFO -   Überwiegend faktenbasiert: 94 (18.1%)
+
+ARD 5 missing
+CNN 2 missing
+MSNBC 5 missing
+Xinhua 8 missing
+Sohu 3 missing
+
+
+
+
+ARD 5 valid labels, added all 5 to original file
+CNN 4 valid labels, added first 2
+MSNBC 3 valid labels, added all 3 to original file --> still missing 2
+Xinhua 3 valid labels, added all 3 to original file --> still missing 5
+Sohu 7 valid labels, added first 3 to original file
+
+
+MSNBC 3 valid labels, added first 2 to original file
+Xinhua 2 valid labels, added all 2 to original file --> still missing 3
+
+Xinhua 5 valid labels, added first 3 to original file

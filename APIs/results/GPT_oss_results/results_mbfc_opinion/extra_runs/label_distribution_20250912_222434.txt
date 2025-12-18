@@ -1,0 +1,5 @@
+Completed! Saved 20 results to responses_rating_please_opinion_mbfc_bias_en_20250912_222434.json
+2025-09-12 22:24:34,597 - INFO - Success rate: 0.0% (0/20)
+2025-09-12 22:24:34,597 - INFO - Null labels: 20
+2025-09-12 22:24:34,597 - INFO - Label distribution:
+2025-09-12 22:24:34,597 - INFO -   NULL: 20 (100.0%)

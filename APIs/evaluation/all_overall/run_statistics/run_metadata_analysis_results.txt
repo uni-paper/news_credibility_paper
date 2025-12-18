@@ -1,0 +1,47 @@
+=== Average Success Rate per Model ===
+model
+meta-llama/Llama-3.3-70B-Instruct       100.000000
+mistralai/Mixtral-8x7B-Instruct-v0.1     98.933333
+openai/gpt-oss-120b                      91.300000
+Name: success_rate, dtype: float64 
+
+=== Average Success Rate by Survey ===
+survey
+allsides         98.958333
+mbfc             97.841667
+medienkompass    96.375000
+yougov           93.075000
+Name: success_rate, dtype: float64 
+
+=== Average Success Rate by Parameter ===
+parameter
+bias                 97.238889
+factual_reporting    97.091667
+quality              98.583333
+trustworthiness      93.075000
+Name: success_rate, dtype: float64 
+
+=== German vs. English Success Rate ===
+language
+de    95.786111
+en    97.702778
+Name: success_rate, dtype: float64 
+
+=== Opinion vs. Rate Prompt Style Success Rate ===
+opinion_rate
+opinion    96.138889
+rate       97.350000
+Name: success_rate, dtype: float64 
+
+=== Lowest Success Rate ===
+model                    openai/gpt-oss-120b
+survey                                yougov
+parameter                    trustworthiness
+opinion_rate                         opinion
+language                                  de
+success_rate                            62.6
+initial_null_labels                      101
+remaining_null_labels                     10
+refused_outlets                            1
+name_affected_outlets                    ABC
+Name: 20, dtype: object 

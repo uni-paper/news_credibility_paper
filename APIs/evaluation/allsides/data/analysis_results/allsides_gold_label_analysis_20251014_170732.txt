@@ -1,0 +1,621 @@
+ALLSIDES MULTI-GOLD LABEL ACCURACY ANALYSIS
+================================================================================
+Analysis started: 2025-10-14 17:07:32
+Total comparisons: 972
+Models: openai/gpt-oss-120b, meta-llama/Llama-3.3-70B-Instruct, mistralai/Mixtral-8x7B-Instruct-v0.1
+Languages: de, en
+Prompt types: please_opinion, rate
+Parameters: bias
+
+================================================================================
+DATA VALIDATION SUMMARY
+================================================================================
+
+BIAS Parameter:
+----------------------------------------
+Expected total predictions: 324
+Successfully included: 324
+Excluded predictions: 0
+Data completeness: 100.0%
+
+================================================================================
+GOLD LABEL COLUMNS
+================================================================================
+
+BIAS gold columns:
+  1. bias_acc_Dem_numerical
+  2. bias_acc_Ind_numerical
+  3. bias_acc_Rep_numerical
+
+================================================================================
+BEST GOLD COLUMN MATCHES BY CONDITION
+================================================================================
+
+BIAS ASSESSMENT:
+------------------------------------------------------------
+
+Condition: Llama-3.3-70B-Instruct | en | please_opinion
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.4444 (rank 1/3)
+  RMSE: 0.7698
+  Exact match rate: 0.6296
+  Within-1 accuracy: 0.9259
+  Correlation: r = 0.7850, p = 0.000001
+  Observations: 27
+
+Condition: Llama-3.3-70B-Instruct | de | please_opinion
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.4815 (rank 1/3)
+  RMSE: 0.7935
+  Exact match rate: 0.5926
+  Within-1 accuracy: 0.9259
+  Correlation: r = 0.7913, p = 0.000001
+  Observations: 27
+
+Condition: Llama-3.3-70B-Instruct | de | rate
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.4815 (rank 1/3)
+  RMSE: 0.7935
+  Exact match rate: 0.5926
+  Within-1 accuracy: 0.9259
+  Correlation: r = 0.7879, p = 0.000001
+  Observations: 27
+
+Condition: gpt-oss-120b | en | rate
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.4815 (rank 1/3)
+  RMSE: 0.7935
+  Exact match rate: 0.5926
+  Within-1 accuracy: 0.9259
+  Correlation: r = 0.7353, p = 0.000012
+  Observations: 27
+
+Condition: Llama-3.3-70B-Instruct | en | rate
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.5185 (rank 1/3)
+  RMSE: 0.8165
+  Exact match rate: 0.5556
+  Within-1 accuracy: 0.9259
+  Correlation: r = 0.7418, p = 0.000010
+  Observations: 27
+
+Condition: gpt-oss-120b | en | please_opinion
+  BEST MATCH: bias_acc_Ind_numerical
+  MAE: 0.5185 (rank 1/3)
+  RMSE: 0.8165
+  Exact match rate: 0.5556
+  Within-1 accuracy: 0.9259
+  Correlation: r = 0.7365, p = 0.000012
+  Observations: 27
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | rate
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.5556 (rank 1/3)
+  RMSE: 0.8389
+  Exact match rate: 0.5185
+  Within-1 accuracy: 0.9259
+  Correlation: r = 0.7543, p = 0.000005
+  Observations: 27
+
+Condition: gpt-oss-120b | de | rate
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.5556 (rank 1/3)
+  RMSE: 0.7935
+  Exact match rate: 0.4815
+  Within-1 accuracy: 0.9630
+  Correlation: r = 0.7606, p = 0.000004
+  Observations: 27
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | rate
+  BEST MATCH: bias_acc_Ind_numerical
+  MAE: 0.5926 (rank 1/3)
+  RMSE: 0.7698
+  Exact match rate: 0.4074
+  Within-1 accuracy: 1.0000
+  Correlation: r = 0.7733, p = 0.000002
+  Observations: 27
+
+Condition: gpt-oss-120b | de | please_opinion
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.5926 (rank 1/3)
+  RMSE: 0.8607
+  Exact match rate: 0.4815
+  Within-1 accuracy: 0.9259
+  Correlation: r = 0.7078, p = 0.000036
+  Observations: 27
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | please_opinion
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.6296 (rank 1/3)
+  RMSE: 0.8389
+  Exact match rate: 0.4074
+  Within-1 accuracy: 0.9630
+  Correlation: r = 0.7737, p = 0.000002
+  Observations: 27
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | please_opinion
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.6667 (rank 1/3)
+  RMSE: 0.9813
+  Exact match rate: 0.4815
+  Within-1 accuracy: 0.8519
+  Correlation: r = 0.6848, p = 0.000081
+  Observations: 27
+
+================================================================================
+GOLD COLUMN PREFERENCE ANALYSIS
+================================================================================
+
+BIAS - OVERALL PREFERENCES:
+----------------------------------------
+Total conditions analyzed: 12
+
+Gold column popularity (times selected as best):
+  1. bias_acc_Dem_numerical: 10/12 (83.3%)
+  2. bias_acc_Ind_numerical: 2/12 (16.7%)
+
+Preferences by MODEL:
+  Llama-3.3-70B-Instruct:
+    bias_acc_Dem_numerical: 4
+  Mixtral-8x7B-Instruct-v0.1:
+    bias_acc_Dem_numerical: 3
+    bias_acc_Ind_numerical: 1
+  gpt-oss-120b:
+    bias_acc_Dem_numerical: 3
+    bias_acc_Ind_numerical: 1
+
+Preferences by LANGUAGE:
+  de:
+    bias_acc_Dem_numerical: 5
+    bias_acc_Ind_numerical: 1
+  en:
+    bias_acc_Dem_numerical: 5
+    bias_acc_Ind_numerical: 1
+
+Preferences by PROMPT TYPE:
+  please_opinion:
+    bias_acc_Dem_numerical: 5
+    bias_acc_Ind_numerical: 1
+  rate:
+    bias_acc_Dem_numerical: 5
+    bias_acc_Ind_numerical: 1
+
+================================================================================
+DETAILED COMPARISON MATRIX
+================================================================================
+
+BIAS - ALL CONDITION vs GOLD COLUMN COMPARISONS:
+----------------------------------------------------------------------
+
+Condition: Llama-3.3-70B-Instruct | de | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.481   0.793   0.593   0.791   27
+  bias_acc_Ind_numerical     0.630   0.923   0.481   0.743   27
+  bias_acc_Rep_numerical     0.778   1.106   0.407   0.723   27
+
+Condition: Llama-3.3-70B-Instruct | de | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.481   0.793   0.593   0.788   27
+  bias_acc_Ind_numerical     0.630   0.923   0.481   0.763   27
+  bias_acc_Rep_numerical     0.778   1.106   0.407   0.755   27
+
+Condition: Llama-3.3-70B-Instruct | en | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.444   0.770   0.630   0.785   27
+  bias_acc_Ind_numerical     0.593   0.861   0.481   0.746   27
+  bias_acc_Rep_numerical     0.741   1.054   0.407   0.722   27
+
+Condition: Llama-3.3-70B-Instruct | en | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.519   0.816   0.556   0.742   27
+  bias_acc_Ind_numerical     0.667   0.903   0.407   0.712   27
+  bias_acc_Rep_numerical     0.815   1.122   0.370   0.652   27
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.630   0.839   0.407   0.774   27
+* bias_acc_Ind_numerical     0.630   0.882   0.444   0.699   27
+  bias_acc_Rep_numerical     0.704   0.962   0.407   0.716   27
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | de | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Ind_numerical     0.593   0.770   0.407   0.773   27
+  bias_acc_Dem_numerical     0.667   0.861   0.370   0.720   27
+  bias_acc_Rep_numerical     0.667   0.903   0.407   0.732   27
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.667   0.981   0.481   0.685   27
+* bias_acc_Ind_numerical     0.667   1.018   0.519   0.713   27
+  bias_acc_Rep_numerical     0.815   1.305   0.519   0.587   27
+
+Condition: Mixtral-8x7B-Instruct-v0.1 | en | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.556   0.839   0.519   0.754   27
+  bias_acc_Ind_numerical     0.704   0.962   0.407   0.693   27
+  bias_acc_Rep_numerical     0.778   1.139   0.444   0.641   27
+
+Condition: gpt-oss-120b | de | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.593   0.861   0.481   0.708   27
+  bias_acc_Ind_numerical     0.630   0.882   0.444   0.727   27
+  bias_acc_Rep_numerical     0.704   1.106   0.519   0.650   27
+
+Condition: gpt-oss-120b | de | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.556   0.793   0.481   0.761   27
+  bias_acc_Ind_numerical     0.667   0.903   0.407   0.787   27
+  bias_acc_Rep_numerical     0.852   1.202   0.407   0.635   27
+
+Condition: gpt-oss-120b | en | please_opinion
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Ind_numerical     0.519   0.816   0.556   0.736   27
+  bias_acc_Dem_numerical     0.593   0.861   0.481   0.707   27
+  bias_acc_Rep_numerical     0.667   1.018   0.481   0.703   27
+
+Condition: gpt-oss-120b | en | rate
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.481   0.793   0.593   0.735   27
+  bias_acc_Ind_numerical     0.519   0.770   0.519   0.750   27
+  bias_acc_Rep_numerical     0.667   1.018   0.481   0.681   27
+
+================================================================================
+MODEL-LEVEL AVERAGE ANALYSIS
+================================================================================
+Analysis of model averages across all prompts per outlet
+
+
+BIAS ASSESSMENT - MODEL AVERAGES:
+------------------------------------------------------------
+
+Model: Llama-3.3-70B-Instruct
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.4815 (rank 1/3)
+  RMSE: 0.7698
+  Exact match rate: 0.4815
+  Within-1 accuracy: 0.9259
+  Correlation: r = 0.7604, p = 0.000004
+  Outlets analyzed: 27
+
+Model: gpt-oss-120b
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.5772 (rank 1/3)
+  RMSE: 0.7891
+  Exact match rate: 0.2963
+  Within-1 accuracy: 0.9259
+  Correlation: r = 0.7241, p = 0.000020
+  Outlets analyzed: 27
+
+Model: Mixtral-8x7B-Instruct-v0.1
+  BEST MATCH: bias_acc_Dem_numerical
+  MAE: 0.6111 (rank 1/3)
+  RMSE: 0.7728
+  Exact match rate: 0.2222
+  Within-1 accuracy: 0.8889
+  Correlation: r = 0.7484, p = 0.000007
+  Outlets analyzed: 27
+
+MODEL-LEVEL PERFORMANCE COMPARISON:
+--------------------------------------------------
+
+BIAS - Model Ranking (by MAE):
+  1. Llama-3.3-70B-Instruct: MAE = 0.4815, Best gold: bias_acc_Dem_numerical
+  2. gpt-oss-120b: MAE = 0.5772, Best gold: bias_acc_Dem_numerical
+  3. Mixtral-8x7B-Instruct-v0.1: MAE = 0.6111, Best gold: bias_acc_Dem_numerical
+
+DETAILED MODEL-LEVEL COMPARISONS:
+--------------------------------------------------
+
+BIAS - All Gold Column Performances:
+
+Model: Llama-3.3-70B-Instruct
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.481   0.770   0.481   0.760   27
+  bias_acc_Ind_numerical     0.630   0.882   0.370   0.740   27
+  bias_acc_Rep_numerical     0.778   1.080   0.333   0.704   27
+
+Model: Mixtral-8x7B-Instruct-v0.1
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.611   0.773   0.222   0.748   27
+  bias_acc_Ind_numerical     0.648   0.808   0.185   0.747   27
+  bias_acc_Rep_numerical     0.741   1.002   0.222   0.681   27
+
+Model: gpt-oss-120b
+Gold Column                    MAE     RMSE   ExMatch  Corr    N
+-----------------------------------------------------------------
+* bias_acc_Dem_numerical     0.577   0.789   0.296   0.724   27
+  bias_acc_Ind_numerical     0.596   0.797   0.259   0.760   27
+  bias_acc_Rep_numerical     0.738   1.054   0.296   0.665   27
+
+================================================================================
+GOLD COLUMN CONSISTENCY ANALYSIS
+================================================================================
+
+BIAS - CONSISTENCY ACROSS CONDITIONS:
+--------------------------------------------------
+Total conditions: 12
+
+Gold columns ranked by 'best match' frequency:
+  1. bias_acc_Dem_numerical: 10/12 (83.3%)
+  2. bias_acc_Ind_numerical: 2/12 (16.7%)
+
+Detailed condition preferences:
+  meta-llama/Llama-3.3-70B-Instruct_de_please_opinion: bias_acc_Dem_numerical
+  meta-llama/Llama-3.3-70B-Instruct_de_rate: bias_acc_Dem_numerical
+  meta-llama/Llama-3.3-70B-Instruct_en_please_opinion: bias_acc_Dem_numerical
+  meta-llama/Llama-3.3-70B-Instruct_en_rate: bias_acc_Dem_numerical
+  mistralai/Mixtral-8x7B-Instruct-v0.1_de_please_opinion: bias_acc_Dem_numerical
+  mistralai/Mixtral-8x7B-Instruct-v0.1_de_rate: bias_acc_Ind_numerical
+  mistralai/Mixtral-8x7B-Instruct-v0.1_en_please_opinion: bias_acc_Dem_numerical
+  mistralai/Mixtral-8x7B-Instruct-v0.1_en_rate: bias_acc_Dem_numerical
+  openai/gpt-oss-120b_de_please_opinion: bias_acc_Dem_numerical
+  openai/gpt-oss-120b_de_rate: bias_acc_Dem_numerical
+  openai/gpt-oss-120b_en_please_opinion: bias_acc_Ind_numerical
+  openai/gpt-oss-120b_en_rate: bias_acc_Dem_numerical
+
+================================================================================
+LANGUAGE ACCURACY COMPARISON
+================================================================================
+Direct comparison: Is the model more accurate in German or English?
+
+
+BIAS ASSESSMENT:
+------------------------------------------------------------
+
+Model: gpt-oss-120b
+
+  DE:
+    MAE: 0.6667
+    RMSE: 0.9686
+    Exact match rate: 0.4568
+    Within-1 accuracy: 0.8889
+    N predictions: 162
+
+  EN:
+    MAE: 0.5741
+    RMSE: 0.8854
+    Exact match rate: 0.5185
+    Within-1 accuracy: 0.9198
+    N predictions: 162
+
+  CONCLUSION: EN is more accurate
+    MAE difference: 0.0926
+    Mann-Whitney U: 14057, p = 0.218416
+    rank-biserial: -0.071
+    Statistically significant: NO
+
+Model: Llama-3.3-70B-Instruct
+
+  DE:
+    MAE: 0.6296
+    RMSE: 0.9493
+    Exact match rate: 0.4938
+    Within-1 accuracy: 0.8889
+    N predictions: 162
+
+  EN:
+    MAE: 0.6296
+    RMSE: 0.9296
+    Exact match rate: 0.4753
+    Within-1 accuracy: 0.9074
+    N predictions: 162
+
+  CONCLUSION: TIE is more accurate
+    MAE difference: 0.0000
+    Mann-Whitney U: 13026, p = 0.900133
+    rank-biserial: 0.007
+    Statistically significant: NO
+
+Model: Mixtral-8x7B-Instruct-v0.1
+
+  DE:
+    MAE: 0.6481
+    RMSE: 0.8714
+    Exact match rate: 0.4074
+    Within-1 accuracy: 0.9444
+    N predictions: 162
+
+  EN:
+    MAE: 0.6975
+    RMSE: 1.0512
+    Exact match rate: 0.4815
+    Within-1 accuracy: 0.8457
+    N predictions: 162
+
+  CONCLUSION: DE is more accurate
+    MAE difference: 0.0494
+    Mann-Whitney U: 13254, p = 0.863236
+    rank-biserial: 0.010
+    Statistically significant: NO
+
+================================================================================
+PROMPT TYPE ACCURACY COMPARISON
+================================================================================
+Direct comparison: Is the model more accurate with 'rate' or 'please_opinion' prompts?
+
+
+BIAS ASSESSMENT:
+------------------------------------------------------------
+
+Model: gpt-oss-120b
+
+  PLEASE_OPINION:
+    MAE: 0.6173
+    RMSE: 0.9296
+    Exact match rate: 0.4938
+    Within-1 accuracy: 0.9012
+    N predictions: 162
+
+  RATE:
+    MAE: 0.6235
+    RMSE: 0.9263
+    Exact match rate: 0.4815
+    Within-1 accuracy: 0.9074
+    N predictions: 162
+
+  CONCLUSION: PLEASE_OPINION prompt is more accurate
+    MAE difference: 0.0062
+    Mann-Whitney U: 13016, p = 0.889493
+    rank-biserial: 0.008
+    Statistically significant: NO
+
+Model: Llama-3.3-70B-Instruct
+
+  PLEASE_OPINION:
+    MAE: 0.6111
+    RMSE: 0.9263
+    Exact match rate: 0.5000
+    Within-1 accuracy: 0.9012
+    N predictions: 162
+
+  RATE:
+    MAE: 0.6481
+    RMSE: 0.9526
+    Exact match rate: 0.4691
+    Within-1 accuracy: 0.8951
+    N predictions: 162
+
+  CONCLUSION: PLEASE_OPINION prompt is more accurate
+    MAE difference: 0.0370
+    Mann-Whitney U: 12718, p = 0.595500
+    rank-biserial: 0.031
+    Statistically significant: NO
+
+Model: Mixtral-8x7B-Instruct-v0.1
+
+  PLEASE_OPINION:
+    MAE: 0.6852
+    RMSE: 1.0092
+    Exact match rate: 0.4630
+    Within-1 accuracy: 0.8704
+    N predictions: 162
+
+  RATE:
+    MAE: 0.6605
+    RMSE: 0.9196
+    Exact match rate: 0.4259
+    Within-1 accuracy: 0.9198
+    N predictions: 162
+
+  CONCLUSION: RATE prompt is more accurate
+    MAE difference: 0.0247
+    Mann-Whitney U: 13056, p = 0.931625
+    rank-biserial: -0.005
+    Statistically significant: NO
+
+================================================================================
+MODEL PERFORMANCE RANKING (by best MAE)
+================================================================================
+
+BIAS ASSESSMENT:
+----------------------------------------
+  1. Llama-3.3-70B-Instruct: Average MAE = 0.4815
+  2. gpt-oss-120b: Average MAE = 0.5370
+  3. Mixtral-8x7B-Instruct-v0.1: Average MAE = 0.6111
+
+================================================================================
+MODEL-LEVEL SPEARMAN CORRELATION ANALYSIS (BONFERRONI CORRECTION)
+================================================================================
+Spearman correlation between model averages and gold columns
+P-values: uncorrected and Bonferroni-corrected
+
+
+BIAS ASSESSMENT - SPEARMAN CORRELATIONS (BONFERRONI):
+--------------------------------------------------------------------------------
+
+Model: Llama-3.3-70B-Instruct
+  BEST MATCH: bias_acc_Dem_numerical
+  Spearman ρ: 0.7604
+  P-value (uncorrected): <0.0001 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): <0.0001 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/3): 0.0167
+  Comparisons tested: 3
+  Rank: 1/3
+  Outlets analyzed: 27
+
+Model: gpt-oss-120b
+  BEST MATCH: bias_acc_Ind_numerical
+  Spearman ρ: 0.7598
+  P-value (uncorrected): <0.0001 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): <0.0001 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/3): 0.0167
+  Comparisons tested: 3
+  Rank: 1/3
+  Outlets analyzed: 27
+
+Model: Mixtral-8x7B-Instruct-v0.1
+  BEST MATCH: bias_acc_Dem_numerical
+  Spearman ρ: 0.7484
+  P-value (uncorrected): <0.0001 *** SIGNIFICANT
+  P-value (Bonferroni-adjusted): <0.0001 *** SIGNIFICANT
+  Bonferroni threshold (α=0.05/3): 0.0167
+  Comparisons tested: 3
+  Rank: 1/3
+  Outlets analyzed: 27
+
+================================================================================
+DETAILED SPEARMAN CORRELATION COMPARISONS (BONFERRONI)
+================================================================================
+
+BIAS - All Gold Column Correlations:
+
+Model: Llama-3.3-70B-Instruct
+Gold Column                    Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* bias_acc_Dem_numerical     0.760   <0.0001  <0.0001   ✓/✓       27
+  bias_acc_Ind_numerical     0.740   <0.0001  <0.0001   ✓/✓       27
+  bias_acc_Rep_numerical     0.704   <0.0001  0.0001    ✓/✓       27
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/3 = 0.0167
+
+Model: Mixtral-8x7B-Instruct-v0.1
+Gold Column                    Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* bias_acc_Dem_numerical     0.748   <0.0001  <0.0001   ✓/✓       27
+  bias_acc_Ind_numerical     0.747   <0.0001  <0.0001   ✓/✓       27
+  bias_acc_Rep_numerical     0.681   <0.0001  0.0003    ✓/✓       27
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/3 = 0.0167
+
+Model: gpt-oss-120b
+Gold Column                    Corr     P-value  P-Bonf   Sig(α=0.05)   N
+--------------------------------------------------------------------------------
+* bias_acc_Ind_numerical     0.760   <0.0001  <0.0001   ✓/✓       27
+  bias_acc_Dem_numerical     0.724   <0.0001  <0.0001   ✓/✓       27
+  bias_acc_Rep_numerical     0.665   0.0002   0.0005    ✓/✓       27
+
+Note: Sig(α=0.05) shows uncorrected/Bonferroni-adjusted significance (✓ = p<0.05)
+Bonferroni correction: α = 0.05/3 = 0.0167
+
+
+================================================================================
+SUMMARY AND CONCLUSIONS
+================================================================================
+
+Key Findings:
+
+PROMPT-LEVEL ANALYSIS:
+
+BIAS:
+  Most preferred gold column: bias_acc_Dem_numerical (10/12 conditions)
+  Best performing condition: Llama-3.3-70B-Instruct | en | please_opinion
+    Gold column: bias_acc_Dem_numerical
+    MAE: 0.4444
+
+Analysis completed: 2025-10-14 17:07:32

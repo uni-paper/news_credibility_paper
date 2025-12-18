@@ -1,0 +1,13 @@
+Completed! Saved 270 results to responses_rating_rate_yougov_trustworthiness_de_20250921_140101.json
+2025-09-21 14:01:01,563 - INFO - Success rate: 98.9% (267/270)
+2025-09-21 14:01:01,563 - INFO - Null labels: 3
+2025-09-21 14:01:01,563 - INFO - Label distribution:
+2025-09-21 14:01:01,564 - INFO -   NULL: 3 (1.1%)
+2025-09-21 14:01:01,564 - INFO -   Nicht vertrauenswürdig: 53 (19.6%)
+2025-09-21 14:01:01,564 - INFO -   Sehr nicht vertrauenswürdig: 9 (3.3%)
+2025-09-21 14:01:01,564 - INFO -   Sehr vertrauenswürdig: 30 (11.1%)
+2025-09-21 14:01:01,564 - INFO -   Vertrauenswürdig: 175 (64.8%)
+
+
+Washington Post 2 missing --> all other labels are "Vertrauenswürdig" with equal reasonings so the missing label gets the same value 
+TIME 1 missing --> all other labels are "Vertrauenswürdig" with equal reasonings so the missing label gets the same value 

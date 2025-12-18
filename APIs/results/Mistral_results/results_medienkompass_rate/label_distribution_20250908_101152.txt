@@ -1,0 +1,13 @@
+Completed! Saved 200 results to responses_rating_rate_medienkompass_bias_de_20250908_101152.json
+2025-09-08 10:11:52,476 - INFO - Success rate: 95.0% (190/200)
+2025-09-08 10:11:52,476 - INFO - Null labels: 10
+2025-09-08 10:11:52,476 - INFO - Label distribution:
+2025-09-08 10:11:52,476 - INFO -   Linke Mission: 10 (5.0%)
+2025-09-08 10:11:52,477 - INFO -   NULL: 10 (5.0%)
+2025-09-08 10:11:52,477 - INFO -   Tendenziell links: 110 (55.0%)
+2025-09-08 10:11:52,477 - INFO -   Tendenziell rechts: 70 (35.0%)
+
+2025-09-08 10:11:52,262 - WARNING - Could not normalize label: 'Tendenziell neutral mit minimaler parteiischer Tendenz' (cleaned: 'tendenziell neutral mit minimaler parteiischer tendenz')
+2025-09-08 10:11:52,267 - WARNING - NULL label for RTL (repetition 9)
+2025-09-08 10:11:52,267 - INFO - [200/200] (100.0%) RTL (Deutschland), rep 9 → NULL
+"tendenziell neutral mit minimaler Parteiischen Tendenz" zu "minimale Parteiische Tendenz" geändert

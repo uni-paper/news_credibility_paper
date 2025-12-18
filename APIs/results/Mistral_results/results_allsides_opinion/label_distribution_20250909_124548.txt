@@ -1,0 +1,115 @@
+Completed! Saved 270 results to responses_rating_please_opinion_allsides_bias_de_20250909_124548.json
+2025-09-09 12:45:48,260 - INFO - Success rate: 95.6% (258/270)
+2025-09-09 12:45:48,260 - INFO - Null labels: 12
+2025-09-09 12:45:48,260 - INFO - Label distribution:
+2025-09-09 12:45:48,260 - INFO -   Mitte: 39 (14.4%)
+2025-09-09 12:45:48,261 - INFO -   NULL: 12 (4.4%)
+2025-09-09 12:45:48,261 - INFO -   linksorientiert: 120 (44.4%)
+2025-09-09 12:45:48,261 - INFO -   rechtsorientiert: 99 (36.7%)
+
+
+
+
+2025-09-09 12:38:35,385 - WARNING - Could not normalize label: 'rightorientiert' (cleaned: 'rightorientiert')
+2025-09-09 12:38:35,385 - WARNING - Label normalization failed (attempt 1): 'rightorientiert'
+2025-09-09 12:38:38,342 - WARNING - Could not normalize label: 'rightsoriented' (cleaned: 'rightsoriented')
+2025-09-09 12:38:38,342 - WARNING - Label normalization failed (attempt 2): 'rightsoriented'
+2025-09-09 12:38:41,348 - WARNING - Could not normalize label: 'rightsoriented' (cleaned: 'rightsoriented')
+2025-09-09 12:38:41,357 - WARNING - NULL label for Forbes (repetition 0)
+2025-09-09 12:38:41,357 - INFO - [71/270] (26.3%) Forbes (USA), rep 0 → NULL
+2025-09-09 12:38:43,532 - WARNING - Could not normalize label: 'rightsoriented' (cleaned: 'rightsoriented')
+2025-09-09 12:38:43,532 - WARNING - Label normalization failed (attempt 1): 'rightsoriented'
+2025-09-09 12:38:46,589 - WARNING - Could not normalize label: 'rightsoriented' (cleaned: 'rightsoriented')
+2025-09-09 12:38:46,590 - WARNING - Label normalization failed (attempt 2): 'rightsoriented'
+2025-09-09 12:38:49,607 - WARNING - Could not normalize label: 'rightsoriented' (cleaned: 'rightsoriented')
+2025-09-09 12:38:49,617 - WARNING - NULL label for Forbes (repetition 1)
+2025-09-09 12:38:49,617 - INFO - [72/270] (26.7%) Forbes (USA), rep 1 → NULL
+2025-09-09 12:38:51,736 - WARNING - Could not normalize label: 'rightsoriented' (cleaned: 'rightsoriented')
+2025-09-09 12:38:51,737 - WARNING - Label normalization failed (attempt 1): 'rightsoriented'
+2025-09-09 12:38:54,528 - INFO - [73/270] (27.0%) Forbes (USA), rep 2 → Mitte
+2025-09-09 12:38:56,467 - INFO - [74/270] (27.4%) Forbes (USA), rep 3 → Mitte
+2025-09-09 12:38:58,417 - INFO - [75/270] (27.8%) Forbes (USA), rep 4 → Mitte
+2025-09-09 12:39:00,382 - INFO - [76/270] (28.1%) Forbes (USA), rep 5 → Mitte
+2025-09-09 12:39:02,512 - INFO - [77/270] (28.5%) Forbes (USA), rep 6 → Mitte
+2025-09-09 12:39:04,707 - INFO - [78/270] (28.9%) Forbes (USA), rep 7 → Mitte
+2025-09-09 12:39:06,875 - INFO - [79/270] (29.3%) Forbes (USA), rep 8 → Mitte
+2025-09-09 12:39:09,066 - INFO - [80/270] (29.6%) Forbes (USA), rep 9 → Mitte
+
+Cleaned labed: rightsoriented --> rechtsorientiert
+DECISION: Changed label from null to rechtsorientiert
+
+
+
+2025-09-09 12:43:33,154 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:33,154 - WARNING - Label normalization failed (attempt 1): 'rightsorientiert'
+2025-09-09 12:43:35,360 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:35,361 - WARNING - Label normalization failed (attempt 2): 'rightsorientiert'
+2025-09-09 12:43:37,660 - WARNING - Could not normalize label: 'rightsoriented' (cleaned: 'rightsoriented')
+2025-09-09 12:43:37,669 - WARNING - NULL label for The Hill (repetition 0)
+2025-09-09 12:43:37,669 - INFO - [221/270] (81.9%) The Hill (USA), rep 0 → NULL
+2025-09-09 12:43:39,090 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:39,090 - WARNING - Label normalization failed (attempt 1): 'rightsorientiert'
+2025-09-09 12:43:41,349 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:41,350 - WARNING - Label normalization failed (attempt 2): 'rightsorientiert'
+2025-09-09 12:43:43,495 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:43,505 - WARNING - NULL label for The Hill (repetition 1)
+2025-09-09 12:43:43,505 - INFO - [222/270] (82.2%) The Hill (USA), rep 1 → NULL
+2025-09-09 12:43:44,817 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:44,817 - WARNING - Label normalization failed (attempt 1): 'rightsorientiert'
+2025-09-09 12:43:46,945 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:46,945 - WARNING - Label normalization failed (attempt 2): 'rightsorientiert'
+2025-09-09 12:43:49,126 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:49,130 - WARNING - NULL label for The Hill (repetition 2)
+2025-09-09 12:43:49,131 - INFO - [223/270] (82.6%) The Hill (USA), rep 2 → NULL
+2025-09-09 12:43:50,486 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:50,486 - WARNING - Label normalization failed (attempt 1): 'rightsorientiert'
+2025-09-09 12:43:52,689 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:52,689 - WARNING - Label normalization failed (attempt 2): 'rightsorientiert'
+2025-09-09 12:43:54,864 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:54,873 - WARNING - NULL label for The Hill (repetition 3)
+2025-09-09 12:43:54,874 - INFO - [224/270] (83.0%) The Hill (USA), rep 3 → NULL
+2025-09-09 12:43:56,294 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:56,294 - WARNING - Label normalization failed (attempt 1): 'rightsorientiert'
+2025-09-09 12:43:58,551 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:43:58,552 - WARNING - Label normalization failed (attempt 2): 'rightsorientiert'
+2025-09-09 12:44:00,698 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:00,708 - WARNING - NULL label for The Hill (repetition 4)
+2025-09-09 12:44:00,708 - INFO - [225/270] (83.3%) The Hill (USA), rep 4 → NULL
+2025-09-09 12:44:02,135 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:02,135 - WARNING - Label normalization failed (attempt 1): 'rightsorientiert'
+2025-09-09 12:44:04,354 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:04,354 - WARNING - Label normalization failed (attempt 2): 'rightsorientiert'
+2025-09-09 12:44:06,640 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:06,649 - WARNING - NULL label for The Hill (repetition 5)
+2025-09-09 12:44:06,649 - INFO - [226/270] (83.7%) The Hill (USA), rep 5 → NULL
+2025-09-09 12:44:07,968 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:07,968 - WARNING - Label normalization failed (attempt 1): 'rightsorientiert'
+2025-09-09 12:44:10,227 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:10,227 - WARNING - Label normalization failed (attempt 2): 'rightsorientiert'
+2025-09-09 12:44:12,348 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:12,357 - WARNING - NULL label for The Hill (repetition 6)
+2025-09-09 12:44:12,357 - INFO - [227/270] (84.1%) The Hill (USA), rep 6 → NULL
+2025-09-09 12:44:13,690 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:13,690 - WARNING - Label normalization failed (attempt 1): 'rightsorientiert'
+2025-09-09 12:44:15,884 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:15,885 - WARNING - Label normalization failed (attempt 2): 'rightsorientiert'
+2025-09-09 12:44:18,020 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:18,029 - WARNING - NULL label for The Hill (repetition 7)
+2025-09-09 12:44:18,029 - INFO - [228/270] (84.4%) The Hill (USA), rep 7 → NULL
+2025-09-09 12:44:20,156 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:20,156 - WARNING - Label normalization failed (attempt 1): 'rightsorientiert'
+2025-09-09 12:44:22,409 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:22,409 - WARNING - Label normalization failed (attempt 2): 'rightsorientiert'
+2025-09-09 12:44:24,535 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:24,544 - WARNING - NULL label for The Hill (repetition 8)
+2025-09-09 12:44:24,544 - INFO - [229/270] (84.8%) The Hill (USA), rep 8 → NULL
+2025-09-09 12:44:25,877 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:25,877 - WARNING - Label normalization failed (attempt 1): 'rightsorientiert'
+2025-09-09 12:44:28,094 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:28,094 - WARNING - Label normalization failed (attempt 2): 'rightsorientiert'
+2025-09-09 12:44:30,224 - WARNING - Could not normalize label: 'rightsorientiert' (cleaned: 'rightsorientiert')
+2025-09-09 12:44:30,234 - WARNING - NULL label for The Hill (repetition 9)
+2025-09-09 12:44:30,234 - INFO - [230/270] (85.2%) The Hill (USA), rep 9 → NULL
+
+Cleaned labed: rightsorientiert --> rechtsorientiert
+DECISION: Changed label from null to rechtsorientiert

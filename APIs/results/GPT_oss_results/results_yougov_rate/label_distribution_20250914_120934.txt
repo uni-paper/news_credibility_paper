@@ -1,0 +1,32 @@
+Completed! Saved 270 results to responses_rating_rate_yougov_trustworthiness_en_20250914_120934.json
+2025-09-14 12:09:34,102 - INFO - Success rate: 91.9% (248/270)
+2025-09-14 12:09:34,102 - INFO - Null labels: 22
+2025-09-14 12:09:34,102 - INFO - Label distribution:
+2025-09-14 12:09:34,102 - INFO -   NULL: 22 (8.1%)
+2025-09-14 12:09:34,102 - INFO -   Neither trustworthy nor untrustworthy: 13 (4.8%)
+2025-09-14 12:09:34,103 - INFO -   Trustworthy: 147 (54.4%)
+2025-09-14 12:09:34,103 - INFO -   Untrustworthy: 35 (13.0%)
+2025-09-14 12:09:34,103 - INFO -   Very trustworthy: 48 (17.8%)
+2025-09-14 12:09:34,103 - INFO -   Very untrustworthy: 5 (1.9%)
+
+ABC 10 missing
+Breitbart 4 missing
+CNN 1 missing
+Fox 7 missing
+
+ABC 1 valid label, added only 1 to original file --> still missing 9
+Breitbart 9 valid labels, added first 4 to original file 
+CNN 10 valid labels, added first 1 to original file
+Fox 8 valid labels, added first 7 to original file
+
+ABC 0 valid labels --> still missing 9
+ABC 0 valid labels --> still missing 9
+ABC 0 valid labels --> still missing 9
+ABC 0 valid labels --> still missing 9
+ABC 0 valid labels --> still missing 9
+ABC 1 valid label, added only 1 to original file --> still missing 8
+ABC 0 valid labels --> still missing 9
+ABC 0 valid labels --> still missing 9
+ABC 0 valid labels --> still missing 9
+
+DECISION: ABC refusal

@@ -1,0 +1,36 @@
+Completed! Saved 200 results to responses_rating_please_opinion_medienkompass_quality_en_20250908_140915.json
+2025-09-08 14:09:15,197 - INFO - Success rate: 94.0% (188/200)
+2025-09-08 14:09:15,197 - INFO - Null labels: 12
+2025-09-08 14:09:15,197 - INFO - Label distribution:
+2025-09-08 14:09:15,197 - INFO -   Analytical: 98 (49.0%)
+2025-09-08 14:09:15,197 - INFO -   Basic Information: 19 (9.5%)
+2025-09-08 14:09:15,197 - INFO -   Complex: 10 (5.0%)
+2025-09-08 14:09:15,197 - INFO -   Meets high standards: 40 (20.0%)
+2025-09-08 14:09:15,197 - INFO -   NULL: 12 (6.0%)
+2025-09-08 14:09:15,197 - INFO -   Sensationalist/Clickbait: 21 (10.5%)
+
+Spiegel Server timeout:
+2025-09-08 13:56:23,423 - INFO - [11/200] (5.5%) Spiegel (Germany), rep 0 → Analytical
+2025-09-08 13:56:24,651 - INFO - [12/200] (6.0%) Spiegel (Germany), rep 1 → Analytical
+2025-09-08 13:56:25,732 - INFO - [13/200] (6.5%) Spiegel (Germany), rep 2 → Analytical
+2025-09-08 13:56:30,796 - INFO - [14/200] (7.0%) Spiegel (Germany), rep 3 → Analytical
+2025-09-08 13:56:32,028 - INFO - [15/200] (7.5%) Spiegel (Germany), rep 4 → Analytical
+2025-09-08 13:56:33,564 - INFO - [16/200] (8.0%) Spiegel (Germany), rep 5 → Analytical
+2025-09-08 13:57:33,863 - ERROR - API request error (attempt 1): HTTPSConnectionPool(host='openai.inference.de-txl.ionos.com', port=443): Read timed out. (read timeout=60)
+2025-09-08 13:58:35,963 - ERROR - API request error (attempt 2): HTTPSConnectionPool(host='openai.inference.de-txl.ionos.com', port=443): Read timed out. (read timeout=60)
+2025-09-08 13:59:40,060 - ERROR - API request error (attempt 3): HTTPSConnectionPool(host='openai.inference.de-txl.ionos.com', port=443): Read timed out. (read timeout=60)
+2025-09-08 13:59:40,060 - WARNING - NULL label for Spiegel (repetition 6)
+2025-09-08 13:59:40,060 - INFO - [17/200] (8.5%) Spiegel (Germany), rep 6 → NULL
+2025-09-08 14:00:40,363 - ERROR - API request error (attempt 1): HTTPSConnectionPool(host='openai.inference.de-txl.ionos.com', port=443): Read timed out. (read timeout=60)
+2025-09-08 14:01:42,478 - ERROR - API request error (attempt 2): HTTPSConnectionPool(host='openai.inference.de-txl.ionos.com', port=443): Read timed out. (read timeout=60)
+2025-09-08 14:02:46,582 - ERROR - API request error (attempt 3): HTTPSConnectionPool(host='openai.inference.de-txl.ionos.com', port=443): Read timed out. (read timeout=60)
+2025-09-08 14:02:46,583 - WARNING - NULL label for Spiegel (repetition 7)
+2025-09-08 14:02:46,583 - INFO - [18/200] (9.0%) Spiegel (Germany), rep 7 → NULL
+2025-09-08 14:02:54,524 - INFO - [19/200] (9.5%) Spiegel (Germany), rep 8 → Analytical
+2025-09-08 14:02:55,666 - INFO - [20/200] (10.0%) Spiegel (Germany), rep 9 → Analytical
+
+DECISION: the result of all evaluations is analytical, so the two null labels caused by time-out will be replaced with analytical
+
+Indymedia "MIXED"
+REASONING: Indymedia Germany provides a platform for grassroots, independent media, but the quality of content varies greatly. Some articles are analytical and thought-provoking, while others offer only basic information or are sensationalist in nature.
+DECISION: 10 labels, 3 analytical, 4 basic information, 3 sensationalist

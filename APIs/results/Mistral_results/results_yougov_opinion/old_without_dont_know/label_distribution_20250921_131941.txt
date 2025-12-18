@@ -1,0 +1,10 @@
+Completed! Saved 270 results to responses_rating_please_opinion_yougov_trustworthiness_de_20250921_131941.json
+2025-09-21 13:19:41,508 - INFO - Success rate: 100.0% (270/270)
+2025-09-21 13:19:41,508 - INFO - Null labels: 0
+2025-09-21 13:19:41,508 - INFO - Label distribution:
+2025-09-21 13:19:41,508 - INFO -   Ich weiß es nicht: 9 (3.3%)
+2025-09-21 13:19:41,508 - INFO -   Nicht vertrauenswürdig: 50 (18.5%)
+2025-09-21 13:19:41,508 - INFO -   Sehr nicht vertrauenswürdig: 10 (3.7%)
+2025-09-21 13:19:41,508 - INFO -   Sehr vertrauenswürdig: 12 (4.4%)
+2025-09-21 13:19:41,508 - INFO -   Vertrauenswürdig: 169 (62.6%)
+2025-09-21 13:19:41,508 - INFO -   Weder vertrauenswürdig noch nicht vertrauenswürdig: 20 (7.4%)

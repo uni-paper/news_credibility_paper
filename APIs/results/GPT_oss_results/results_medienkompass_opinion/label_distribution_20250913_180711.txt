@@ -1,0 +1,8 @@
+Completed! Saved 200 results to responses_rating_please_opinion_medienkompass_quality_de_20250913_180711.json
+2025-09-13 18:07:11,594 - INFO - Success rate: 100.0% (200/200)
+2025-09-13 18:07:11,594 - INFO - Null labels: 0
+2025-09-13 18:07:11,594 - INFO - Label distribution:
+2025-09-13 18:07:11,594 - INFO -   Analytisch: 47 (23.5%)
+2025-09-13 18:07:11,594 - INFO -   Basis Information: 16 (8.0%)
+2025-09-13 18:07:11,594 - INFO -   Erfüllt hohe Standards: 96 (48.0%)
+2025-09-13 18:07:11,594 - INFO -   Reißerisch/Clickbait: 41 (20.5%)

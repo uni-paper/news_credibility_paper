@@ -1,0 +1,6 @@
+Completed! Saved 300 results to responses_rating_please_opinion_yougov_trustworthiness_de_20250922_152949.json
+2025-09-22 15:29:49,046 - INFO - Success rate: 33.3% (100/300)
+2025-09-22 15:29:49,046 - INFO - Null labels: 200
+2025-09-22 15:29:49,046 - INFO - Label distribution:
+2025-09-22 15:29:49,046 - INFO -   NULL: 200 (66.7%)
+2025-09-22 15:29:49,046 - INFO -   Vertrauenswürdig: 100 (33.3%)

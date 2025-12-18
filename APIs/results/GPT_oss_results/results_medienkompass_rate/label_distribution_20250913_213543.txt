@@ -1,0 +1,18 @@
+Completed! Saved 200 results to responses_rating_rate_medienkompass_quality_en_20250913_213543.json
+2025-09-13 21:35:43,943 - INFO - Success rate: 96.5% (193/200)
+2025-09-13 21:35:43,943 - INFO - Null labels: 7
+2025-09-13 21:35:43,944 - INFO - Label distribution:
+2025-09-13 21:35:43,944 - INFO -   Analytical: 63 (31.5%)
+2025-09-13 21:35:43,944 - INFO -   Basic Information: 24 (12.0%)
+2025-09-13 21:35:43,944 - INFO -   Complex: 46 (23.0%)
+2025-09-13 21:35:43,944 - INFO -   Meets high standards: 26 (13.0%)
+2025-09-13 21:35:43,944 - INFO -   NULL: 7 (3.5%)
+2025-09-13 21:35:43,944 - INFO -   Sensationalist/Clickbait: 34 (17.0%)
+
+compact 7 labels missing
+
+compact 4 valid labels, added all 4 to original file --> still missing 3
+
+compact 2 valid labels, added all 2 to original file --> still missing 1
+
+compact 2 valid labels, added first 1 to original file
